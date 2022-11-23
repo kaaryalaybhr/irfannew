@@ -9,8 +9,45 @@ import group from "./images/Group 148.png";
 import vector from "./images/Vector-1.png";
 import profile from "./images/Group 147.png";
 import './Header.css'
+import {useState} from 'react';
+
 
 function Header() {
+  const [isActive, setIsActive] = useState(false);
+  const [aaaa, setAaaa] = useState();
+  const [bbb, setBbb] = useState();
+  const [ccc, setCcc] = useState();
+  const [aws, setAws] = useState();
+  const [gcp, setGcp] = useState();
+  const [sss, setSss] = useState();
+  const [aas, setAas] = useState();
+
+  const handleClick = () => {
+    setIsActive(current => !current);
+  };
+  const click = () => {
+    setAaaa(current => !current);
+  };
+  const click1 = () => {
+    setBbb(current => !current);
+  };
+  const click2 = () => {
+    setCcc(current => !current);
+  };
+  const click3 = () => {
+    setAws(current => !current);
+  };
+  const click4 = () => {
+    setGcp(current => !current);
+  };
+  const click5 = () => {
+    setSss(current => !current);
+
+  };
+  const click6 = () => {
+    setAas(current => !current);
+  };
+
   return (
     <div>
       <Navbar
@@ -34,28 +71,76 @@ function Header() {
           <Navbar.Collapse id="responsive-navbar-nav">
             <Nav className="mx-auto s-2 justify-content-center">
               <Link to="/Dashboard" className="s-1">
+                <div style={{
+          backgroundColor: isActive ? '#003666' : '',
+          color: isActive ? '#E0791B' : '',
+        }}
+        onClick={handleClick}>
                 DashBoard
+                </div>
               </Link>
               <Link to="/Recrutiment" className="s-1">
+              <div style={{
+          backgroundColor: aas ? '#003666' : '',
+          color: aas ? '#E0791B' : '',
+        }}
+        onClick={click}>
                 Recruitment
+                </div>
               </Link>
               <Link to="/Employee1" className="s-1">
+              <div style={{
+          backgroundColor: aaaa ? '#003666' : '',
+          color: aaaa ? '#E0791B' : '',
+        }}
+        onClick={click1}>
                 Employees
+                </div>
               </Link>
               <a href="#pricing" className="s-1">
+              <div style={{
+          backgroundColor: bbb ? '#003666' : '',
+          color: bbb ? '#E0791B' : '',
+        }}
+        onClick={click2}>
                 Checklist
+                </div>
               </a>
               <Link to="/Mytimeoff" className="s-1">
+              <div style={{
+          backgroundColor: ccc ? '#003666' : '',
+          color: ccc ? '#E0791B' : '',
+        }}
+        onClick={click3}>
                 Timeoff
+                </div>
               </Link>
               <a href="#pricing" className="s-1">
+              <div style={{
+          backgroundColor: aws ? '#003666' : '',
+          color: aws ? '#E0791B' : '',
+        }}
+        onClick={click4}>
                 Attendance
+                </div>
               </a>{" "}
               <a href="#pricing" className="s-1">
+              <div style={{
+          backgroundColor: gcp ? '#003666' : '',
+          color: gcp ? '#E0791B' : '',
+        }}
+        onClick={click5}>
                 Payroll
+                </div>
               </a>
               <a href="#pricing" className="s-1">
+              <div style={{
+          backgroundColor: sss ? '#003666' : '',
+          color: sss ? '#E0791B' : '',
+        }}
+        onClick={click6}>
                 More
+                </div>
               </a>
             </Nav>
             <NavbarCollapse className="justify-content-start h-1">

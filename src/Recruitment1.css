@@ -242,7 +242,6 @@
     display: flex;
     position: relative;
     width: 107% !important;
-    
     left: -10%;
     margin-left: 0%;
     text-align: center;
@@ -265,6 +264,7 @@
     font-style: normal;
     font-weight: 400;
     font-size: 20px;
+    left: -2rem;
     line-height: 24px;
     text-align: center;
     color: #003666;

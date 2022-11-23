@@ -172,8 +172,7 @@ function RecrutmentMain() {
                         marginLeft: "18%",
                         color: "#003666",
                         textDecoration: "none",
-                      }}
-                    >
+                      }}>
                       settings
                     </p>
                   </div>

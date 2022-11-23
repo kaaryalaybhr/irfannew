@@ -107,25 +107,25 @@ function Recruitment1() {
      const details = [
        {
          id: 1,
-         name: "John Doe",
+         name: "Digital Marketing ",
          role: "Developer",
          candidates: "4 candidates",
        },
        {
          id: 2,
-         name: "VicWayne",
+         name: "Digital Marketing  ",
          role: "Developer",
          candidates: "4 candidates",
        },
        {
          id: 3,
-         name: "Jane Doe",
+         name: "Digital Marketing",
          role: "Developer",
          candidates: "4 candidates",
        },
        {
          id: 3,
-         name: "Jane Doe",
+         name: "Digital Marketing",
          role: "Developer",
          candidates: "4 candidates",
        },
