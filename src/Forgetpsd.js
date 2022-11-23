@@ -252,7 +252,7 @@ function Forgetpsd() {
               <Col>
                 <div className="psd-div">
                   <TextField
-                    className="textfield"
+                    className="textfield1"
                     id="standard-password-input"
                     label="New Password"
                     type={passwordShown ? "text" : "password"}
@@ -306,6 +306,7 @@ function Forgetpsd() {
                         width: "40%",
                         marginTop: "5%",
                         marginLeft: "15%",
+                        
                       }}
                     >
                       Reset Password{" "}
@@ -324,6 +325,7 @@ function Forgetpsd() {
                         width: "40%",
                         marginTop: "5%",
                         marginLeft: "15%",
+                        borderRadius:"10px"
                       }}
                     >
                       Reset Password{" "}

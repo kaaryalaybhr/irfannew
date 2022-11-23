@@ -242,7 +242,7 @@ function Recruitment1() {
               </Link>
             </div>
             <div className="bog" style={{ backgroundColor: "#ffffff" }}>
-              <Link to="/Candidate">
+              <Link to="/Candidate" style={{textDecoration:"none", ListStyle:"none"}}>
                 <div style={{ display: "flex", flexDirection: "column" }}>
                   <img src={candidate} className="bog-icon-1" />
                   <p
@@ -251,6 +251,7 @@ function Recruitment1() {
                       marginLeft: "8%",
                       color: "#003666",
                       textDecoration: "none",
+                      listStyle:"none"
                     }}
                   >
                     candidate
@@ -259,7 +260,7 @@ function Recruitment1() {
               </Link>
             </div>
             <div className="bog" style={{ backgroundColor: "#ffffff" }}>
-              <Link to="/Hire">
+              <Link to="/Hire" style={{textDecoration:"none", ListStyle:"none"}}>
                 <div style={{ display: "flex", flexDirection: "column" }}>
                   <img src={setting} className="bog-icon-2" />
                   <p
@@ -310,7 +311,7 @@ function Recruitment1() {
                         value="Car"
                       />
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
+                        Contractor
                       </h6>
                     </div>
                   </Dropdown.Item>
@@ -324,7 +325,7 @@ function Recruitment1() {
                         value="Car"
                       />
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
+                        Freelancer
                       </h6>
                     </div>
                   </Dropdown.Item>
@@ -338,7 +339,7 @@ function Recruitment1() {
                         value="Car"
                       />
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
+                        Developer
                       </h6>
                     </div>
                   </Dropdown.Item>
@@ -370,7 +371,7 @@ function Recruitment1() {
                         value="Car"
                       />
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
+                        HR
                       </h6>
                     </div>
                   </Dropdown.Item>
@@ -384,7 +385,7 @@ function Recruitment1() {
                         value="Car"
                       />
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
+                        Developer
                       </h6>
                     </div>
                   </Dropdown.Item>
@@ -398,7 +399,7 @@ function Recruitment1() {
                         value="Car"
                       />
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
+                        Admin
                       </h6>
                     </div>
                   </Dropdown.Item>
@@ -433,35 +434,7 @@ function Recruitment1() {
                         value="Car"
                       />
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
-                      </h6>
-                    </div>
-                  </Dropdown.Item>
-                  <Dropdown.Item href="#/action-2">
-                    {" "}
-                    <div style={{ display: "flex" }}>
-                      <input
-                        type="checkbox"
-                        id="vehicle2"
-                        name="vehicle2"
-                        value="Car"
-                      />
-                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
-                      </h6>
-                    </div>
-                  </Dropdown.Item>
-                  <Dropdown.Item href="#/action-3">
-                    {" "}
-                    <div style={{ display: "flex" }}>
-                      <input
-                        type="checkbox"
-                        id="vehicle2"
-                        name="vehicle2"
-                        value="Car"
-                      />
-                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
+                        Beyond HUMAN RESOURCE
                       </h6>
                     </div>
                   </Dropdown.Item>
@@ -493,7 +466,7 @@ function Recruitment1() {
                         value="Car"
                       />
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
+                        Draft
                       </h6>
                     </div>
                   </Dropdown.Item>
@@ -507,7 +480,7 @@ function Recruitment1() {
                         value="Car"
                       />
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
+                        Publish
                       </h6>
                     </div>
                   </Dropdown.Item>
@@ -521,7 +494,7 @@ function Recruitment1() {
                         value="Car"
                       />
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
+                        Close
                       </h6>
                     </div>
                   </Dropdown.Item>

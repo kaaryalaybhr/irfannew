@@ -221,6 +221,7 @@ function Login() {
                       borderRadius: "12px",
                       height: "3rem",
                       width: "100%",
+                      fontFamily: "Inter"
                     }}
                     name="password"
                     onChange={(e) => {setlogindata({...logindata,password:e.target.value})}}
@@ -258,7 +259,7 @@ function Login() {
                   <Link onClick={showerrors} style={{ width: "100%" }}>
                     <button
                       className="button--2"
-                      style={{ width: "100%", marginTop: "10%" }}
+                      style={{ width: "100%", marginTop: "10%", borderRadius:"10px" }}
                      
                     >
                       Login{" "}
