@@ -80,7 +80,7 @@ function Evaluatedata() {
           </div>
           <div className="eva-6">
             <div className="eva-7">
-              <input type="text" placeholder="TYPE A COMMENTS" style={{ paddingLeft: "20px"}}/>
+              <input type="text" placeholder="TYPE A COMMENTS" style={{ paddingLeft: "20px", border:"none"}}/>
             </div>
           </div>
           <div

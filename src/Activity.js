@@ -8,6 +8,8 @@ import Evaluate from "./Evaluate";
 import { Dropdown } from "react-bootstrap";
 import {Link} from 'react-router-dom'
 import './Activity.css';
+import backgroundimg from "./images/Recruitment jobs page 3.png";
+
 
 
 function Activity() {
@@ -28,7 +30,11 @@ function Activity() {
     
   };
   return (
-    <div style={{ overflow: "auto" }} className="upload-back">
+    <div style={{ overflow: "auto" }}>
+      <Link to="/Recrutimentmain">
+        {" "}
+        <img src={backgroundimg} />
+      </Link>
       <Offcanvas
         show="true"
         onHide={handleClose}

@@ -146,7 +146,7 @@ function RecrutmentMain() {
                 </Link>
               </div>
               <div className="bag" style={{ backgroundColor: "#ffffff" }}>
-                <Link to="/Candidate">
+                <Link to="/Candidate" style={{textDecoration:"none", ListStyle:"none"}}>
                   <div style={{ display: "flex", flexDirection: "column" }}>
                     <img src={candidate} className="bag-icon-1" />
                     <p
@@ -163,7 +163,7 @@ function RecrutmentMain() {
                 </Link>
               </div>
               <div className="bag" style={{ backgroundColor: "#ffffff" }}>
-                <Link to="/Hire">
+                <Link to="/Hire" style={{textDecoration:"none", ListStyle:"none"}}>
                   <div style={{ display: "flex", flexDirection: "column" }}>
                     <img src={setting} className="bag-icon-2" />
                     <p
@@ -274,8 +274,7 @@ function RecrutmentMain() {
                 >
                   Published
                 </Dropdown.Toggle>
-
-                <Dropdown.Menu style={{ marginLeft: "7rem" }}>
+                <Dropdown.Menu style={{ marginLeft: "8.5rem",}}>
                   <Dropdown.Item href="#/action-1">
                     {" "}
                     <div style={{ display: "flex" }}>
@@ -286,7 +285,7 @@ function RecrutmentMain() {
                         value="Car"
                       />
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
+                        Published
                       </h6>
                     </div>
                   </Dropdown.Item>
@@ -300,7 +299,7 @@ function RecrutmentMain() {
                         value="Car"
                       />
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
+                        Internal Used
                       </h6>
                     </div>
                   </Dropdown.Item>
@@ -314,7 +313,7 @@ function RecrutmentMain() {
                         value="Car"
                       />
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
+                        Closed
                       </h6>
                     </div>
                   </Dropdown.Item>

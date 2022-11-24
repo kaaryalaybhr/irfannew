@@ -130,21 +130,17 @@
     position: relative;
     left: -18%;
 }
-.re-down{position: relative;
+.re-down{
     margin-left: 40%;
     display: flex;
-flex-wrap: wrap;
-align-items: center;
-position: relative;
-width: 160px;
-height: 54px;
-border-radius: 10px;
+    align-items: center;
+    width: 160px;
+    height: 54px;
+    border-radius: 10px;
 }
 .re-down:focus{
     outline:0px !important;
-    -webkit-appearance:none;
-    box-shadow: none !important;
-    
+    box-shadow: none !important;  
 }
 .reci-tog{
     left: 0px;

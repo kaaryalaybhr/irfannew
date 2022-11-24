@@ -6,7 +6,7 @@ import Comment from "./Comment";
 import { Link } from "react-router-dom";
 import Activity from "./Activity";
 import Profiledetails from "./Profiledetails";
-
+import backgroundimg from "./images/Recruitment jobs page 3.png";
 import { Dropdown } from "react-bootstrap";
 import Commentdata from "./Commentdata";
 
@@ -24,7 +24,11 @@ function Evaluate() {
 
   const showdata = (e) => {};
   return (
-    <div style={{ overflow: "auto" }} className="upload-back">
+    <div style={{ overflow: "auto" }}>
+      <Link to="/Recrutimentmain">
+        {" "}
+        <img src={backgroundimg} />
+      </Link>
       <Offcanvas
         show="true"
         onHide={handleClose}

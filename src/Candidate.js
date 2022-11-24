@@ -253,12 +253,11 @@ export default function Userdata() {
                 variant="success"
                 id="dropdown-basic"
                 className="dropdown__status"
-                style={{ marginLeft: "4%", marginTop: "5%" }}
               >
                 All Jobs
               </Dropdown.Toggle>
 
-              <Dropdown.Menu style={{ marginLeft: "7rem" }}>
+              <Dropdown.Menu style={{ marginLeft: "6rem" }}>
                 <Dropdown.Item href="#/action-1">
                   {" "}
                   <div style={{ display: "flex" }}>
@@ -313,7 +312,6 @@ export default function Userdata() {
                 variant="success"
                 id="dropdown-basic"
                 className="dropdown__status"
-                style={{ marginLeft: "-17%", marginTop: "5%" }}
               >
                 All Status
               </Dropdown.Toggle>
@@ -372,13 +370,11 @@ export default function Userdata() {
               <Dropdown.Toggle
                 variant="success"
                 id="dropdown-basic"
-                className="dropdown__status"
-                style={{ marginLeft: "-11%", marginTop: "5%" }}
-              >
+                className="dropdown__status">
                 All Tags
               </Dropdown.Toggle>
 
-              <Dropdown.Menu style={{ marginLeft: "7rem" }}>
+              <Dropdown.Menu style={{ marginLeft: "6rem" }}>
                 <Dropdown.Item href="#/action-1">
                   {" "}
                   <div style={{ display: "flex" }}>
@@ -432,13 +428,11 @@ export default function Userdata() {
               <Dropdown.Toggle
                 variant="success"
                 id="dropdown-basic"
-                className="dropdown__status"
-                style={{ marginLeft: "-17%", marginTop: "5%" }}
-              >
+                className="dropdown__status">
                 All Sources
               </Dropdown.Toggle>
 
-              <Dropdown.Menu style={{ marginLeft: "7rem" }}>
+              <Dropdown.Menu style={{ marginLeft: "8rem" }}>
                 <Dropdown.Item href="#/action-1">
                   {" "}
                   <div style={{ display: "flex" }}>
@@ -492,13 +486,11 @@ export default function Userdata() {
               <Dropdown.Toggle
                 variant="success"
                 id="dropdown-basic"
-                className="dropdown__status"
-                style={{ marginLeft: "-17%", marginTop: "6%" }}
-              >
+                className="dropdown__status">
                 All Skills
               </Dropdown.Toggle>
 
-              <Dropdown.Menu style={{ marginLeft: "7rem" }}>
+              <Dropdown.Menu style={{ marginLeft: "6rem" }}>
                 <Dropdown.Item href="#/action-1">
                   {" "}
                   <div style={{ display: "flex" }}>

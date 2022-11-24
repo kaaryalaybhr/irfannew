@@ -286,7 +286,7 @@ function Commonnavbar() {
   const showdata = (e) => {};
   return (
     <div style={{ overflow: "auto" }}>
-      <Link to="/Recrutiment">
+      <Link to="/Recrutimentmain">
         {" "}
         <img src={backgroundimg} />
       </Link>
@@ -626,7 +626,7 @@ function Commonnavbar() {
                           aria-describedby="emailHelp"
                           placeholder="Tags"
                           className="bas-form-enter-2"
-                          style={{ width: "95%", paddingLeft:"2%" }}
+                          style={{ width: "95%", paddingLeft:"2%",opacity:"0.5" }}
                           name="tag"
                           onChange={handleChange6}
                         />
@@ -639,6 +639,7 @@ function Commonnavbar() {
                         id="freeform"
                         name="freeform"
                         className="bas-txt-upload"
+                        style={{opacity:"0.5" }}
                       ></textarea>
                       <div className="bos-cover-1">
                         <p className="bos-letter">Cover letter</p>
@@ -647,7 +648,7 @@ function Commonnavbar() {
                         id="freeform"
                         name="freeform"
                         className="bas-txt-upload"
-                        style={{ height: "6rem" }}
+                        style={{ height: "6rem",opacity:"0.5" }}
                       ></textarea>
                     </div>
                   </div>

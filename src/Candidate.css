@@ -13,19 +13,19 @@
      background-color: #EEEEEE;
 
 }
- /* input[type=checkbox] {
+  input[type=checkbox] {
           accent-color: #003666;
           
-        }*/
+        }
 input[type=checkbox]:focus{
     background-color: #003666 !important;
 } 
  
 .changefocus input:focus{
-    background-color: #EEEEEE !important;
+    background-color: #003666 !important;
 }
 .changefocus:focus{
-    background-color: #EEEEEE !important;
+    background-color: #003666 !important;
 }
 .search-bar5 {
     position: relative;

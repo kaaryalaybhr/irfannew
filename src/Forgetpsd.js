@@ -315,7 +315,7 @@ function Forgetpsd() {
                 ) : (
                   <Link
                     onClick={() => {
-                                     alert("Please enter the fields")
+                                     alert("Please enter the Password")
                     }}
                     style={{ width: "50%" }}
                   >

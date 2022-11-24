@@ -20,6 +20,7 @@
     width: 30%;
     background-color: #003666;
     margin-top: 5%;
+    border: 0px;
     border-radius: 10px;
 }
 .btn--2:hover{

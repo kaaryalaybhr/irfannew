@@ -9,6 +9,8 @@ import Profiledetails from "./Profiledetails";
 import './Evaluate.css'
 import { Dropdown } from "react-bootstrap";
 import Evaluatedata from "./Evaluatedata";
+import backgroundimg from "./images/Recruitment jobs page 3.png";
+
 
 function Evaluate() {
   const [name, setname] = useState("Vishal Kapoor");
@@ -24,7 +26,11 @@ function Evaluate() {
 
   const showdata = (e) => {};
   return (
-    <div style={{ overflow: "auto" }} className="upload-back">
+    <div style={{ overflow: "auto" }}>
+      <Link to="/Recrutimentmain">
+        {" "}
+        <img src={backgroundimg} />
+      </Link>
       <Offcanvas
         show="true"
         onHide={handleClose}
