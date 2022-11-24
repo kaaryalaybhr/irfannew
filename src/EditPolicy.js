@@ -117,6 +117,7 @@ function EditPolicy() {
                   borderRadius: "10px",
                   height: "50px",
                   paddingLeft: "10px",
+                  backgroundColor:"#f9f9f9"
                 }}
                 placeholder="Engagement"
                 className="timeoff__input_1"
@@ -130,6 +131,7 @@ function EditPolicy() {
                   borderRadius: "10px",
                   height: "50px",
                   paddingLeft: "10px",
+                  backgroundColor:"#f9f9f9"
                 }}
                 placeholder=""
                 className="timeoff__input_1"
@@ -142,6 +144,7 @@ function EditPolicy() {
                   borderRadius: "10px",
                   height: "80px",
                   paddingLeft: "10px",
+                  backgroundColor:"#f9f9f9"
                 }}
                 placeholder="Description (optional)"
                 className="textarea__editpolicy"

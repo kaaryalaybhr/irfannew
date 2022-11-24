@@ -34,6 +34,7 @@ function Editholiday() {
                   borderRadius: "10px",
                   height: "50px",
                   paddingLeft: "10px",
+                  backgroundColor:"#F8F9FB"
                 }}
                 placeholder="New Year's Day"
                 className="timeoff__input_1"
@@ -79,7 +80,7 @@ function Editholiday() {
                       height: "40px",
                       marginLeft:'3.5%'
                     }}
-                    className="timeoff-dateinput"
+                    className="timeoff-dat"
                   />
                   <input
                     id="dateRequired"
@@ -92,7 +93,7 @@ function Editholiday() {
                       height: "40px",
                       marginLeft:'13%'
                     }}
-                    className="timeoff-dateinput"
+                    className="timeoff-dat"
                   />
                 </div>
               </div>

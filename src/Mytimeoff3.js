@@ -538,7 +538,7 @@ function Mytimeoff3() {
                     <div className="timeoff-line-2"></div>
                   ) : (
                     <div
-                      className="timeoff-line-2"
+                      className="timeoff-as-2"
                       style={{ marginTop: "1%" }}
                     ></div>
                   )}

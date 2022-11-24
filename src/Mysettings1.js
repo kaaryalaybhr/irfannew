@@ -11,7 +11,7 @@ import { Link } from "react-router-dom";
 import star from "./images/star 1.png";
 import "./mysettings.css";
 import Dropdown from "react-bootstrap/Dropdown";
-import cloudtype from "./images/cloudtype.png";
+import cloud from "./images/Frame 150.png";
 import Maskjob4 from "./images/Mask group--1.png";
 import off1 from "./images/clock-out.png";
 import edit from "./images/ed-1.png";
@@ -269,7 +269,7 @@ function Mysettings1() {
               <div
                 className="myrequest"
                 style={{
-                  backgroundColor: "#EEEEEE",
+                  backgroundColor: "#FAFAFA",
                   borderRadius: "5px",
                   border: "none",
                   width: "250px",
@@ -303,7 +303,7 @@ function Mysettings1() {
               <div
                 className="myrequest"
                 style={{
-                  background: "#EEEEEE",
+                  background: "#FAFAFA",
                   color: "#ffffff",
                   borderRadius: "5px",
                   border: "none",
@@ -371,11 +371,11 @@ function Mysettings1() {
         </div>
         <div
           className="rec-drop"
-          style={{ marginLeft: "0%", position: "relative", left: "2.5%" }}
+          style={{ marginTop: "0%", position: "relative", left: "2.5%" }}
         >
           <Dropdown
             className="rec-dow"
-            style={{ border: "none", outline: "none" }}
+            style={{ border: "none", outline: "none",paddingBottom:"2rem" }}
             multiple
           >
             <Dropdown.Toggle
@@ -383,6 +383,7 @@ function Mysettings1() {
                 backgroundColor: " #FAFAFA",
                 color: "black",
                 border: "none",
+                marginTop:"1rem"
               }}
               id="dropdown-basic"
               className="rec-tog"
@@ -391,7 +392,7 @@ function Mysettings1() {
               All Status
             </Dropdown.Toggle>
 
-            <Dropdown.Menu style={{ color: "black", marginLeft: "2rem" }}>
+            <Dropdown.Menu style={{ color: "black", marginLeft: "6.2rem",marginTop:"0rem" }}>
               <Dropdown.Item
                 href="#/action-1"
                 style={{ color: "black" }}
@@ -439,8 +440,9 @@ function Mysettings1() {
               </Dropdown.Item>
             </Dropdown.Menu>
           </Dropdown>
+          <img src={cloud}  className="clou"/>
         </div>
-        <div className="mysetting1__data" style={{ marginTop: "2%" }}>
+        <div className="mysetting1__data" style={{ marginTop: "1%" }}>
           <div
             className="mysetting1__data_1"
             style={{

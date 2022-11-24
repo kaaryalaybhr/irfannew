@@ -68,12 +68,13 @@ function Multiday() {
                   <div
                     class="dropdown-menu"
                     aria-labelledby="dropdownMenu2"
-                    style={{ marginLeft: "28rem" }}
+                    style={{ marginLeft: "31.5rem" }}
                   >
                     <button
                       class="dropdown-item timeoff--1"
                       type="button"
                       onClick={() => storedata1("ANNUAL")}
+                      style={{fontFamily:"inter"}}
                     >
                       ANNUAL
                     </button>
@@ -81,6 +82,7 @@ function Multiday() {
                       class="dropdown-item timeoff--1"
                       type="button"
                       onClick={() => storedata1("ENGAGEMENT")}
+                      style={{fontFamily:"inter"}}
                     >
                       ENGAGEMENT
                     </button>
@@ -89,6 +91,7 @@ function Multiday() {
                       class="dropdown-item timeoff--1"
                       type="button"
                       onClick={() => storedata1("RELATIVE FUNERAL")}
+                      style={{fontFamily:"inter"}}
                     >
                       RELATIVE FUNERAL
                     </button>
@@ -96,6 +99,7 @@ function Multiday() {
                       class="dropdown-item timeoff--1"
                       type="button"
                       onClick={() => storedata1("SICK LEAVE (UNPAID)")}
+                      style={{fontFamily:"inter"}}
                     >
                       SICK LEAVE (UNPAID)
                     </button>
@@ -197,7 +201,7 @@ function Multiday() {
               }}
             >
               <div
-                className="rec-drop timeoff-date"
+                className="rec-drop "
                 style={{
                   marginLeft: "0%",
                   position: "relative",
@@ -211,7 +215,7 @@ function Multiday() {
                   type="date"
                   name="dateRequired"
                   defaultValue={defaultValue}
-                  className="timeoff-dateinput"
+                  className="timeoff-dat"
                 />
               </div>
               <div

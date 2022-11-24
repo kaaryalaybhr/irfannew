@@ -276,6 +276,7 @@ function Mytimeoff() {
               display: "flex",
               flexDirection: "row",
               position: "relative",
+              marginTop:"-1%"
             }}
           >
             <p className="dash-time-p">You have 5.323 Annual days left.</p>
@@ -510,7 +511,7 @@ function Mytimeoff() {
         <div className="timeoff-data">
           <div
             className="timeoff-heading"
-            style={{ marginTop: "0.5%", marginBottom: "1%" }}
+            style={{ marginTop: "0.7%", marginBottom: "1%" }}
           >
             <div className="timeoff-head-1">
               <p>Form</p>
@@ -569,7 +570,6 @@ function Mytimeoff() {
                           style={{ height: "20px", width: "20px" }}
                         />
                       </label>
-                      <input type="file" id="time-input" />
                     </div>
                   </div>
                   <div className="timeoff-line-2"></div>

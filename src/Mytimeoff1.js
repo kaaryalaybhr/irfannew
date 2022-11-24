@@ -85,7 +85,7 @@ function Mytimeoff1() {
             <img
               src={searchbar}
               className="search"
-              style={{ opacity: opac, position: "relative", marginTop: "0%" }}
+              style={{ opacity: opac, position: "relative", marginTop: "0.1%" }}
             />
 
             <input
@@ -507,19 +507,19 @@ function Mytimeoff1() {
             className="timeoff-heading"
             style={{ marginTop: "0.5%", marginBottom: "1%" }}
           >
-            <div className="timeoff-head-1">
+            <div className="timeoff-head-1" style={{paddingTop:"1.6%"}}>
               <p>Date</p>
             </div>
-            <div className="timeoff-head-1">
+            <div className="timeoff-head-1" style={{paddingTop:"1.6%"}}>
               <p>Event</p>
             </div>
-            <div className="timeoff-head-1">
+            <div className="timeoff-head-1" style={{paddingTop:"1.6%"}}>
               <p>Type</p>
             </div>
-            <div className="timeoff-head-1" style={{ width: "15%" }}>
+            <div className="timeoff-head-1" style={{ width: "15%", paddingTop:"1.6%" }}>
               <p>Changed By</p>
             </div>
-            <div className="timeoff-head-1" style={{ width: "15%" }}>
+            <div className="timeoff-head-1" style={{ width: "15%", paddingTop:"1.6%" }}>
               <p style={{ width: "100%" }}>Change (days)</p>
             </div>
           </div>

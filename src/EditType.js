@@ -1,6 +1,6 @@
 import React from "react";
 import "./Editholidat.css";
-import './EditType'
+import './EditType.css'
 import ellipse49 from './images/Ellipse 49.png';
 import ellipse50 from './images/Ellipse 50.png';
 import { Link } from "react-router-dom";
@@ -73,6 +73,7 @@ function EditType() {
                   borderRadius: "10px",
                   height: "50px",
                   paddingLeft: "10px",
+                  backgroundColor:"#f9f9f9"
                 }}
                 placeholder="Engagement"
                 className="timeoff__input_1"

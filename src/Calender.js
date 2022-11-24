@@ -23,6 +23,8 @@ import Dropdown from "react-bootstrap/Dropdown";
 import cloudtype from "./images/cloudtype.png";
 import Maskjob4 from "./images/Mask group--1.png";
 import off1 from "./images/clock-out.png";
+import image26 from './images/a (1).png';
+import image27 from './images/a (2).png';
 import { Container } from "react-bootstrap";
 import "./Mytimeoff.css";
 
@@ -470,24 +472,26 @@ function Calender() {
                 className="timeoff-dateinput"
               />
             </div>
-            <div className="new-jab" style={{ marginTop: "-0.5%" }}>
-              <Link
-                style={{ textDecoration: "none", listStyle: "none" }}
-                to="/Timeoffnewreq"
-              >
+            <div className="iccc" style={{ marginTop: "-0.7%" }}>
                 <div div className="user-job">
                   <div>
                     {" "}
+                    
                     <img
-                      src={Maskjob4}
-                      style={{ marginLeft: "15px", marginTop: "10px" }}
+                      src={image26}
+                      style={{ marginLeft: "15px", marginTop: "10px", width:"35px" }}
                     />
                   </div>
-                  <div className="post">
-                    <p>NEW REQUEST</p>
+                  <div>
+                    {" "}
+                    <Link to="/Mytimeoff3">
+                    <img
+                      src={image27}
+                      style={{ marginLeft: "15px", marginTop: "10px", width:"35px" }}
+                    />
+                    </Link>
                   </div>
                 </div>
-              </Link>
             </div>
           </div>
         </div>

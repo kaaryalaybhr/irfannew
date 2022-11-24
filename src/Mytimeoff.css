@@ -56,29 +56,31 @@
 
 
 .timeoff-date{
- 
 padding: 8px 12px;
 gap: 10px;
 background: #FAFAFA;
 border: 1px solid #EEEEEE;
 border-radius: 10px;
 }
+.iccc{
+    position: relative;
+    margin-left: 3rem;
 
+}
 .timeoff-dateinput{
     width: 100%;
     height: 100%;
     border: none !important;
-   
-background: #FAFAFA;
-font-family: 'Inter';
-font-style: normal;
-font-weight: 400;
-font-size: 16px;
-line-height: 24px;
-text-align: center;
-letter-spacing: 0.2px;
-color: #455560 !important;
-
+    background: #FAFAFA;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    padding-bottom: 1.3rem;
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+    letter-spacing: 0.2px;
+    color: #455560 !important;
 }
 
 .timeoff-dateinput:focus{
@@ -117,13 +119,13 @@ justify-content: center;
 
 .myrequest p{
     margin-top: 6%;
-font-family: 'Inter';
-font-style: normal;
-font-weight: 700;
-font-size: 18px;
-line-height: 24px;
-letter-spacing: 0.2px;
-color: #E0791B;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+    color: white;
 }
 
 .timeoff-center-1{
@@ -152,7 +154,7 @@ border-radius: 20px;
 }
 .timeoff-head-1{
     box-sizing: border-box;
- padding-top: 1%;
+ padding-top: 1.3%;
 display: flex;
 flex-direction: row;
 align-items: center;
@@ -228,8 +230,8 @@ color: #000000;
     align-items: center;
     text-align: center;
     justify-content: center;
-    margin-left: 3%;
-    width: 94.5%;
+    margin-left: 0%;
+    width: 100%;
     border-bottom: 1px solid rgba(0, 0, 0, 0.1);
 }
 

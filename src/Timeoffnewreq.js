@@ -50,7 +50,7 @@ function Timeoffnewreq() {
                 <p>Select Type</p>
               </div>
               <div style={{ width: "100%", marginLeft: "1.5%" }}>
-                <div class="dropdown" style={{ width: "100%" }}>
+                <div class="dropdown" style={{ width: "100%",}}>
                   <button
                     class="btn dropdown-toggle profile--new dropdowns__timeoff"
                     type="button"
@@ -60,7 +60,6 @@ function Timeoffnewreq() {
                     aria-expanded="false"
                     style={{
                       width: "102%",
-
                       fontFamily: "Inter",
                       opacity: "0.5",
                     }}
@@ -70,12 +69,13 @@ function Timeoffnewreq() {
                   <div
                     class="dropdown-menu"
                     aria-labelledby="dropdownMenu2"
-                    style={{ marginLeft: "28rem" }}
+                    style={{ marginLeft: "31.5rem" }}
                   >
                     <button
                       class="dropdown-item timeoff--1"
                       type="button"
                       onClick={() => storedata1("ANNUAL")}
+                      style={{fontFamily:"inter"}}
                     >
                       ANNUAL
                     </button>
@@ -83,6 +83,7 @@ function Timeoffnewreq() {
                       class="dropdown-item timeoff--1"
                       type="button"
                       onClick={() => storedata1("ENGAGEMENT")}
+                      style={{fontFamily:"inter"}}
                     >
                       ENGAGEMENT
                     </button>
@@ -91,6 +92,7 @@ function Timeoffnewreq() {
                       class="dropdown-item timeoff--1"
                       type="button"
                       onClick={() => storedata1("RELATIVE FUNERAL")}
+                      style={{fontFamily:"inter"}}
                     >
                       RELATIVE FUNERAL
                     </button>
@@ -98,6 +100,7 @@ function Timeoffnewreq() {
                       class="dropdown-item timeoff--1"
                       type="button"
                       onClick={() => storedata1("SICK LEAVE (UNPAID)")}
+                      style={{fontFamily:"inter"}}
                     >
                       SICK LEAVE (UNPAID)
                     </button>
@@ -198,7 +201,7 @@ function Timeoffnewreq() {
               }}
             >
               <div
-                className="rec-drop timeoff-date"
+                className="rec-drop timeoff "
                 style={{
                   marginLeft: "0%",
                   position: "relative",
@@ -212,7 +215,7 @@ function Timeoffnewreq() {
                   type="date"
                   name="dateRequired"
                   defaultValue={defaultValue}
-                  className="timeoff-dateinput"
+                  className="timeoff-dat"
                 />
               </div>
               <div

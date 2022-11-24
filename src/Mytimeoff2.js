@@ -6,8 +6,8 @@ import off from "./images/off.png";
 import settings from "./images/settings-1.png";
 import mytimeoff from "./images/my timeoff (2).png";
 import searchbar from "./images/search_black_24dp 1.png";
-import image26 from './images/image 26.png';
-import image27 from './images/image 27.png';
+import image26 from './images/a (1).png';
+import image27 from './images/a (2).png';
 import { Link } from "react-router-dom";
 import star from "./images/star 1.png";
 import Dropdown from "react-bootstrap/Dropdown";
@@ -465,24 +465,25 @@ function Mytimeoff2() {
                 className="timeoff-dateinput"
               />
             </div>
-            <div className="new-jab" style={{ marginTop: "-0.5%" }}>
-              <Link
-                style={{ textDecoration: "none", listStyle: "none" }}
-                to="/Timeoffnewreq"
-              >
+            <div className="iccc" style={{ marginTop: "-0.7%" }}>
                 <div div className="user-job">
                   <div>
                     {" "}
+                    <Link to="/Mytimeoff16">
                     <img
-                      src={Maskjob4}
-                      style={{ marginLeft: "15px", marginTop: "10px" }}
+                      src={image26}
+                      style={{ marginLeft: "15px", marginTop: "10px", width:"35px" }}
+                    />
+                    </Link>
+                  </div>
+                  <div>
+                    {" "}
+                    <img
+                      src={image27}
+                      style={{ marginLeft: "15px", marginTop: "10px", width:"35px" }}
                     />
                   </div>
-                  <div className="post">
-                    <p>NEW REQUEST</p>
-                  </div>
                 </div>
-              </Link>
             </div>
           </div>
         </div>

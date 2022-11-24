@@ -70,7 +70,7 @@ function EditEligibility() {
                   aria-expanded="false"
                   style={{
                     width: "100%",
-
+                    backgroundColor:"#f9f9f9",
                     fontFamily: "Inter",
                     opacity: "0.5",
                   }}
@@ -80,7 +80,7 @@ function EditEligibility() {
                 <div
                   class="dropdown-menu"
                   aria-labelledby="dropdownMenu2"
-                  style={{ marginLeft: "28rem" }}
+                  style={{ marginLeft: "29rem" }}
                 >
                   <button
                     class="dropdown-item timeoff--1"

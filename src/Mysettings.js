@@ -15,7 +15,6 @@ import Maskjob4 from "./images/Mask group--1.png";
 import off1 from "./images/clock-out.png";
 import edit from './images/ed-1.png';
 import delete1 from './images/delete-1.png'
-
 import "./Mytimeoff.css";
 function Mysettings() {
   const [data, setdata] = useState(true);
@@ -267,7 +266,7 @@ function Mysettings() {
               <div
                 className="myrequest"
                 style={{
-                  backgroundColor: "#EEEEEE",
+                  backgroundColor: "#FAFAFA",
                   borderRadius: "5px",
                   border: "none",
                   width: "250px",
@@ -280,6 +279,7 @@ function Mysettings() {
                     fontWeight: "400",
                     marginTop: "8.5%",
                     paddingTop: "5%",
+                    color:"#e0791B"
                   }}
                 >
                   Holidays
@@ -298,7 +298,7 @@ function Mysettings() {
               <div
                 className="myrequest"
                 style={{
-                  background: "#EEEEEE",
+                  background: "#FAFAFA",
                   color: "#ffffff",
                   borderRadius: "5px",
                   border: "none",
@@ -348,15 +348,15 @@ function Mysettings() {
             <div
               class="dropdown-menu"
               aria-labelledby="dropdownMenuButton"
-              style={{ marginLeft: "11rem", marginTop: "0.6rem" }}
+              style={{ marginLeft: "17rem", marginTop: "0rem" }}
             >
-              <a class="dropdown-item" href="#">
+              <a class="dropdown-item" href="#"  style={{fontFamily:"inter"}}>
                 Action
               </a>
-              <a class="dropdown-item" href="#">
+              <a class="dropdown-item" href="#"  style={{fontFamily:"inter"}}>
                 Another action
               </a>
-              <a class="dropdown-item" href="#">
+              <a class="dropdown-item" href="#"  style={{fontFamily:"inter"}}>
                 Something else here
               </a>
             </div>
@@ -376,16 +376,16 @@ function Mysettings() {
             <div
               class="dropdown-menu"
               aria-labelledby="dropdownMenuButton"
-              style={{ marginLeft: "5rem", marginTop: "0.6rem" }}
+              style={{ marginLeft: "6rem", marginTop: "0rem" }}
             >
-              <a class="dropdown-item" href="#">
-                Action
+              <a class="dropdown-item" href="#" style={{fontFamily:"inter"}}>
+                2022
               </a>
-              <a class="dropdown-item" href="#">
-                Another action
+              <a class="dropdown-item" href="#"  style={{fontFamily:"inter"}}>
+                2023
               </a>
-              <a class="dropdown-item" href="#">
-                Something else here
+              <a class="dropdown-item" href="#"  style={{fontFamily:"inter"}}>
+               2024
               </a>
             </div>
           </div>
