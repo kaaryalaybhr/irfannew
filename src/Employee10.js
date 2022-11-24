@@ -321,25 +321,29 @@ function Employee() {
           </div>
           </div>  
           <div className="Employee10-6" style={{ marginLeft: "24%", paddingBottom: "5%" }}>
-            <button className="  Employee10-7" style={{ borderRadius: "10px", border:"none" }}>
-              <Link
-                to=""
+          <Link
+                to="/employee9"
                 style={{ textDecoration: "none", color: "white", border:"none" }}
               >
+            <button className="  Employee10-7" style={{ borderRadius: "10px", border:"none" }}>
+              
                 Save
-              </Link>
+              
             </button>
+            </Link>
+            <Link
+                to="/employee9"
+                style={{ textDecoration: "none", color: "white", border:"none" }}
+              >
             <button
               className="  Employee10-7"
               style={{ borderRadius: "10px", marginLeft: "5%", border:"none" }}
             >
-              <Link
-                to=""
-                style={{ textDecoration: "none", color: "white", border:"none" }}
-              >
+              
                 Cancel
-              </Link>
+              
             </button>
+            </Link>
           </div> 
    </div>
     </div>

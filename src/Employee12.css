@@ -164,3 +164,32 @@
 .Employee12-8:hover .Employee12-12{
     background-color: #ffffff !important;
 }
+.employee__line{
+    margin-top: 2%;
+    width: 100%;
+    border-bottom: 1px solid #003666;
+}
+
+.Employee12-8:hover .employee__line{
+    width: 100%;
+    border-bottom: 1px solid #ffffff;
+}
+
+.employee__p p{
+    align-items: center;
+    text-align: center;
+    margin-top: 3%;
+font-family: 'Inter';
+font-style: normal;
+font-weight: 300;
+font-size: 15px;
+line-height: 18px;
+text-transform: capitalize;
+
+color: #003666;
+}
+
+
+.Employee12-8:hover .employee__p p{
+    color: #FFFFFF;
+}

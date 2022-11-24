@@ -161,7 +161,7 @@ export default function Userdata() {
             </div>
             <div className="rec-drop"style={{ marginLeft: "1%", position: "relative", left: "20%" }}>
               <div className="Employee5-7">
-              <Link to="/Employee6" className='Employee5-50'>
+              <Link to="/Employee11" className='Employee5-50'>
                 <button style={{ backgroundColor: " #FAFAFA",color: "#003666", border: "none", }} className="Employee5-8" >
                   Accounts settings
                 </button>

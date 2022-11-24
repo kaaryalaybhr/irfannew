@@ -116,6 +116,7 @@
     height: 2.5rem;
     font-size: 15px;
     border: none;
+    justify-content: space-between;
     left: 37rem;
     font-family: 'inter';
     top: -3.5rem;

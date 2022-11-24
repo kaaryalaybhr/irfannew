@@ -202,7 +202,7 @@ export default function Userdata() {
               </Link>
             </div>
             <div className="BGG" style={{ backgroundColor: "#ffffff" }}>
-              <Link to="/Candidate">
+              <Link to="/Candidate" style={{textDecoration:"none"}}>
                 <div style={{ display: "flex", flexDirection: "column" }}>
                   <img src={candidate} className="BGG-icon-1" />
                   <p
@@ -219,7 +219,7 @@ export default function Userdata() {
               </Link>
             </div>
             <div className="BGG" style={{ backgroundColor: "#ffffff" }}>
-              <Link to="/Hire">
+              <Link to="/Hire" style={{textDecoration:"none"}}>
                 <div style={{ display: "flex", flexDirection: "column" }}>
                   <img src={setting} className="BGG-icon-2" />
                   <p
@@ -637,13 +637,12 @@ export default function Userdata() {
           <TableHead>
             <TableRow>
               <TableCell>
-                <Dropdown style={{ marginTop: "2%" }}>
+                <Dropdown style={{ marginTop: "2%", marginLeft: "15%" }}>
                   <Dropdown.Toggle
                     variant="success"
                     id="dropdown-basic"
                     className="dropdown__status"
                     style={{
-                      marginLeft: "15%",
                       marginTop: "4.2%",
                       fontSize: "16px",
                     }}
@@ -651,7 +650,7 @@ export default function Userdata() {
                     Employee Name
                   </Dropdown.Toggle>
 
-                  <Dropdown.Menu style={{ marginLeft: "8rem" }}>
+                  <Dropdown.Menu style={{ marginLeft: "9rem" }}>
                     <Dropdown.Item href="#/action-1">
                       {" "}
                       <div style={{ display: "flex" }}>
@@ -698,13 +697,12 @@ export default function Userdata() {
                 </Dropdown>
               </TableCell>
               <TableCell>
-                <Dropdown style={{ marginTop: "2%" }}>
+                <Dropdown style={{ marginTop: "2%", marginLeft: "17%"  }}>
                   <Dropdown.Toggle
                     variant="success"
                     id="dropdown-basic"
                     className="dropdown__status"
                     style={{
-                      marginLeft: "17%",
                       marginTop: "4.2%",
                       fontSize: "16px",
                     }}
@@ -712,7 +710,7 @@ export default function Userdata() {
                     Job Title
                   </Dropdown.Toggle>
 
-                  <Dropdown.Menu style={{ marginLeft: "5rem" }}>
+                  <Dropdown.Menu style={{ marginLeft: "5.2rem" }}>
                     <Dropdown.Item href="#/action-1">
                       {" "}
                       <div style={{ display: "flex" }}>
@@ -759,13 +757,13 @@ export default function Userdata() {
                 </Dropdown>
               </TableCell>
               <TableCell>
-                <Dropdown style={{ marginTop: "2%" }}>
+                <Dropdown style={{ marginTop: "2%",marginLeft: "17%", }}>
                   <Dropdown.Toggle
                     variant="success"
                     id="dropdown-basic"
                     className="dropdown__status"
                     style={{
-                      marginLeft: "15%",
+                      
                       marginTop: "4.2%",
                       fontSize: "16px",
                     }}
@@ -773,7 +771,7 @@ export default function Userdata() {
                     Line Manager
                   </Dropdown.Toggle>
 
-                  <Dropdown.Menu style={{ marginLeft: "6rem" }}>
+                  <Dropdown.Menu style={{ marginLeft: "7.7rem" }}>
                     <Dropdown.Item href="#/action-1">
                       {" "}
                       <div style={{ display: "flex" }}>
@@ -820,13 +818,13 @@ export default function Userdata() {
                 </Dropdown>
               </TableCell>
               <TableCell>
-                <Dropdown style={{ marginTop: "2%" }}>
+                <Dropdown style={{ marginTop: "2%",marginLeft: "19%", }}>
                   <Dropdown.Toggle
                     variant="success"
                     id="dropdown-basic"
                     className="dropdown__status"
                     style={{
-                      marginLeft: "15%",
+                      
                       marginTop: "4.2%",
                       fontSize: "16px",
                     }}
@@ -834,7 +832,7 @@ export default function Userdata() {
                     Joining Date
                   </Dropdown.Toggle>
 
-                  <Dropdown.Menu style={{ marginLeft: "5rem" }}>
+                  <Dropdown.Menu style={{ marginLeft: "7.2rem" }}>
                     <Dropdown.Item href="#/action-1">
                       {" "}
                       <div style={{ display: "flex" }}>
@@ -881,13 +879,13 @@ export default function Userdata() {
                 </Dropdown>
               </TableCell>
               <TableCell>
-                <Dropdown style={{ marginTop: "2%" }}>
+                <Dropdown style={{ marginTop: "2%",marginLeft: "22%", }}>
                   <Dropdown.Toggle
                     variant="success"
                     id="dropdown-basic"
                     className="dropdown__status"
                     style={{
-                      marginLeft: "18%",
+                      
                       marginTop: "4.2%",
                       fontSize: "16px",
                     }}
@@ -895,7 +893,7 @@ export default function Userdata() {
                     Office
                   </Dropdown.Toggle>
 
-                  <Dropdown.Menu style={{ marginLeft: "2rem" }}>
+                  <Dropdown.Menu style={{ marginLeft: "4rem" }}>
                     <Dropdown.Item href="#/action-1">
                       {" "}
                       <div style={{ display: "flex" }}>
@@ -942,13 +940,13 @@ export default function Userdata() {
                 </Dropdown>
               </TableCell>
               <TableCell>
-                <Dropdown style={{ marginTop: "2%" }}>
+                <Dropdown style={{ marginTop: "2%",marginLeft: "13%", }}>
                   <Dropdown.Toggle
                     variant="success"
                     id="dropdown-basic"
                     className="dropdown__status"
                     style={{
-                      marginLeft: "13%",
+                      
                       marginTop: "4.2%",
                       fontSize: "16px",
                     }}
@@ -956,7 +954,7 @@ export default function Userdata() {
                     Employee Status
                   </Dropdown.Toggle>
 
-                  <Dropdown.Menu style={{ marginLeft: "8rem" }}>
+                  <Dropdown.Menu style={{ marginLeft: "9.2rem" }}>
                     <Dropdown.Item href="#/action-1">
                       {" "}
                       <div style={{ display: "flex" }}>

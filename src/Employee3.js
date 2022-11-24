@@ -168,7 +168,7 @@ function NewProfile() {
   /* validations complete*/
 
   return (
-    <div style={{ overflow: "auto" }} className="upload-back1">
+    <div style={{ overflow: "hidden" }} className="upload-back1">
       <div>
         <div className="n">
           <div style={{ marginTop: "2%" }}>

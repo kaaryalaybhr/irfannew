@@ -164,7 +164,7 @@ function Employee() {
   /* validations complete*/
 
   return (
-    <div style={{ overflow: "auto" }} className="upload-back2">
+    <div style={{ overflow: "hidden" }} className="upload-back2">
       <div>
         <div className="newpr">
           <div className="newpr-2">
@@ -288,7 +288,7 @@ function Employee() {
             </div>
           </div>
           <div className="mt-610" style={{ marginLeft: "8%", marginTop: "0%" }}>
-            <Form.Check aria-label="option 1" />
+            <Form.Check aria-label="option 1" style={{marginTop:"-0.2rem"}} />
             <p style={{ marginLeft: "1%", fontSize: "16px" }}>
               Send Email Invitation
             </p>

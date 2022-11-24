@@ -133,7 +133,7 @@ export default function Userdata() {
               <div
                 className="Employee11-7"
                 style={{ border: "none", outline: "none" }}
-              >
+              ><Link to="/Employee5" className='Employee5-50'>
                 <button
                   style={{
                     backgroundColor: " #FAFAFA",
@@ -144,6 +144,7 @@ export default function Userdata() {
                 >
                   General
                 </button>
+                </Link>
               </div>
             </div>
             <div
@@ -151,6 +152,7 @@ export default function Userdata() {
               style={{ marginLeft: "-7%", position: "relative", left: "10%" }}
             >
               <div className="Employee11-7">
+              <Link to="/Employee6" className='Employee5-50'>
                 <button
                   style={{
                     backgroundColor: " #FAFAFA",
@@ -161,6 +163,7 @@ export default function Userdata() {
                 >
                   Job
                 </button>
+                </Link>
               </div>
             </div>
             <div
@@ -168,6 +171,7 @@ export default function Userdata() {
               style={{ marginLeft: "1%", position: "relative", left: "12%" }}
             >
               <div className="Employee11-7">
+              <Link to="/Employee7" className='Employee5-50'>
                 <button
                   style={{
                     backgroundColor: " #FAFAFA",
@@ -178,6 +182,7 @@ export default function Userdata() {
                 >
                   Payroll
                 </button>
+                </Link>
               </div>
             </div>
             <div
@@ -185,6 +190,7 @@ export default function Userdata() {
               style={{ marginLeft: "1%", position: "relative", left: "15%" }}
             >
               <div className="Employee11-7">
+              <Link to="/Employee8" className='Employee5-50'>
                 <button
                   style={{
                     backgroundColor: " #FAFAFA",
@@ -195,6 +201,7 @@ export default function Userdata() {
                 >
                   Documents
                 </button>
+                </Link>
               </div>
             </div>
             <div
@@ -202,6 +209,7 @@ export default function Userdata() {
               style={{ marginLeft: "1%", position: "relative", left: "17%" }}
             >
               <div className="Employee11-7">
+              <Link to="/Employee9" className='Employee5-50'>
                 <button
                   style={{
                     backgroundColor: " #FAFAFA",
@@ -212,6 +220,7 @@ export default function Userdata() {
                 >
                   Dependents
                 </button>
+                </Link>
               </div>
             </div>
             <div
@@ -219,6 +228,7 @@ export default function Userdata() {
               style={{ marginLeft: "1%", position: "relative", left: "20%" }}
             >
               <div className="Employee11-7">
+              <Link to="#" className='Employee5-50'>
                 <button
                   style={{
                     backgroundColor: " #FAFAFA",
@@ -229,6 +239,7 @@ export default function Userdata() {
                 >
                   Accounts settings
                 </button>
+                </Link>
               </div>
             </div>
           </div>

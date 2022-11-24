@@ -162,7 +162,7 @@ export default function Userdata() {
             </div>
             <div className="rec-drop"style={{ marginLeft: "1%", position: "relative", left: "20%" }}>
               <div className="Employee8-7">
-              <Link to="/Employee10" className='Employee5-50'>
+              <Link to="/Employee11" className='Employee5-50'>
                 <button style={{ backgroundColor: " #FAFAFA",color: "#003666", border: "none", }} className="Employee8-8" >
                   Accounts settings
                 </button>
@@ -176,7 +176,7 @@ export default function Userdata() {
                             <p> 
                             CONTRACTS
                             </p>
-                            <button className="Employee8-13"> <img src={ell} />Upload</button>
+                            <button className="Employee8-13"> <img src={ell} style={{paddingRight:"0.2rem", width:"18px"}} />Upload</button>
                         </div>
                         <span className="Employee8-14">
                           FILE NAME
@@ -198,7 +198,7 @@ export default function Userdata() {
                             <p> 
                             PERSONAL DOCUMENTS
                             </p>
-                            <button className="Employee8-13"> <img src={ell} />Upload</button>
+                            <button className="Employee8-13"> <img src={ell} style={{paddingRight:"0.2rem", width:"18px"}}/>Upload</button>
                         </div>
                         <span className="Employee8-14">
                           FILE NAME

@@ -294,49 +294,9 @@ export default function Userdata() {
                   <FaLinkedinIn className="icons_12" />
                 </div>
               </div>
-              <hr />
-            </div>
-            <div className="Employee12-8">
-              <div>
-                <img src={ell} className="Employee12-9" />
-              </div>
-              <div className="Employee12-10">
-                <span>
-                  Sumit <br />
-                </span>
-              </div>
-              <div className="Employee12-11">
-                <span style={{ fontfamily: "inter" }}>Digital Marketing</span>
-              </div>
-              <div
-                style={{
-                  display: "flex",
-                  flexDirection: "row",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  marginTop: "2%",
-                }}
-              >
-                <div
-                  style={{ width: "30px", height: "30px" }}
-                  className="Employee12-12"
-                >
-                  <FiPhone className="icons_12" />
-                </div>
-                <div
-                  style={{ width: "30px", height: "30px", marginLeft: "1%" }}
-                  className="Employee12-12"
-                >
-                  {" "}
-                  <TfiEmail className="icons_12" />
-                </div>
-                <div
-                  style={{ width: "30px", height: "30px", marginLeft: "1%" }}
-                  className="Employee12-12"
-                >
-                  {" "}
-                  <FaLinkedinIn className="icons_12" />
-                </div>
+              <div className="employee__line"></div>
+              <div className="employee__p">
+                <p>Line Manager Priya Sahni</p>
               </div>
             </div>
             <div className="Employee12-8">
@@ -381,57 +341,9 @@ export default function Userdata() {
                   <FaLinkedinIn className="icons_12" />
                 </div>
               </div>
-            </div>
-          </div>
-          <div
-            class="form-group"
-            style={{
-              display: "flex",
-              flexDirection: "row",
-              width: "100%",
-            }}
-          >
-            <div className="Employee12-8">
-              <div>
-                <img src={ell} className="Employee12-9" />
-              </div>
-              <div className="Employee12-10">
-                <span>
-                  Sumit <br />
-                </span>
-              </div>
-              <div className="Employee12-11">
-                <span style={{ fontfamily: "inter" }}>Digital Marketing</span>
-              </div>
-              <div
-                style={{
-                  display: "flex",
-                  flexDirection: "row",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  marginTop: "2%",
-                }}
-              >
-                <div
-                  style={{ width: "30px", height: "30px" }}
-                  className="Employee12-12"
-                >
-                  <FiPhone className="icons_12" />
-                </div>
-                <div
-                  style={{ width: "30px", height: "30px", marginLeft: "1%" }}
-                  className="Employee12-12"
-                >
-                  {" "}
-                  <TfiEmail className="icons_12" />
-                </div>
-                <div
-                  style={{ width: "30px", height: "30px", marginLeft: "1%" }}
-                  className="Employee12-12"
-                >
-                  {" "}
-                  <FaLinkedinIn className="icons_12" />
-                </div>
+              <div className="employee__line"></div>
+              <div className="employee__p">
+                <p>Line Manager Priya Sahni</p>
               </div>
             </div>
             <div className="Employee12-8">
@@ -476,48 +388,9 @@ export default function Userdata() {
                   <FaLinkedinIn className="icons_12" />
                 </div>
               </div>
-            </div>
-            <div className="Employee12-8">
-              <div>
-                <img src={ell} className="Employee12-9" />
-              </div>
-              <div className="Employee12-10">
-                <span>
-                  Sumit <br />
-                </span>
-              </div>
-              <div className="Employee12-11">
-                <span style={{ fontfamily: "inter" }}>Digital Marketing</span>
-              </div>
-              <div
-                style={{
-                  display: "flex",
-                  flexDirection: "row",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  marginTop: "2%",
-                }}
-              >
-                <div
-                  style={{ width: "30px", height: "30px" }}
-                  className="Employee12-12"
-                >
-                  <FiPhone className="icons_12" />
-                </div>
-                <div
-                  style={{ width: "30px", height: "30px", marginLeft: "1%" }}
-                  className="Employee12-12"
-                >
-                  {" "}
-                  <TfiEmail className="icons_12" />
-                </div>
-                <div
-                  style={{ width: "30px", height: "30px", marginLeft: "1%" }}
-                  className="Employee12-12"
-                >
-                  {" "}
-                  <FaLinkedinIn className="icons_12" />
-                </div>
+              <div className="employee__line"></div>
+              <div className="employee__p">
+                <p>Line Manager Priya Sahni</p>
               </div>
             </div>
           </div>
@@ -571,48 +444,9 @@ export default function Userdata() {
                   <FaLinkedinIn className="icons_12" />
                 </div>
               </div>
-            </div>
-            <div className="Employee12-8">
-              <div>
-                <img src={ell} className="Employee12-9" />
-              </div>
-              <div className="Employee12-10">
-                <span>
-                  Sumit <br />
-                </span>
-              </div>
-              <div className="Employee12-11">
-                <span style={{ fontfamily: "inter" }}>Digital Marketing</span>
-              </div>
-              <div
-                style={{
-                  display: "flex",
-                  flexDirection: "row",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  marginTop: "2%",
-                }}
-              >
-                <div
-                  style={{ width: "30px", height: "30px" }}
-                  className="Employee12-12"
-                >
-                  <FiPhone className="icons_12" />
-                </div>
-                <div
-                  style={{ width: "30px", height: "30px", marginLeft: "1%" }}
-                  className="Employee12-12"
-                >
-                  {" "}
-                  <TfiEmail className="icons_12" />
-                </div>
-                <div
-                  style={{ width: "30px", height: "30px", marginLeft: "1%" }}
-                  className="Employee12-12"
-                >
-                  {" "}
-                  <FaLinkedinIn className="icons_12" />
-                </div>
+              <div className="employee__line"></div>
+              <div className="employee__p">
+                <p>Line Manager Priya Sahni</p>
               </div>
             </div>
             <div className="Employee12-8">
@@ -656,6 +490,207 @@ export default function Userdata() {
                   {" "}
                   <FaLinkedinIn className="icons_12" />
                 </div>
+              </div>
+              <div className="employee__line"></div>
+              <div className="employee__p">
+                <p>Line Manager Priya Sahni</p>
+              </div>
+            </div>
+            <div className="Employee12-8">
+              <div>
+                <img src={ell} className="Employee12-9" />
+              </div>
+              <div className="Employee12-10">
+                <span>
+                  Sumit <br />
+                </span>
+              </div>
+              <div className="Employee12-11">
+                <span style={{ fontfamily: "inter" }}>Digital Marketing</span>
+              </div>
+              <div
+                style={{
+                  display: "flex",
+                  flexDirection: "row",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  marginTop: "2%",
+                }}
+              >
+                <div
+                  style={{ width: "30px", height: "30px" }}
+                  className="Employee12-12"
+                >
+                  <FiPhone className="icons_12" />
+                </div>
+                <div
+                  style={{ width: "30px", height: "30px", marginLeft: "1%" }}
+                  className="Employee12-12"
+                >
+                  {" "}
+                  <TfiEmail className="icons_12" />
+                </div>
+                <div
+                  style={{ width: "30px", height: "30px", marginLeft: "1%" }}
+                  className="Employee12-12"
+                >
+                  {" "}
+                  <FaLinkedinIn className="icons_12" />
+                </div>
+              </div>
+              <div className="employee__line"></div>
+              <div className="employee__p">
+                <p>Line Manager Priya Sahni</p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="form-group"
+            style={{
+              display: "flex",
+              flexDirection: "row",
+              width: "100%",
+            }}
+          >
+            <div className="Employee12-8">
+              <div>
+                <img src={ell} className="Employee12-9" />
+              </div>
+              <div className="Employee12-10">
+                <span>
+                  Sumit <br />
+                </span>
+              </div>
+              <div className="Employee12-11">
+                <span style={{ fontfamily: "inter" }}>Digital Marketing</span>
+              </div>
+              <div
+                style={{
+                  display: "flex",
+                  flexDirection: "row",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  marginTop: "2%",
+                }}
+              >
+                <div
+                  style={{ width: "30px", height: "30px" }}
+                  className="Employee12-12"
+                >
+                  <FiPhone className="icons_12" />
+                </div>
+                <div
+                  style={{ width: "30px", height: "30px", marginLeft: "1%" }}
+                  className="Employee12-12"
+                >
+                  {" "}
+                  <TfiEmail className="icons_12" />
+                </div>
+                <div
+                  style={{ width: "30px", height: "30px", marginLeft: "1%" }}
+                  className="Employee12-12"
+                >
+                  {" "}
+                  <FaLinkedinIn className="icons_12" />
+                </div>
+              </div>
+              <div className="employee__line"></div>
+              <div className="employee__p">
+                <p>Line Manager Priya Sahni</p>
+              </div>
+            </div>
+            <div className="Employee12-8">
+              <div>
+                <img src={ell} className="Employee12-9" />
+              </div>
+              <div className="Employee12-10">
+                <span>
+                  Sumit <br />
+                </span>
+              </div>
+              <div className="Employee12-11">
+                <span style={{ fontfamily: "inter" }}>Digital Marketing</span>
+              </div>
+              <div
+                style={{
+                  display: "flex",
+                  flexDirection: "row",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  marginTop: "2%",
+                }}
+              >
+                <div
+                  style={{ width: "30px", height: "30px" }}
+                  className="Employee12-12"
+                >
+                  <FiPhone className="icons_12" />
+                </div>
+                <div
+                  style={{ width: "30px", height: "30px", marginLeft: "1%" }}
+                  className="Employee12-12"
+                >
+                  {" "}
+                  <TfiEmail className="icons_12" />
+                </div>
+                <div
+                  style={{ width: "30px", height: "30px", marginLeft: "1%" }}
+                  className="Employee12-12"
+                >
+                  {" "}
+                  <FaLinkedinIn className="icons_12" />
+                </div>
+              </div>
+              <div className="employee__line"></div>
+              <div className="employee__p">
+                <p>Line Manager Priya Sahni</p>
+              </div>
+            </div>
+            <div className="Employee12-8">
+              <div>
+                <img src={ell} className="Employee12-9" />
+              </div>
+              <div className="Employee12-10">
+                <span>
+                  Sumit <br />
+                </span>
+              </div>
+              <div className="Employee12-11">
+                <span style={{ fontfamily: "inter" }}>Digital Marketing</span>
+              </div>
+              <div
+                style={{
+                  display: "flex",
+                  flexDirection: "row",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  marginTop: "2%",
+                }}
+              >
+                <div
+                  style={{ width: "30px", height: "30px" }}
+                  className="Employee12-12"
+                >
+                  <FiPhone className="icons_12" />
+                </div>
+                <div
+                  style={{ width: "30px", height: "30px", marginLeft: "1%" }}
+                  className="Employee12-12"
+                >
+                  {" "}
+                  <TfiEmail className="icons_12" />
+                </div>
+                <div
+                  style={{ width: "30px", height: "30px", marginLeft: "1%" }}
+                  className="Employee12-12"
+                >
+                  {" "}
+                  <FaLinkedinIn className="icons_12" />
+                </div>
+              </div>
+              <div className="employee__line"></div>
+              <div className="employee__p">
+                <p>Line Manager Priya Sahni</p>
               </div>
             </div>
           </div>

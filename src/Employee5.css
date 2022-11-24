@@ -90,9 +90,7 @@
     border-radius: 10px;
     font-family: "Inter";
 }
-.Employee5-8:hover{
-    color: #E0791B;
-}
+
 .Employee5-9:focus{
     color: white !important;
 }
