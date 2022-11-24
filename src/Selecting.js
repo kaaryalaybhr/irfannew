@@ -152,7 +152,7 @@ function Selecting() {
                   </Link>
                 </div>
                 <div className="bag" style={{ backgroundColor: "#ffffff" }}>
-                  <Link to="/candidate">
+                  <Link to="/candidate" style={{textDecoration:"none"}}>
                     <div style={{ display: "flex", flexDirection: "column" }}>
                       <img src={candidate} className="bag-icon-1" />
                       <p
@@ -169,7 +169,7 @@ function Selecting() {
                   </Link>
                 </div>
                 <div className="bag" style={{ backgroundColor: "#ffffff" }}>
-                  <Link to="/Hire">
+                  <Link to="/Hire" style={{textDecoration:"none"}}>
                     <div style={{ display: "flex", flexDirection: "column" }}>
                       <img src={setting} className="bag-icon-2" />
                       <p

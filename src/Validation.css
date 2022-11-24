@@ -1,13 +1,13 @@
 .ver-code {
     font-family: 'Inter';
-  font-style: normal;
-  font-weight: 400;
-  font-size: 20px;
-  line-height: 29px;
-  /* identical to box height */
-  letter-spacing: -0.02em;
-  color: #BBBBBF;
-  opacity: 0.8;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 29px;
+    /* identical to box height */
+    letter-spacing: -0.02em;
+    color: #BBBBBF;
+    opacity: 0.8;
 }
 .otp-logo {
     height: 5rem;
@@ -24,7 +24,6 @@
     text-align: center;
 }
 .sub {
-
     width: 25%;
     color: white;
     height: 22%;

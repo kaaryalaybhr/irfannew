@@ -170,7 +170,7 @@ function EmailTemplate() {
           </div>
         </Col>
       </Row>
-      <div style={{ marginLeft: "25%", display: "flex", width: "100%" }} className="rec-select">
+      <div style={{ marginLeft: "6%",flexDirection: "row", display: "flex", width: "100%" }} className="rec-select20">
         <div
           className="soc-rec-drop"
           style={{ marginLeft: "5%", position: "relative", left: "0%" }}
@@ -180,7 +180,7 @@ function EmailTemplate() {
         </div>
         <div
           className="soc-rec-drop"
-          style={{ marginLeft: "10%", position: "relative", left: "0%" }}
+          style={{ marginLeft: "9%", position: "relative", left: "0%" }}
         ><Link to="/Tag" style={{ textDecoration: "none", listStyle: "none" }}>
           <p>Tags & sources</p>
           </Link>
@@ -194,7 +194,7 @@ function EmailTemplate() {
 
         <div
           className="new-jobo"
-          style={{ marginLeft: "-1%", position: "relative", left: "%" }}
+          style={{ marginLeft: "5%", position: "relative", left: "5%" }}
           onClick={clickbtn}
         >
           <div div className="user-jobo">
@@ -202,7 +202,7 @@ function EmailTemplate() {
               {" "}
               <img
                 src={Maskjob4}
-                style={{ marginLeft: "15px", marginTop: "10px" }}
+                style={{ marginLeft: "35px", marginTop: "10px" }}
               />
             </div>
             <div className="post">
@@ -225,12 +225,12 @@ function EmailTemplate() {
               style={{
                 alignItems: "center",
                 textAlign: "center",
-                marginTop: "3%",
+                marginTop: "2.5%",
                 marginLeft: "3%",
               }}
             >
               <input type="radio" style={{ marginTop: "-10%" }} />
-              <p className="email-p-1">Auto Conformation</p>
+              <p className="email-p-1" >Auto Conformation</p>
             </div>
           </div>
           <div
@@ -246,7 +246,7 @@ function EmailTemplate() {
               style={{
                 alignItems: "center",
                 textAlign: "center",
-                marginTop: "3%",
+                marginTop: "5%",
                 marginLeft: "3%",
               }}
             >
@@ -261,7 +261,7 @@ function EmailTemplate() {
                     fontSize: "20",
                   }}
                 >
-                  offer
+                  Offer
                 </Link>
               </p>
             </div>
@@ -279,11 +279,11 @@ function EmailTemplate() {
               style={{
                 alignItems: "center",
                 textAlign: "center",
-                marginTop: "3%",
+                marginTop: "5%",
                 marginLeft: "3%",
               }}
             >
-              <input type="radio" style={{ marginTop: "-20%" }} />
+              <input type="radio" style={{ marginTop: "-17%" }} />
               <p className="email-p-1" style={{ color: "#003666" }}>
                 <Link
                   to="/EmailRejection"
@@ -388,18 +388,18 @@ function EmailTemplate() {
         <br />
         <br />
         <div>
-          <button className="email-btn">
+          <button className="email-btn" >
             <Link
-              to="/EmailRejection"
-              style={{ textDecoration: "none", color: "white" }}
+              to="#"
+              style={{ textDecoration: "none", color: "white",  }}
             >
               Save And Continue
             </Link>
           </button>{" "}
           <button className="email-btn" style={{ marginLeft: "3%" }}>
             <Link
-              to="/newcv"
-              style={{ textDecoration: "none", color: "white" }}
+              to="#"
+              style={{ textDecoration: "none", color: "white", }}
             >
               Cancel
             </Link>

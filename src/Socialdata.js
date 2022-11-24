@@ -158,7 +158,7 @@ function Socialdata() {
                   </Link>
                 </div>
                 <div className="bag" style={{ backgroundColor: "#ffffff" }}>
-                  <Link to="/candidate">
+                  <Link to="/candidate" style={{textDecoration:"none"}}>
                     <div style={{ display: "flex", flexDirection: "column" }}>
                       <img src={candidate} className="bag-icon-1" />
                       <p
@@ -175,7 +175,7 @@ function Socialdata() {
                   </Link>
                 </div>
                 <div className="bag" style={{ backgroundColor: "#ffffff" }}>
-                  <Link>
+                  <Link style={{textDecoration:"none"}}>
                     <div style={{ display: "flex", flexDirection: "column" }}>
                       <img src={setting} className="bag-icon-2" />
                       <p
@@ -340,7 +340,7 @@ function Socialdata() {
                 }}
               >
                 <div className="soc-5">
-                  <img src={agency} />
+                  <img src={agency} style={{shadowImage:"none"}} />
                 </div>
                 <div className="soc-6">
                   <p>Agency</p>

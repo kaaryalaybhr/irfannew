@@ -26,7 +26,7 @@ function Validations() {
       <Row>
         <Col style={{ textAlign: "center", top: "25px" }}>
           <h1 className="ot">
-            <span>OTP</span> Verification
+            <span style={{ fontFamily:"Inter" }}>OTP</span> Verification
           </h1>
           <h6>
             Enter your verification Code at{" "}

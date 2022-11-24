@@ -160,10 +160,10 @@ function Login() {
               >
                 Log In
               </h1>
-              <p className="text-start login-text-1">
+              <p className="text-start login-text-1" style={{fontFamily:"Inter"}}>
                 <span>Welcome </span>
                 back! <br />
-                <p style={{ marginTop: "3%" }}>
+                <p style={{ marginTop: "3%", fontFamily:"Inter" }}>
                   Please enter <span>Email </span>and
                   <span> Password</span>
                 </p>
@@ -259,7 +259,7 @@ function Login() {
                   <Link onClick={showerrors} style={{ width: "100%" }}>
                     <button
                       className="button--2"
-                      style={{ width: "100%", marginTop: "10%", borderRadius:"10px" }}
+                      style={{ width: "100%", marginTop: "10%", borderRadius:"10px",fontFamily:"Inter" }}
                      
                     >
                       Login{" "}

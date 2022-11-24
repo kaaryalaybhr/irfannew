@@ -125,14 +125,14 @@ function EmailOffer() {
                 onClick={showicon}
               />
               <div className="bag">
-                <Link to="/Recrutiment">
+                <Link to="/Recrutiment" >
                   <div>
                     <img src={jobs} className="bag-icon" />
                   </div>
                 </Link>
               </div>
               <div className="bag" style={{ backgroundColor: "#ffffff" }}>
-                <Link to="/Candidate">
+                <Link to="/Candidate" style={{textDecoration:"none"}}>
                   <div style={{ display: "flex", flexDirection: "column" }}>
                     <img src={candidate} className="bag-icon-1" />
                     <p
@@ -149,7 +149,7 @@ function EmailOffer() {
                 </Link>
               </div>
               <div className="bag" style={{ backgroundColor: "#ffffff" }}>
-                <Link>
+                <Link style={{textDecoration:"none"}}>
                   <div style={{ display: "flex", flexDirection: "column" }}>
                     <img src={setting} className="bag-icon-2" />
                     <p
@@ -206,7 +206,7 @@ function EmailOffer() {
               {" "}
               <img
                 src={Maskjob4}
-                style={{ marginLeft: "15px", marginTop: "10px" }}
+                style={{ marginLeft: "35px", marginTop: "10px" }}
               />
             </div>
             <div className="post">
@@ -266,7 +266,7 @@ function EmailOffer() {
               style={{
                 alignItems: "center",
                 textAlign: "center",
-                marginTop: "2%",
+                marginTop: "5%",
                 marginLeft: "3%",
               }}
             >
@@ -289,11 +289,11 @@ function EmailOffer() {
               style={{
                 alignItems: "center",
                 textAlign: "center",
-                marginTop: "2%",
+                marginTop: "5%",
                 marginLeft: "3%",
               }}
             >
-              <input type="radio" style={{ marginTop: "-20%" }} />
+              <input type="radio" style={{ marginTop: "-17%" }} />
               <p className="email-p-1" style={{ color: "#003666" }}>
                 <Link
                   to="/EmailRejection"

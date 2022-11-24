@@ -93,7 +93,6 @@ function Role() {
                 <div
                   style={{ display: "flex", marginLeft: "3%" }}
                   onClick={() => {
-                    setcrypto("checked")
                     storedata("Crypto");
                   }}
                 >
@@ -101,11 +100,9 @@ function Role() {
                     type="radio"
                     id="html"
                     name="fav_language"
-                    value="HTML"
-                    checked={checkedstate}
-                    
+                    value="HTML"                    
                   />
-                  <a class="dropdown-item" href="#" id="anc">
+                  <a class="dropdown-item" href="#"  >
                     Crypto
                   </a>
                 </div>
@@ -120,9 +117,8 @@ function Role() {
                     id="html"
                     name="fav_language"
                     value="HTML"
-                   
                   />
-                  <a class="dropdown-item" href="#" id="anc">
+                  <a class="dropdown-item" href="#"  >
                     E-commerce
                   </a>
                 </div>
@@ -138,7 +134,7 @@ function Role() {
                     name="fav_language"
                     value="HTML"
                   />
-                  <a class="dropdown-item" href="#" id="anc">
+                  <a class="dropdown-item" href="#"  >
                     Body Temperature
                   </a>
                 </div>
@@ -154,7 +150,7 @@ function Role() {
                     name="fav_language"
                     value="HTML"
                   />
-                  <a class="dropdown-item" href="#" id="anc">
+                  <a class="dropdown-item" href="#"  >
                     Health Tech
                   </a>
                 </div>
@@ -170,7 +166,7 @@ function Role() {
                     name="fav_language"
                     value="HTML"
                   />
-                  <a class="dropdown-item" href="#" id="anc">
+                  <a class="dropdown-item" href="#"  >
                     Software OutReach
                   </a>
                 </div>
@@ -186,7 +182,7 @@ function Role() {
                     name="fav_language"
                     value="HTML"
                   />
-                  <a class="dropdown-item" href="#" id="anc">
+                  <a class="dropdown-item" href="#"  >
                     Mood
                   </a>
                 </div>

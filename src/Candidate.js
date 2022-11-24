@@ -203,7 +203,7 @@ export default function Userdata() {
                   </Link>
                 </div>
                 <div className="bag" style={{ backgroundColor: "#ffffff" }}>
-                  <Link>
+                  <Link style={{textDecoration:"none", listStyle:"none"}}>
                     <div style={{ display: "flex", flexDirection: "column" }}>
                       <img src={candidate} className="bag-icon-1" />
                       <p
@@ -220,7 +220,7 @@ export default function Userdata() {
                   </Link>
                 </div>
                 <div className="bag" style={{ backgroundColor: "#ffffff" }}>
-                  <Link to="/Hire">
+                  <Link to="/Hire" style={{textDecoration:"none", listStyle:"none"}}>
                     <div style={{ display: "flex", flexDirection: "column" }}>
                       <img src={setting} className="bag-icon-2" />
                       <p

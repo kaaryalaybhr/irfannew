@@ -434,7 +434,7 @@ useEffect(handleChange,[logindata]);
                       {" "}
                       <button
                         className="button--1"
-                        style={{ marginTop: "8%", width: "100%" }}
+                        style={{ marginTop: "8%", width: "100%", fontFamily:"Inter" }}
                       >
                         Signup{" "}
                       </button>

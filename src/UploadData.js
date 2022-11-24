@@ -4,6 +4,9 @@ import profileimg from "./images/Ellipse 52.png";
 import organge from "./images/Group-bas.png";
 import {Link} from 'react-router-dom'
 import './Upload.css'
+import or from "./images/logo 3.png";
+
+
 
 function UploadData() {
 
@@ -398,12 +401,14 @@ function UploadData() {
 
           <div className="bos-cover">
             <p className="bos-letter">COVER LETTER</p>
+            
           </div>
           <textarea
             id="freeform"
             name="freeform"
             className="bas-txt-upload-data"
-          ></textarea>
+          >
+          </textarea>
           <div className="rej-btns">
             {moveto && moveto1 && moveto2 ? (
               <Link

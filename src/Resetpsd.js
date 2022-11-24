@@ -50,7 +50,7 @@ function Resetpsd() {
               link.
             </h4>
             <Link to="/">
-              <Button className="btn--2 text-center"><span style={{paddingleft: "100%"}}>Close</span></Button>
+              <Button className="btn--2 text-center"><span style={{paddingleft: "100%", fontFamily:"Inter"}}>Close</span></Button>
             </Link>
           </Col>
         </Row>

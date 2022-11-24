@@ -186,7 +186,7 @@ function Hire() {
                   </Link>
                 </div>
                 <div className="bag" style={{ backgroundColor: "#ffffff" }}>
-                  <Link to="/Candidate">
+                  <Link to="/Candidate" style={{textDecoration:"none", listStyle:"none"}}>
                     <div style={{ display: "flex", flexDirection: "column" }}>
                       <img src={candidate} className="bag-icon-1" />
                       <p
@@ -203,7 +203,7 @@ function Hire() {
                   </Link>
                 </div>
                 <div className="bag" style={{ backgroundColor: "#ffffff" }}>
-                  <Link>
+                  <Link style={{textDecoration:"none", listStyle:"none"}}>
                     <div style={{ display: "flex", flexDirection: "column" }}>
                       <img src={setting} className="bag-icon-2" />
                       <p
@@ -399,7 +399,6 @@ function Hire() {
               Rejected
             </p>
           </div>
-          <div className="pos-line"></div>
         </div>
       </Container>
     </div>

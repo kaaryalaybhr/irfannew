@@ -133,7 +133,7 @@ function EmailReject() {
                 </Link>
               </div>
               <div className="bag" style={{ backgroundColor: "#ffffff" }}>
-                <Link to="/Candidate">
+                <Link to="/Candidate" style={{textDecoration:"none"}}>
                   <div style={{ display: "flex", flexDirection: "column" }}>
                     <img src={candidate} className="bag-icon-1" />
                     <p
@@ -150,7 +150,7 @@ function EmailReject() {
                 </Link>
               </div>
               <div className="bag" style={{ backgroundColor: "#ffffff" }}>
-                <Link>
+                <Link style={{textDecoration:"none"}}>
                   <div style={{ display: "flex", flexDirection: "column" }}>
                     <img src={setting} className="bag-icon-2" />
                     <p
@@ -207,7 +207,7 @@ function EmailReject() {
               {" "}
               <img
                 src={Maskjob4}
-                style={{ marginLeft: "15px", marginTop: "10px" }}
+                style={{ marginLeft: "35px", marginTop: "10px" }}
               />
             </div>
             <div className="post">
@@ -267,7 +267,7 @@ function EmailReject() {
               style={{
                 alignItems: "center",
                 textAlign: "center",
-                marginTop: "2%",
+                marginTop: "5%",
                 marginLeft: "3%",
               }}
             >
@@ -300,11 +300,11 @@ function EmailReject() {
               style={{
                 alignItems: "center",
                 textAlign: "center",
-                marginTop: "2%",
+                marginTop: "4%",
                 marginLeft: "3%",
               }}
             >
-              <input type="radio" style={{ marginTop: "-20%" }} />
+              <input type="radio" style={{ marginTop: "-17%" }} />
               <p className="email-p-1" style={{ color: "#ffffff" }}>
               <Link
                   to="/EmailRejection"
@@ -411,7 +411,7 @@ function EmailReject() {
         <div>
           <button className="email-btn">
             <Link
-              to="/EmailOffer"
+              to="#"
               style={{ textDecoration: "none", color: "white" }}
             >
               Save And Continue
@@ -419,7 +419,7 @@ function EmailReject() {
           </button>{" "}
           <button className="email-btn" style={{ marginLeft: "3%" }}>
             <Link
-              to="/EmailRejection"
+              to="#"
               style={{ textDecoration: "none", color: "white" }}
             >
               Cancel

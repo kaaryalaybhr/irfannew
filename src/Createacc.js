@@ -79,8 +79,8 @@ function Createacc() {
                 <Button className="btn--2 text-center"> Continue </Button>
               </Link>
             ) : (
-              <Link to="/Resetpsd" style={{ pointerEvents: "none" }}>
-                <Button className="btn--2 text-center"> Continue </Button>
+              <Link to="/Resetpsd" style={{ pointerEvents: "none",}}>
+                <Button className="btn--2 text-center" style={{fontFamily:"Inter"}}> Continue </Button>
               </Link>
             )}
           </Col>

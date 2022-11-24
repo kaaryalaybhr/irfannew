@@ -222,22 +222,24 @@ border-radius: 10px;
 }
 .soc-2{
     border: 1px solid rgba(0, 0, 0, 0.23);
-  filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
-  border-radius: 14px;
-  height: max-content;
-  width: 86.5%;
-  margin-left: 6.5%;
+    filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+    border-radius: 14px;
+    height: max-content;
+    width: 86.5%;
+    margin-left: 6.5%;
 }
 .soc-4{
     height: 50px;
 }
 .soc-6{
     margin-left: 10%;
+    text-shadow: none !important;
 }
 .soc-candidates{
     width: 100%;
     position: relative;
     top: -28%;
+    text-shadow: none !important;
 }
 .soc-line{
     position: relative;
