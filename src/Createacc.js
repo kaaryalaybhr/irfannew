@@ -24,8 +24,8 @@ function Createacc() {
     setdatashow({ ...datashow, [name]: value });
     console.log(datashow);
 
-    const regex = /^[a-zA-Z0-9]+@(?:[a-zA-Z0-7]+.)+[A-Za-z]+$/;
-
+    const regex = /[a-z0-9]+@[a-z]+\.[a-z]{2,3}/;
+    
     if (!regex.test(datashow.email)) {
       setemailError("Please Enter valid Email");
       setshow(false);

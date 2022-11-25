@@ -44,8 +44,8 @@ function Login() {
     else
     {
     
-      const regex = /^[a-zA-Z0-9]+@(?:[a-zA-Z0-7]+.)+[A-Za-z]+$/;
-      const regexpassword =
+      const regex = /[a-z0-9]+@[a-z]+\.[a-z]{2,3}/;
+            const regexpassword =
         /^(?=.*?[A-Z])(?=.*?[a-z])(?=.*?[0-9])(?=.*?[#?!@$%^&*-]).{8,}$/;
 
       if (!regex.test(logindata.emailaddress)) {
@@ -69,8 +69,8 @@ function Login() {
       }
       else
       {
-      const regex = /^[a-zA-Z0-9]+@(?:[a-zA-Z0-7]+.)+[A-Za-z]+$/;
-      const regexpassword =
+        const regex = /[a-z0-9]+@[a-z]+\.[a-z]{2,3}/;
+              const regexpassword =
         /^(?=.*?[A-Z])(?=.*?[a-z])(?=.*?[0-9])(?=.*?[#?!@$%^&*-]).{8,}$/;
 
       if (!regex.test(logindata.emailaddress)) {

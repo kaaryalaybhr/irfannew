@@ -5,6 +5,7 @@ import vector from "./images/Vector5.png";
 import add from "./images/Additional Information.png";
 import { Link } from "react-router-dom";
 import "./Newprofile.css";
+import PhoneInput from "react-phone-number-input";
 function NewProfile() {
   /* validations*/
   const initialValues = {
@@ -159,7 +160,7 @@ function NewProfile() {
   };
 
   /* validations complete*/
-
+  const [value, setValue] = useState();
   const [sdate, setDate] = useState();
   return (
     <div>
@@ -276,14 +277,12 @@ function NewProfile() {
                 </label>
                 <span className="required-sym"></span>
               </div>
-              <input
-                type="text"
-                class="form-control"
-                id="exampleInputEmail1"
-                aria-describedby="emailHelp"
-                placeholder="Number"
-                className="bas-form-enter-1"
+              <PhoneInput
+                international
+                defaultCountry="RU"
+                className="bas-form-enter-1 phoneInput_1"
                 style={{ marginTop: "2%", paddingLeft:"5%" }}
+                onChange={setValue}
               />
               <p>{phoneError}</p>
             </div>

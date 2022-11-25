@@ -315,7 +315,7 @@ function Forgetpsd() {
                 ) : (
                   <Link
                     onClick={() => {
-                                     alert("Please Enter the Password")
+                      alert("Passwords Are Not Matching")
                     }}
                     style={{ width: "50%" }}
                   >
