@@ -213,7 +213,7 @@ function Recruitment1() {
     <div>
       
       <div style={{ filter: back }}>
-        <Header />
+        <Header Recruitment="true"/>
         <div
           onClick={showsearch}
           className="searchbar1"

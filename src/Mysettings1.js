@@ -67,7 +67,7 @@ function Mysettings1() {
   ];
   return (
     <div style={{ boxShadow: "none" }}>
-      <Header />
+      <Header Timeoff = "true"/>
       <Container>
         <div
           onClick={showsearch}

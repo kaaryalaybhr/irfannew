@@ -99,7 +99,7 @@ function Calender() {
   ];
   return (
     <div className="MainDiv">
-      <Header />
+      <Header Timeoff = "true"/>
       <Container>
         <div
           onClick={showsearch}

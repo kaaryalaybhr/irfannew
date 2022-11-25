@@ -74,7 +74,7 @@ function Mytimeoff1() {
   
   return (
     <div>
-      <Header />
+      <Header Timeoff = "true"/>
       <Container>
         <div
           onClick={showsearch}

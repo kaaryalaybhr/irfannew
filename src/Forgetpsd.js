@@ -72,23 +72,23 @@ function Forgetpsd() {
               setemailError("");
               setmoveto(true);
             } else {
-              setemailError("Please enter valid password");
+              setemailError("Please Enter valid password");
               setmoveto(false);
             }
           } else {
-            setemailError("Please enter valid password");
+            setemailError("Please Enter valid password");
             setmoveto(false);
           }
         } else {
-          setemailError("Please enter valid password");
+          setemailError("Please Enter valid password");
           setmoveto(false);
         }
       } else {
-        setemailError("Please enter valid password");
+        setemailError("Please Enter valid password");
         setmoveto(false);
       }
     } else {
-      setemailError("Please enter valid password");
+      setemailError("Please Enter valid password");
       setmoveto(false);
     }
   };
@@ -135,23 +135,23 @@ function Forgetpsd() {
               setemailError("");
               setmoveto(true);
             } else {
-              setemailError("Please enter valid password");
+              setemailError("Please Enter valid password");
               setmoveto(false);
             }
           } else {
-            setemailError("Please enter valid password");
+            setemailError("Please Enter valid password");
             setmoveto(false);
           }
         } else {
-          setemailError("Please enter valid password");
+          setemailError("Please Enter valid password");
           setmoveto(false);
         }
       } else {
-        setemailError("Please enter valid password");
+        setemailError("Please Enter valid password");
         setmoveto(false);
       }
     } else {
-      setemailError("Please enter valid password");
+      setemailError("Please Enter valid password");
       setmoveto(false);
     }
     let password2 = logindata.passwordNew;
@@ -191,23 +191,23 @@ function Forgetpsd() {
               setpasswordError("");
               setmoveto1(true);
             } else {
-              setpasswordError("Please enter valid password");
+              setpasswordError("Please Enter valid password");
               setmoveto1(false);
             }
           } else {
-            setpasswordError("Please enter valid password");
+            setpasswordError("Please Enter valid password");
             setmoveto1(false);
           }
         } else {
-          setpasswordError("Please enter valid password");
+          setpasswordError("Please Enter valid password");
           setmoveto1(false);
         }
       } else {
-        setpasswordError("Please enter valid password");
+        setpasswordError("Please Enter valid password");
         setmoveto1(false);
       }
     } else {
-      setpasswordError("Please enter valid password");
+      setpasswordError("Please Enter valid password");
       setmoveto1(false);
     }
     if (logindata.password === logindata.passwordNew) {
@@ -315,7 +315,7 @@ function Forgetpsd() {
                 ) : (
                   <Link
                     onClick={() => {
-                                     alert("Please enter the Password")
+                                     alert("Please Enter the Password")
                     }}
                     style={{ width: "50%" }}
                   >

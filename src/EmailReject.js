@@ -106,7 +106,7 @@ function EmailReject() {
 
   return (
     <div style={{ overflow: "hidden" }}>
-      <Header />
+      <Header Recruitment="true"/>
 
       <Row>
         <Col>

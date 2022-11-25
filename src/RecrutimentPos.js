@@ -68,7 +68,7 @@ function RecrutimentPos() {
      };
   return (
     <div>
-      <Header />
+      <Header Recruitment="true" />
       <Container>
         <Row>
           <Col>

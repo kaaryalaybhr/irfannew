@@ -124,7 +124,7 @@ function RecrutmentMain() {
 
   return (
     <div style={{overflow:"hidden"}}>
-      <Header />
+      <Header Recruitment="true"/>
       <Row>
         <Col>
           <div onClick={showsearch} className="ma">

@@ -128,7 +128,7 @@ function Content(){
     }
     return (
       <div style={{ overFlow: "overflow" }} className="intervel">
-        <Header />
+        <Header  dashboard="true"/>
         <Container>
           <Row style={{ marginTop: "5%" }}>
             <Col sm={8}>

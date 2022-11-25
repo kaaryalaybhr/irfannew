@@ -181,7 +181,7 @@ export default function Userdata() {
 
   return (
     <div style={{ overflow: "hidden", width: "100%" }}>
-      <Header />
+      <Header Employee="true"/>
       <Container>
         <div onClick={showsearch} className="Ma">
           <div className="Boo" style={{ display: "flex" }}>
@@ -195,7 +195,7 @@ export default function Userdata() {
               onClick={showicon}
             />
             <div className="BGG">
-              <Link to="/Recrutiment" style={{textDecoration:"none"}}>
+              <Link to="#" style={{textDecoration:"none"}}>
               <div>
                         <img src={jobs} className="Employee5-5-icon" />
                         <p
@@ -214,7 +214,7 @@ export default function Userdata() {
                     </Link>
                   </div>
                   <div className="Employee5-5" style={{ backgroundColor: "#ffffff" }}>
-                    <Link to="/Candidate" style={{textDecoration:"none"}}>
+                    <Link to="/Employee12" style={{textDecoration:"none"}}>
                       <div style={{ display: "flex", flexDirection: "column" }}>
                         <img src={candidate} className="Employee5-5-icon-1" />
                         <p
@@ -233,7 +233,7 @@ export default function Userdata() {
                     </Link>
                   </div>
                   <div className="Employee5-5" style={{ backgroundColor: "#ffffff" }}>
-                    <Link to="/Hire" style={{textDecoration:"none"}}>
+                    <Link to="/Employee13" style={{textDecoration:"none"}}>
                       <div style={{ display: "flex", flexDirection: "column" }}>
                         <img src={setting} className="Employee5-5-icon-2" />
                         <p

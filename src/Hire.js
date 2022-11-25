@@ -163,7 +163,7 @@ function Hire() {
      };
   return (
     <div>
-      <Header />
+      <Header Recruitment="true"/>
       <Container>
         <Row>
           <Col>
