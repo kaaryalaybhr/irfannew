@@ -170,7 +170,7 @@ export default function Userdata() {
               </div>
               <div className="Employee6-10">
                   <div>    
-                        <div className="Employee6-12">
+                        <div className="Employee6-12" style={{marginLeft:"32rem"}}>
                             <p> 
                                EMPLOYEEMENT INFORMATION
                             </p>
@@ -351,7 +351,7 @@ export default function Userdata() {
               </div>
               <div className="Employee6-10">
                   <div>    
-                        <div className="Employee6-12">
+                        <div className="Employee6-12" style={{marginLeft:"37rem"}}>
                             <p> 
                                WORK SCHEDULE
                             </p>

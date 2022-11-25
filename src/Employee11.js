@@ -254,7 +254,7 @@ export default function Userdata() {
 
                 <div
                   class="dropdown policy__dropdown"
-                  style={{ width: "max-content", marginTop: "-0.2%", marginLeft: "3%" }}
+                  style={{ marginTop: "-0.2%", marginLeft: "3%" }}
                 >
                   <button
                     class="btn dropdown-toggle profile--new dropdowns__timeoff"
@@ -267,7 +267,7 @@ export default function Userdata() {
                       width: "27rem",
                       paddingLeft: "8rem",
                       fontFamily: "Inter",
-                      opacity: "0.2",
+                      opacity: "1",
                     }}
                   >
                     {month}

@@ -171,7 +171,7 @@ export default function Userdata() {
               </div>
               <div className="Employee7-10" style={{height: "25rem"}}>
                   <div>    
-                        <div className="Employee7-12">
+                        <div className="Employee7-12"style={{marginLeft:"32rem"}}>
                             <p> 
                             RECURRING PAYMENTS
                             </p>
@@ -181,7 +181,7 @@ export default function Userdata() {
               </div>
               <div className="Employee7-10" style={{height: "20rem"}}>
               <div>    
-                            <div className="Employee7-12">
+                            <div className="Employee7-12" style={{marginLeft:"33rem"}}>
                             <p> 
                             SALARY INFORMATION
                             </p>
@@ -225,7 +225,7 @@ export default function Userdata() {
 
                             <div className="Employee7-10">
                             <div>
-                            <div className="Employee7-12">
+                            <div className="Employee7-12" style={{marginLeft:"36rem"}}>
                             <p> 
                             PAYROLL DETAILS
                             </p>
