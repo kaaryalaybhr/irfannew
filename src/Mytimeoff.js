@@ -151,7 +151,7 @@ function Mytimeoff() {
                 width: "80px",
               }}
             >
-              <Link style={{ listStyle: "none", textDecoration: "none" }}>
+              <Link   to="/Mytimeoff3" style={{ listStyle: "none", textDecoration: "none" }}>
                 <div
                   style={{
                     display: "flex",
@@ -189,7 +189,7 @@ function Mytimeoff() {
                 width: "80px",
               }}
             >
-              <Link style={{ listStyle: "none", textDecoration: "none" }}>
+              <Link   to="/Mytimeoff4" style={{ listStyle: "none", textDecoration: "none" }}>
                 <div
                   style={{
                     display: "flex",
@@ -234,7 +234,7 @@ function Mytimeoff() {
             >
               <Link
                 style={{ listStyle: "none", textDecoration: "none" }}
-                to="/Mysettings"
+                to="/Mytimeoff5"
               >
                 <div
                   style={{
@@ -318,7 +318,7 @@ function Mytimeoff() {
                         value="Car"
                       />
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
+                        Engagement
                       </h6>
                     </div>
                   </Dropdown.Item>
@@ -332,7 +332,7 @@ function Mytimeoff() {
                         value="Car"
                       />
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
+                        Relative Funeral
                       </h6>
                     </div>
                   </Dropdown.Item>
@@ -346,7 +346,7 @@ function Mytimeoff() {
                         value="Car"
                       />
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
+                        Wedding
                       </h6>
                     </div>
                   </Dropdown.Item>
@@ -384,7 +384,7 @@ function Mytimeoff() {
                         value="Car"
                       />
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
+                        Approved
                       </h6>
                     </div>
                   </Dropdown.Item>
@@ -398,7 +398,7 @@ function Mytimeoff() {
                         value="Car"
                       />
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
+                        Pending
                       </h6>
                     </div>
                   </Dropdown.Item>
@@ -412,7 +412,7 @@ function Mytimeoff() {
                         value="Car"
                       />
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
+                        Cancelled
                       </h6>
                     </div>
                   </Dropdown.Item>
@@ -461,7 +461,7 @@ function Mytimeoff() {
             <div className="new-jab" style={{marginTop:'-0.5%'}}>
               <Link
                 style={{ textDecoration: "none", listStyle: "none" }}
-                to="/Timeoffnewreq"
+                to="/Mytimeoff2"
               >
                 <div div className="user-job" >
                   <div>

@@ -93,7 +93,7 @@ function Mysettings() {
                 width: "80px",
               }}
             >
-              <Link style={{ listStyle: "none", textDecoration: "none" }}>
+              <Link   to="/Mytimeoff" style={{ listStyle: "none", textDecoration: "none" }}>
                 <div
                   style={{
                     display: "flex",
@@ -136,7 +136,7 @@ function Mysettings() {
                 width: "80px",
               }}
             >
-              <Link style={{ listStyle: "none", textDecoration: "none" }}>
+              <Link  to="/Mytimeoff3" style={{ listStyle: "none", textDecoration: "none" }}>
                 <div
                   style={{
                     display: "flex",
@@ -174,7 +174,7 @@ function Mysettings() {
                 width: "80px",
               }}
             >
-              <Link style={{ listStyle: "none", textDecoration: "none" }}>
+              <Link   to="/Mytimeoff4" style={{ listStyle: "none", textDecoration: "none" }}>
                 <div
                   style={{
                     display: "flex",
@@ -217,7 +217,7 @@ function Mysettings() {
                 width: "80px",
               }}
             >
-              <Link style={{ listStyle: "none", textDecoration: "none" }}>
+              <Link  to="#" style={{ listStyle: "none", textDecoration: "none" }}>
                 <div
                   style={{
                     display: "flex",
@@ -256,7 +256,7 @@ function Mysettings() {
         <div className="timeoff-center">
           <div className="timeoff-center-1" style={{ marginLeft: "-20%" }}>
             <Link
-              to="/Mytimeoff"
+              to="#"
               style={{
                 listStyle: "none",
                 textDecoration: "none",
@@ -288,7 +288,7 @@ function Mysettings() {
             </Link>
 
             <Link
-              to="/Mytimeoff1"
+              to="/Mytimeoff8"
               style={{
                 listStyle: "none",
                 textDecoration: "none",
@@ -443,7 +443,7 @@ function Mysettings() {
                         marginTop: "2%",
                       }}
                     >
-                      <Link to="/EditHoliday">
+                      <Link to="/Mytimeoff6">
                         {" "}
                         <img
                           src={data.edit}
@@ -454,7 +454,7 @@ function Mysettings() {
                           }}
                         />
                       </Link>
-                      <Link to="/Delete">
+                      <Link to="/Mytimeoff7">
                         {" "}
                         <img
                           src={data.delete}

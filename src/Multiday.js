@@ -138,7 +138,7 @@ function Multiday() {
                       width: "100%",
                       textDecoration: "none",
                     }}
-                    to="/Timeoffnewreq"
+                    to="/Mytimeoff2"
                   >
                     {" "}
                     <img
@@ -168,7 +168,7 @@ function Multiday() {
                     width: "25%",
                   }}
                 >
-                  <Link to="/Multiday">
+                  <Link to="#">
                     {" "}
                     <img
                       src={ellipse49}
@@ -177,7 +177,7 @@ function Multiday() {
                     />
                   </Link>
                   <Link
-                    to="/Multiday"
+                    to="#"
                     style={{
                       marginLeft: "3%",
                       width: "100%",
@@ -705,13 +705,13 @@ function Multiday() {
               style={{ marginLeft: "27%", marginBottom: "5%" }}
             >
               <Link
-                to="/Mytimeoff2"
+                to="/Mytimeoff"
                 style={{ textDecoration: "none", color: "white" }}
               >
                 <button className="testing-button">Confirm</button>
               </Link>
               <Link
-                to="/MyTimeoff1"
+                to="/MyTimeoff"
                 style={{
                   textDecoration: "none",
                   color: "white",

@@ -58,7 +58,7 @@ function EditType() {
   const defaultValue = date.toLocaleDateString("en-CA");
   return (
     <div style={{ overFlow: "hidden" }}>
-      <div className="upload-back" style={{ overFlow: "hidden" }}>
+      <div className="upload-back" style={{ overFlow: "hidden", height:"100vh" }}>
         <div className="holiday_main">
           <div className="holiday_head">
             <p>Edit Type</p>
@@ -231,11 +231,11 @@ function EditType() {
             className="testing-btn"
             style={{ marginLeft: "0%", marginBottom: "5%" }}
           >
-            <Link to="/Hire" style={{ textDecoration: "none", color: "white" }}>
+            <Link to="/Mytimeoff8" style={{ textDecoration: "none", color: "white" }}>
               <button className="testing-button">Save</button>
             </Link>
             <Link
-              to="/Hire"
+              to="/Mytimeoff8"
               style={{
                 textDecoration: "none",
                 color: "white",

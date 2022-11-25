@@ -124,7 +124,7 @@ function Selecting() {
     }
   };
   return (
-    <div>
+    <div style={{overflow:"hidden"}}>
       <Header />
       <Container>
         <Row>
@@ -217,7 +217,7 @@ function Selecting() {
           <Link to="/newcv" >
           <div
             className="new-joba"
-            style={{ marginLeft: "27%", position: "relative", left: "10%" }}
+            style={{ marginLeft: "25%", position: "relative", left: "10%" }}
             onClick={clickbtn}
           >
             <div div className="user-joba">
@@ -225,7 +225,7 @@ function Selecting() {
                 {" "}
                 <img
                   src={Maskjob4}
-                  style={{ marginLeft: "15px", marginTop: "10px" }}
+                  style={{ marginLeft: "2rem", marginTop: "10px" }}
                 />
               </div>
               <div className="post">
@@ -274,7 +274,7 @@ function Selecting() {
                 style={{
                   marginLeft: "17%",
                   color: "#003666",
-                  marginTop: "10%",
+                  marginTop: "15%",
                 }}
               >
                 Sources

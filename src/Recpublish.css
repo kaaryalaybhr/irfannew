@@ -1,10 +1,10 @@
 .up-back{
     width: 100%;
     position: absolute;
-    height: 130vh;
+    height: 100vh;
     background-image: url('./images/Recruitment jobs page 3.png');
     background-repeat: no-repeat;
-     background-size: cover;
+    background-size: cover;
 }
 .pub{
     box-sizing: border-box;

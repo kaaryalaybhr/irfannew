@@ -952,13 +952,13 @@ function EditPolicy() {
                 style={{ marginLeft: "0%", marginBottom: "5%" }}
               >
                 <Link
-                  to="/Hire"
+                  to="/Mytimeoff8"
                   style={{ textDecoration: "none", color: "white" }}
                 >
                   <button className="testing-button">Save</button>
                 </Link>
                 <Link
-                  to="/Hire"
+                  to="/Mytimeoff8"
                   style={{
                     textDecoration: "none",
                     color: "white",

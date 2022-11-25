@@ -43,13 +43,13 @@ function Delete() {
             style={{ marginLeft: "0%", marginBottom: "5%", marginTop: "-3%" }}
           >
             <Link
-              to="/Mysettings1"
+              to="/Mytimeoff8"
               style={{ textDecoration: "none", color: "white", width: "40%" }}
             >
               <button className="testing-button">Delete Type</button>
             </Link>
             <Link
-              to="/Mysettings"
+              to="/Mytimeoff8"
               style={{
                 textDecoration: "none",
                 color: "white",

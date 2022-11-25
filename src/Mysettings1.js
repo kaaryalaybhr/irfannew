@@ -96,7 +96,7 @@ function Mysettings1() {
                 width: "80px",
               }}
             >
-              <Link style={{ listStyle: "none", textDecoration: "none" }}>
+              <Link to="/Mytimeoff" style={{ listStyle: "none", textDecoration: "none" }}>
                 <div
                   style={{
                     display: "flex",
@@ -139,7 +139,7 @@ function Mysettings1() {
                 width: "80px",
               }}
             >
-              <Link style={{ listStyle: "none", textDecoration: "none" }}>
+              <Link to="/Mytimeoff3" style={{ listStyle: "none", textDecoration: "none" }}>
                 <div
                   style={{
                     display: "flex",
@@ -177,7 +177,7 @@ function Mysettings1() {
                 width: "80px",
               }}
             >
-              <Link style={{ listStyle: "none", textDecoration: "none" }}>
+              <Link to="/Mytimeoff4" style={{ listStyle: "none", textDecoration: "none" }}>
                 <div
                   style={{
                     display: "flex",
@@ -220,7 +220,7 @@ function Mysettings1() {
                 width: "80px",
               }}
             >
-              <Link style={{ listStyle: "none", textDecoration: "none" }}>
+              <Link to="/Mytimeoff5" style={{ listStyle: "none", textDecoration: "none" }}>
                 <div
                   style={{
                     display: "flex",
@@ -259,7 +259,7 @@ function Mysettings1() {
         <div className="timeoff-center">
           <div className="timeoff-center-1" style={{ marginLeft: "-40%" }}>
             <Link
-              to="/Mytimeoff"
+              to="/Mytimeoff5"
               style={{
                 listStyle: "none",
                 textDecoration: "none",
@@ -329,7 +329,7 @@ function Mysettings1() {
             <div className="new-jab" style={{ marginTop: "1.6%",width:'15%' }}>
               <Link
                 style={{ textDecoration: "none", listStyle: "none" }}
-                to="/Timeoffnewreq"
+                to="/Mytimeoff9"
               >
                 <div div className="user-job">
                   <div>
@@ -351,7 +351,7 @@ function Mysettings1() {
             >
               <Link
                 style={{ textDecoration: "none", listStyle: "none" }}
-                to="/Timeoffnewreq"
+                to="/Mytimeoff13"
               >
                 <div div className="user-job">
                   <div>
@@ -520,12 +520,12 @@ function Mysettings1() {
                   ></div>
                 </div>
                 <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                  <a class="dropdown-item" href="#">
+                  <Link to="/Mytimeoff9" class="dropdown-item" style={{fontFamily:"Inter"}}>
                     Edit Type
-                  </a>
-                  <a class="dropdown-item" href="#">
+                  </Link>
+                  <Link to="/Mytimeoff10" class="dropdown-item"  style={{fontFamily:"Inter"}}>
                     Delete Type
-                  </a>
+                  </Link>
                 </div>
               </div>
             </div>
@@ -603,12 +603,12 @@ function Mysettings1() {
                   ></div>
                 </div>
                 <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                  <a class="dropdown-item" href="#">
+                <Link to="/Mytimeoff9" class="dropdown-item" style={{fontFamily:"Inter"}}>
                     Edit Type
-                  </a>
-                  <a class="dropdown-item" href="#">
+                  </Link>
+                  <Link to="/Mytimeoff10" class="dropdown-item"  style={{fontFamily:"Inter"}}>
                     Delete Type
-                  </a>
+                  </Link>
                 </div>
               </div>
             </div>
@@ -685,12 +685,12 @@ function Mysettings1() {
                   ></div>
                 </div>
                 <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                  <a class="dropdown-item" href="#">
+                <Link to="/Mytimeoff9" class="dropdown-item" style={{fontFamily:"Inter"}}>
                     Edit Type
-                  </a>
-                  <a class="dropdown-item" href="#">
+                  </Link>
+                  <Link to="/Mytimeoff10" class="dropdown-item"  style={{fontFamily:"Inter"}}>
                     Delete Type
-                  </a>
+                  </Link>
                 </div>
               </div>
             </div>
@@ -768,12 +768,12 @@ function Mysettings1() {
                   ></div>
                 </div>
                 <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                  <a class="dropdown-item" href="#">
+                <Link to="/Mytimeoff9" class="dropdown-item" style={{fontFamily:"Inter"}}>
                     Edit Type
-                  </a>
-                  <a class="dropdown-item" href="#">
+                  </Link>
+                  <Link to="/Mytimeoff10" class="dropdown-item"  style={{fontFamily:"Inter"}}>
                     Delete Type
-                  </a>
+                  </Link>
                 </div>
               </div>
             </div>
@@ -850,12 +850,12 @@ function Mysettings1() {
                   ></div>
                 </div>
                 <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                  <a class="dropdown-item" href="#">
+                <Link to="/Mytimeoff9" class="dropdown-item" style={{fontFamily:"Inter"}}>
                     Edit Type
-                  </a>
-                  <a class="dropdown-item" href="#">
+                  </Link>
+                  <Link to="/Mytimeoff10" class="dropdown-item"  style={{fontFamily:"Inter"}}>
                     Delete Type
-                  </a>
+                  </Link>
                 </div>
               </div>
             </div>
@@ -933,12 +933,12 @@ function Mysettings1() {
                   ></div>
                 </div>
                 <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                  <a class="dropdown-item" href="#">
+                <Link to="/Mytimeoff9" class="dropdown-item" style={{fontFamily:"Inter"}}>
                     Edit Type
-                  </a>
-                  <a class="dropdown-item" href="#">
+                  </Link>
+                  <Link to="/Mytimeoff10" class="dropdown-item"  style={{fontFamily:"Inter"}}>
                     Delete Type
-                  </a>
+                  </Link>
                 </div>
               </div>
             </div>

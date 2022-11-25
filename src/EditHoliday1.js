@@ -100,11 +100,11 @@ function EditHoliday1() {
             className="testing-btn"
             style={{ marginLeft: "0%", marginBottom: "5%" }}
           >
-            <Link to="/Hire" style={{ textDecoration: "none", color: "white" }}>
+            <Link to="/Mytimeoff" style={{ textDecoration: "none", color: "white" }}>
               <button className="testing-button">Confirm</button>
             </Link>
             <Link
-              to="/Hire"
+              to="/Mytimeoff"
               style={{
                 textDecoration: "none",
                 color: "white",

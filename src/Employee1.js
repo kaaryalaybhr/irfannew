@@ -1,7 +1,7 @@
 import React,{useState} from 'react';
 import arrowimg from './images/download 5.png'
 import { Container, Row, Col } from "react-bootstrap";
-import jobs from "./images/jobs.png";
+import jobs from "./images/employee.png";
 import Maskjob4 from "./images/Mask group--1.png";
 import Table from "@mui/material/Table";
 import TableBody from "@mui/material/TableBody";
@@ -11,10 +11,10 @@ import TableHead from "@mui/material/TableHead";
 import TableRow from "@mui/material/TableRow";
 import Paper from "@mui/material/Paper";
 import './Employee1.css'
-import candidate from "./images/candidate.png";
+import candidate from "./images/directory.png";
 import dott from "./images/Group 2403.png";
 import { Link } from "react-router-dom";
-import setting from "./images/settings 3.png";
+import setting from "./images/organization.png";
 import set from "./images/settings.png";
 import searchbar from "./images/search_black_24dp 1.png";
 import Header from "./Header";
@@ -195,48 +195,65 @@ export default function Userdata() {
               onClick={showicon}
             />
             <div className="BGG">
-              <Link to="/Recrutiment">
-                <div>
-                  <img src={jobs} className="BGG-icon" />
+              <Link to="/Recrutiment" style={{textDecoration:"none"}}>
+              <div>
+                        <img src={jobs} className="Employee5-5-icon" />
+                        <p
+                          style={{
+                            fontSize: "7px",
+                            marginLeft: "4%",
+                            textDecoration: "none",
+                            color:"#E0791B",
+                            fontFamily:"gorditas",
+                            textAlign:"center",
+                          }}
+                        >
+                          MANAGE <br /> EMPLOYEE
+                        </p>
+                      </div>
+                    </Link>
+                  </div>
+                  <div className="Employee5-5" style={{ backgroundColor: "#ffffff" }}>
+                    <Link to="/Candidate" style={{textDecoration:"none"}}>
+                      <div style={{ display: "flex", flexDirection: "column" }}>
+                        <img src={candidate} className="Employee5-5-icon-1" />
+                        <p
+                          style={{
+                            fontSize: "7px",
+                            marginLeft: "4%",
+                            color: "#003666",
+                            fontFamily:"gorditas",
+                            textAlign:"center",
+                            textDecoration: "none",
+                          }}
+                        >
+                          DIRECTORY
+                        </p>
+                      </div>
+                    </Link>
+                  </div>
+                  <div className="Employee5-5" style={{ backgroundColor: "#ffffff" }}>
+                    <Link to="/Hire" style={{textDecoration:"none"}}>
+                      <div style={{ display: "flex", flexDirection: "column" }}>
+                        <img src={setting} className="Employee5-5-icon-2" />
+                        <p
+                          style={{
+                            fontSize: "7px",
+                            color: "#003666",
+                            marginLeft: "-17%",
+                            width: "4rem",
+                            fontFamily:"gorditas",
+                            textAlign:"center",
+                            textDecoration: "none",
+                          }}
+                        >
+                          ORG CHART
+                        </p>
+                      </div>
+                    </Link>
+                  </div>
                 </div>
-              </Link>
-            </div>
-            <div className="BGG" style={{ backgroundColor: "#ffffff" }}>
-              <Link to="/Candidate" style={{textDecoration:"none"}}>
-                <div style={{ display: "flex", flexDirection: "column" }}>
-                  <img src={candidate} className="BGG-icon-1" />
-                  <p
-                    style={{
-                      fontSize: "9px",
-                      marginLeft: "8%",
-                      color: "#003666",
-                      textDecoration: "none",
-                    }}
-                  >
-                    candidate
-                  </p>
-                </div>
-              </Link>
-            </div>
-            <div className="BGG" style={{ backgroundColor: "#ffffff" }}>
-              <Link to="/Hire" style={{textDecoration:"none"}}>
-                <div style={{ display: "flex", flexDirection: "column" }}>
-                  <img src={setting} className="BGG-icon-2" />
-                  <p
-                    style={{
-                      fontSize: "9px",
-                      marginLeft: "18%",
-                      color: "#003666",
-                      textDecoration: "none",
-                    }}
-                  >
-                    settings
-                  </p>
-                </div>
-              </Link>
-            </div>
-          </div>
-        </div>
+              </div>
         <div
           style={{
             display: "flex",
@@ -264,7 +281,7 @@ export default function Userdata() {
                 All Jobs Titles
               </Dropdown.Toggle>
 
-              <Dropdown.Menu style={{ marginLeft: "7rem" }}>
+              <Dropdown.Menu style={{ marginLeft: "8rem" }}>
                 <Dropdown.Item href="#/action-1">
                   {" "}
                   <div style={{ display: "flex" }}>
@@ -275,7 +292,7 @@ export default function Userdata() {
                       value="Car"
                     />
                     <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                      Action
+                      Admin
                     </h6>
                   </div>
                 </Dropdown.Item>
@@ -289,7 +306,7 @@ export default function Userdata() {
                       value="Car"
                     />
                     <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                      Action
+                      Account 
                     </h6>
                   </div>
                 </Dropdown.Item>
@@ -303,7 +320,7 @@ export default function Userdata() {
                       value="Car"
                     />
                     <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                      Action
+                      HR Manager
                     </h6>
                   </div>
                 </Dropdown.Item>
@@ -328,7 +345,7 @@ export default function Userdata() {
                 All Department
               </Dropdown.Toggle>
 
-              <Dropdown.Menu style={{ marginLeft: "7rem" }}>
+              <Dropdown.Menu style={{ marginLeft: "8.5rem" }}>
                 <Dropdown.Item href="#/action-1">
                   {" "}
                   <div style={{ display: "flex" }}>
@@ -339,7 +356,7 @@ export default function Userdata() {
                       value="Car"
                     />
                     <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                      Action
+                      Account Team
                     </h6>
                   </div>
                 </Dropdown.Item>
@@ -353,7 +370,7 @@ export default function Userdata() {
                       value="Car"
                     />
                     <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                      Action
+                      Designer
                     </h6>
                   </div>
                 </Dropdown.Item>
@@ -367,7 +384,7 @@ export default function Userdata() {
                       value="Car"
                     />
                     <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                      Action
+                      Developer
                     </h6>
                   </div>
                 </Dropdown.Item>
@@ -397,7 +414,7 @@ export default function Userdata() {
                 All Offices
               </Dropdown.Toggle>
 
-              <Dropdown.Menu style={{ marginLeft: "5rem" }}>
+              <Dropdown.Menu style={{ marginLeft: "6.2rem" }}>
                 <Dropdown.Item href="#/action-1">
                   {" "}
                   <div style={{ display: "flex" }}>
@@ -408,38 +425,11 @@ export default function Userdata() {
                       value="Car"
                     />
                     <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                      Action
+                      Beyond Human Resource
                     </h6>
                   </div>
                 </Dropdown.Item>
-                <Dropdown.Item href="#/action-2">
-                  {" "}
-                  <div style={{ display: "flex" }}>
-                    <input
-                      type="checkbox"
-                      id="vehicle2"
-                      name="vehicle2"
-                      value="Car"
-                    />
-                    <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                      Action
-                    </h6>
-                  </div>
-                </Dropdown.Item>
-                <Dropdown.Item href="#/action-3">
-                  {" "}
-                  <div style={{ display: "flex" }}>
-                    <input
-                      type="checkbox"
-                      id="vehicle2"
-                      name="vehicle2"
-                      value="Car"
-                    />
-                    <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                      Action
-                    </h6>
-                  </div>
-                </Dropdown.Item>
+                
               </Dropdown.Menu>
             </Dropdown>
           </div>
@@ -466,7 +456,7 @@ export default function Userdata() {
                 All Status
               </Dropdown.Toggle>
 
-              <Dropdown.Menu style={{ marginLeft: "5rem" }}>
+              <Dropdown.Menu style={{ marginLeft: "6rem" }}>
                 <Dropdown.Item href="#/action-1">
                   {" "}
                   <div style={{ display: "flex" }}>
@@ -476,9 +466,11 @@ export default function Userdata() {
                       name="vehicle2"
                       value="Car"
                     />
+                    <Link to="/Employee3" style={{textDecoration:"none", color:"black"}}>
                     <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                      Action
+                      Onboarding
                     </h6>
+                    </Link>
                   </div>
                 </Dropdown.Item>
                 <Dropdown.Item href="#/action-2">
@@ -491,7 +483,7 @@ export default function Userdata() {
                       value="Car"
                     />
                     <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                      Action
+                      Leave
                     </h6>
                   </div>
                 </Dropdown.Item>
@@ -505,7 +497,7 @@ export default function Userdata() {
                       value="Car"
                     />
                     <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                      Action
+                      Active
                     </h6>
                   </div>
                 </Dropdown.Item>
@@ -530,7 +522,7 @@ export default function Userdata() {
                 All Work Schedules
               </Dropdown.Toggle>
 
-              <Dropdown.Menu style={{ marginLeft: "9rem" }}>
+              <Dropdown.Menu style={{ marginLeft: "11rem" }}>
                 <Dropdown.Item href="#/action-1">
                   {" "}
                   <div style={{ display: "flex" }}>
@@ -541,7 +533,7 @@ export default function Userdata() {
                       value="Car"
                     />
                     <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                      Action
+                    Mon-Fri, Duration 40 hours/week
                     </h6>
                   </div>
                 </Dropdown.Item>
@@ -555,7 +547,7 @@ export default function Userdata() {
                       value="Car"
                     />
                     <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                      Action
+                    Mon-Fri, Duration 45 hours/week
                     </h6>
                   </div>
                 </Dropdown.Item>
@@ -569,7 +561,7 @@ export default function Userdata() {
                       value="Car"
                     />
                     <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                      Action
+                      New Schedule
                     </h6>
                   </div>
                 </Dropdown.Item>
@@ -606,7 +598,7 @@ export default function Userdata() {
             style={{ position: "relative", marginLeft: "4rem" }}
           >
             <Link
-              to="/Employee2"
+              to="#"
               style={{
                 textDecoration: "none",
                 color: "#003666",

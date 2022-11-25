@@ -45,7 +45,7 @@ export default function Userdata() {
                     onClick={showicon}
                   />
                   <div className="Employee6-5">
-                    <Link to="/Recrutiment">
+                    <Link to="/Recrutiment" style={{textDecoration:"none"}}>
                       <div>
                         <img src={jobs} className="Employee6-5-icon" />
                         <p
@@ -64,7 +64,7 @@ export default function Userdata() {
                     </Link>
                   </div>
                   <div className="Employee6-5" style={{ backgroundColor: "#ffffff" }}>
-                    <Link to="/Candidate">
+                    <Link to="/Candidate" style={{textDecoration:"none"}}>
                       <div style={{ display: "flex", flexDirection: "column" }}>
                         <img src={candidate} className="Employee6-5-icon-1" />
                         <p
@@ -83,7 +83,7 @@ export default function Userdata() {
                     </Link>
                   </div>
                   <div className="Employee6-5" style={{ backgroundColor: "#ffffff" }}>
-                    <Link to="/Hire">
+                    <Link to="/Hire" style={{textDecoration:"none"}}>
                       <div style={{ display: "flex", flexDirection: "column" }}>
                         <img src={setting} className="Employee6-5-icon-2" />
                         <p

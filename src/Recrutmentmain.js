@@ -123,7 +123,7 @@ function RecrutmentMain() {
   };
 
   return (
-    <div>
+    <div style={{overflow:"hidden"}}>
       <Header />
       <Row>
         <Col>
@@ -278,12 +278,6 @@ function RecrutmentMain() {
                   <Dropdown.Item href="#/action-1">
                     {" "}
                     <div style={{ display: "flex" }}>
-                      <input
-                        type="checkbox"
-                        id="vehicle2"
-                        name="vehicle2"
-                        value="Car"
-                      />
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
                         Published
                       </h6>
@@ -292,12 +286,6 @@ function RecrutmentMain() {
                   <Dropdown.Item href="#/action-2">
                     {" "}
                     <div style={{ display: "flex" }}>
-                      <input
-                        type="checkbox"
-                        id="vehicle2"
-                        name="vehicle2"
-                        value="Car"
-                      />
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
                         Internal Used
                       </h6>
@@ -305,13 +293,7 @@ function RecrutmentMain() {
                   </Dropdown.Item>
                   <Dropdown.Item href="#/action-3">
                     {" "}
-                    <div style={{ display: "flex" }}>
-                      <input
-                        type="checkbox"
-                        id="vehicle2"
-                        name="vehicle2"
-                        value="Car"
-                      />
+                    <div style={{ display: "flex" }}>               
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
                         Closed
                       </h6>

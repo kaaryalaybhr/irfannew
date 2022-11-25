@@ -130,7 +130,7 @@ function Socialdata() {
        }
      };
   return (
-    <div>
+    <div style={{overflow:"hidden"}}>
       <Header />
       <Container>
         <Row>
@@ -196,12 +196,12 @@ function Socialdata() {
           </Col>
         </Row>
         <div
-          style={{ display: "flex", flexDirection: "row", width: "100%" }}
+          style={{ display: "flex", flexDirection: "row", width: "110%" }}
           className="rec-sele"
         >
           <div
             className="soc-rec-drop"
-            style={{ marginLeft: "2%", position: "relative", left: "0%" }}
+            style={{ marginLeft: "5.4%", position: "relative", width: "15%", }}
           >          <Link to="/Hire" style={{ textDecoration: "none", listStyle: "none" }}>
 
             <p>Hiring Workflow</p>
@@ -211,13 +211,13 @@ function Socialdata() {
         
           <div
             className="soc-rec-drop"
-            style={{ marginLeft: "8%", position: "relative", left: "0%" }}
+            style={{ marginLeft: "8%", position: "relative",  width: "15%" }}
           >  
             <p style={{ color: "#E0791B" }}>Tags & sources</p>
           </div>
           <div
             className="soc-rec-drop"
-            style={{ marginLeft: "8%", position: "relative", left: "0%" }}
+            style={{ marginLeft: "8%", position: "relative",  width: "15%" }}
           > <Link to="/EmailTemplate" style={{ textDecoration: "none", listStyle: "none" }}>
             <p>Email Templates</p>
             </Link>
@@ -225,7 +225,7 @@ function Socialdata() {
 
           <div
             className="new-job7"
-            style={{ marginLeft: "6.5%", position: "relative", left: "0%" }}
+            style={{ marginLeft: "4.7%", position: "relative", left: "0%" }}
             onClick={clickbtn}
           >
             <div div className="user-job7">
@@ -233,7 +233,7 @@ function Socialdata() {
                 {" "}
                 <img
                   src={Maskjob4}
-                  style={{ marginLeft: "15px", marginTop: "10px" }}
+                  style={{ marginLeft: "1.5rem", marginTop: "10px" }}
                 />
               </div>
               <div className="post">
@@ -271,9 +271,9 @@ function Socialdata() {
               <Link to="/Source" style={{ textDecoration: "none", listStyle: "none" }}>
               <p
                 style={{
-                  marginLeft: "25%",
+                  marginLeft: "0.8rem",
                   color: "#003666",
-                  marginTop: "15%",
+                  marginTop: "0.5rem",
                 }}
               >
                 Tags

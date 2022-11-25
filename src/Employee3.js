@@ -286,23 +286,26 @@ function NewProfile() {
           <div
             className="re"
             style={{ marginLeft: "17%", paddingBottom: "5%" }}
-          >
+          ><Link to="/Employee1" style={{ textDecoration: "none", color: "white" }}>
             <button
               className="rej"
               style={{ borderRadius: "10px", border: "none" }}
             >
-              <Link to="" style={{ textDecoration: "none", color: "white" }}>
+              
                 Save
-              </Link>
+             
             </button>
+            </Link>
+            <Link to="/Employee1" style={{ textDecoration: "none", color: "white" }}>
             <button
               className="rej"
               style={{ borderRadius: "10px", marginLeft: "5%", border: "none" }}
             >
-              <Link to="" style={{ textDecoration: "none", color: "white" }}>
+              
                 Cancel
-              </Link>
+             
             </button>
+            </Link>
           </div>
         </div>
       </div>

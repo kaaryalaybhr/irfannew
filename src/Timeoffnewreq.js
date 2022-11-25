@@ -139,7 +139,7 @@ function Timeoffnewreq() {
                       width: "100%",
                       textDecoration: "none",
                     }}
-                    to="/Timeoffnewreq"
+                    to="/Mytimeoff2"
                   >
                     {" "}
                     <img
@@ -168,7 +168,7 @@ function Timeoffnewreq() {
                     width: "25%",
                   }}
                 >
-                  <Link to="/Multiday">
+                  <Link to="/Mytimeoff12">
                     {" "}
                     <img
                       src={ellipse50}
@@ -177,7 +177,7 @@ function Timeoffnewreq() {
                     />
                   </Link>
                   <Link
-                    to="/Multiday"
+                    to="/Mytimeoff12"
                     style={{
                       marginLeft: "3%",
                       width: "100%",
@@ -253,8 +253,8 @@ function Timeoffnewreq() {
                   <Dropdown.Menu
                     style={{
                       color: "black",
-                      marginLeft: "5rem",
-                      marginTop: "-1rem",
+                      marginLeft: "4rem",
+                      marginTop: "0rem",
                       height: "350px",
                       overflow: "auto",
                     }}
@@ -438,8 +438,8 @@ function Timeoffnewreq() {
                   <Dropdown.Menu
                     style={{
                       color: "black",
-                      marginLeft: "5rem",
-                      marginTop: "-1rem",
+                      marginLeft: "4rem",
+                      marginTop: "0rem",
                       height: "350px",
                       overflow: "auto",
                     }}
@@ -693,13 +693,13 @@ function Timeoffnewreq() {
               style={{ marginLeft: "27%", marginBottom: "5%" }}
             >
               <Link
-                to="/Mytimeoff2"
+                to="/Mytimeoff"
                 style={{ textDecoration: "none", color: "white" }}
               >
                 <button className="testing-button">Confirm</button>
               </Link>
               <Link
-                to="/MyTimeoff1"
+                to="/MyTimeoff"
                 style={{
                   textDecoration: "none",
                   color: "white",
