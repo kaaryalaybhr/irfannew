@@ -71,6 +71,7 @@ import Employee10 from "./Employee10";
 import Employee11 from "./Employee11";
 import Employee12 from "./Employee12";
 import Employee13 from "./Employee13";
+import News from "./News.js"
 
 function App() {
   return (
@@ -148,6 +149,7 @@ function App() {
           <Route path="/Mytimeoff13" element={<EditPolicy/>}/>
           <Route path="/Mytimeoff14" element={<EditEligibility/>}/>
           <Route path="/Mytimeoff15" element={<EditHoliday1/>}/>
+          <Route path="/News1" element={<News/>}/>
         </Routes>
       </BrowserRouter>
     </div>

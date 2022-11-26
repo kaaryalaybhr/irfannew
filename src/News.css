@@ -1,0 +1,35 @@
+.New-1 {
+    display: flex;
+    width: 140%;
+    margin-top: 1%;
+    margin-left: -10.5%;
+    border: 0px;
+}
+.New-2 {
+    width: 100%;
+    margin-top: 1%;
+}
+.New-3 {
+    position: relative;
+    left:3%;
+    top: 28%;
+    margin-left: 3%;
+    width: 24px;
+    height: 24px;
+    list-style-type: none;
+    list-style: none;
+    border-style: none;
+}
+.New-4 {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    width: 100%;
+    outline: none;
+    height: 45px;
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+    box-shadow: 0px 4px 4px  rgba(0, 0, 0, 0.25);
+    border-radius: 10px; 
+}
