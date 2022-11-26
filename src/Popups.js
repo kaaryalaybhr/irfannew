@@ -3,6 +3,7 @@ import "./Popupscss.css";
 import { BiMinusCircle } from "react-icons/bi";
 import dashblur from './images/dashblur.jpeg';
 import {Link} from 'react-router-dom';
+import { style } from "@mui/system";
 function Popups() {
   const [Style, setStyle] = useState("none");
   const [back,setback] = useState("none");
@@ -90,7 +91,7 @@ function Popups() {
               aria-labelledby="dropdownMenuButton"
               style={{
                 alignItems: "center",
-                marginLeft: "70%",
+                marginLeft: "90%",
                 overflow: "hidden",
                 position: "absolute",
                 top: "-100%",
@@ -102,13 +103,8 @@ function Popups() {
                   storedata("Crypto");
                 }}
               >
-                <input
-                  type="radio"
-                  id="html"
-                  name="fav_language"
-                  value="HTML"
-                />
-                <a class="dropdown-item" href="#">
+               
+                <a class="dropdown-ite" href="#">
                   Crypto
                 </a>
               </div>
@@ -118,13 +114,8 @@ function Popups() {
                   storedata("E-commerce");
                 }}
               >
-                <input
-                  type="radio"
-                  id="html"
-                  name="fav_language"
-                  value="HTML"
-                />
-                <a class="dropdown-item" href="#">
+               
+                <a class="dropdown-ite" href="#">
                   E-commerce
                 </a>
               </div>
@@ -134,13 +125,8 @@ function Popups() {
                   storedata("Body Temperature");
                 }}
               >
-                <input
-                  type="radio"
-                  id="html"
-                  name="fav_language"
-                  value="HTML"
-                />
-                <a class="dropdown-item" href="#">
+               
+                <a class="dropdown-ite" href="#">
                   Body Temperature
                 </a>
               </div>
@@ -150,13 +136,8 @@ function Popups() {
                   storedata("Health Tech");
                 }}
               >
-                <input
-                  type="radio"
-                  id="html"
-                  name="fav_language"
-                  value="HTML"
-                />
-                <a class="dropdown-item" href="#">
+              
+                <a class="dropdown-ite" href="#">
                   Health Tech
                 </a>
               </div>
@@ -166,29 +147,19 @@ function Popups() {
                   storedata("Software OutReach");
                 }}
               >
-                <input
-                  type="radio"
-                  id="html"
-                  name="fav_language"
-                  value="HTML"
-                />
-                <a class="dropdown-item" href="#">
+                
+                <a class="dropdown-ite" href="#">
                   Software OutReach
                 </a>
               </div>
               <div
                 style={{ display: "flex", marginLeft: "3%" }}
-                onClick={() => {
-                  storedata("Mood");
+                onClick={() => { 
+                  storedata("                             Mood");
                 }}
               >
-                <input
-                  type="radio"
-                  id="html"
-                  name="fav_language"
-                  value="HTML"
-                />
-                <a class="dropdown-item" href="#">
+                
+                <a class="dropdown-ite" href="#" >
                   Mood
                 </a>
               </div>

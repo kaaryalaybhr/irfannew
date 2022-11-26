@@ -164,7 +164,13 @@ function Recruitment1() {
             setopac('10');
           }
      }
- const [data5, setdata5] = useState("Department");
+ const [data0, setdata0] = useState("All Employement");
+ const [data01, setdata01] = useState("All Employement");
+ const [data02, setdata02] = useState("All Office");
+ const [data03, setdata03] = useState("All Status");
+
+ const [data5, setdata5] = useState("All Employement");
+
  const [data6, setdata6] = useState("All Employement");
  const [data1, setdata1] = useState("Office");
  const [data7, setdata7] = useState("Quantity");
@@ -245,17 +251,7 @@ function Recruitment1() {
               <Link to="/Candidate" style={{textDecoration:"none", ListStyle:"none"}}>
                 <div style={{ display: "flex", flexDirection: "column" }}>
                   <img src={candidate} className="bog-icon-1" />
-                  <p
-                    style={{
-                      fontSize: "9px",
-                      marginLeft: "8%",
-                      color: "#003666",
-                      textDecoration: "none",
-                      listStyle:"none"
-                    }}
-                  >
-                    candidate
-                  </p>
+                 
                 </div>
               </Link>
             </div>
@@ -263,16 +259,7 @@ function Recruitment1() {
               <Link to="/Hire" style={{textDecoration:"none", ListStyle:"none"}}>
                 <div style={{ display: "flex", flexDirection: "column" }}>
                   <img src={setting} className="bog-icon-2" />
-                  <p
-                    style={{
-                      fontSize: "9px",
-                      marginLeft: "18%",
-                      color: "#003666",
-                      textDecoration: "none",
-                    }}
-                  >
-                    settings
-                  </p>
+                  
                 </div>
               </Link>
             </div>
@@ -295,50 +282,35 @@ function Recruitment1() {
                   variant="success"
                   id="dropdown-basic"
                   className="dropdown__status"
-                  style={{ marginLeft: "-3%", marginTop: "7%" }}
+                  style={{ marginLeft: "-3%", marginTop: "7%",}}
                 >
-                  All Employment
+                  {data0}
                 </Dropdown.Toggle>
 
                 <Dropdown.Menu style={{ marginLeft: "10.5rem" }}>
-                  <Dropdown.Item href="#/action-1">
+                  <Dropdown.Item onClick={() => setdata0("Contractor")}>
                     {" "}
                     <div style={{ display: "flex" }}>
-                      <input
-                        type="checkbox"
-                        id="vehicle2"
-                        name="vehicle2"
-                        value="Car"
-                      />
-                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
+                       
+                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }} >
                         Contractor
                       </h6>
                     </div>
                   </Dropdown.Item>
-                  <Dropdown.Item href="#/action-2">
+                  <Dropdown.Item href="#/action-2" onClick={() => setdata0("Freelancer")}>
                     {" "}
                     <div style={{ display: "flex" }}>
-                      <input
-                        type="checkbox"
-                        id="vehicle2"
-                        name="vehicle2"
-                        value="Car"
-                      />
-                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
+                       
+                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }} >
                         Freelancer
                       </h6>
                     </div>
                   </Dropdown.Item>
-                  <Dropdown.Item href="#/action-3">
+                  <Dropdown.Item href="#/action-3" onClick={() => setdata0("Developer")}>
                     {" "}
                     <div style={{ display: "flex" }}>
-                      <input
-                        type="checkbox"
-                        id="vehicle2"
-                        name="vehicle2"
-                        value="Car"
-                      />
-                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
+                       
+                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }} >
                         Developer
                       </h6>
                     </div>
@@ -357,52 +329,38 @@ function Recruitment1() {
                   className="dropdown__status"
                   style={{ marginLeft: "0%", marginTop: "7%" }}
                 >
-                  All Department
+                  {data01}
                 </Dropdown.Toggle>
 
                 <Dropdown.Menu style={{ marginLeft: "10.2rem" }}>
-                  <Dropdown.Item href="#/action-1">
+                  <Dropdown.Item href="#/action-1" onClick={() => setdata01("HR")}>
                     {" "}
-                    <div style={{ display: "flex" }}>
-                      <input
-                        type="checkbox"
-                        id="vehicle2"
-                        name="vehicle2"
-                        value="Car"
-                      />
+                    <div>
+                      
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
                         HR
                       </h6>
                     </div>
                   </Dropdown.Item>
-                  <Dropdown.Item href="#/action-2">
+                  <Dropdown.Item href="#/action-2" onClick={() => setdata01("Developer")}>
                     {" "}
                     <div style={{ display: "flex" }}>
-                      <input
-                        type="checkbox"
-                        id="vehicle2"
-                        name="vehicle2"
-                        value="Car"
-                      />
+                       
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
                         Developer
                       </h6>
                     </div>
                   </Dropdown.Item>
-                  <Dropdown.Item href="#/action-3">
+                  <Dropdown.Item href="#/action-3" onClick={() => setdata01("Admin")}>
                     {" "}
                     <div style={{ display: "flex" }}>
-                      <input
-                        type="checkbox"
-                        id="vehicle2"
-                        name="vehicle2"
-                        value="Car"
-                      />
+                       
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
                         Admin
                       </h6>
                     </div>
                   </Dropdown.Item>
+                  
                 </Dropdown.Menu>
               </Dropdown>
             </div>
@@ -420,21 +378,16 @@ function Recruitment1() {
                     marginTop: "12%",
                   }}
                 >
-                  All Office
+                  {data02}
                 </Dropdown.Toggle>
 
                 <Dropdown.Menu style={{ marginLeft: "6.5rem" }}>
-                  <Dropdown.Item href="#/action-1">
+                  <Dropdown.Item href="#/action-1" onClick={() => setdata02("Beyond Human Resoruce")}>
                     {" "}
                     <div style={{ display: "flex" }}>
-                      <input
-                        type="checkbox"
-                        id="vehicle2"
-                        name="vehicle2"
-                        value="Car"
-                      />
-                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Beyond HUMAN RESOURCE
+                       
+                      <h6 style={{ marginLeft: "0%", marginTop: "0%" }}>
+                        Beyond Human Resoruce
                       </h6>
                     </div>
                   </Dropdown.Item>
@@ -452,47 +405,32 @@ function Recruitment1() {
                   className="dropdown__status"
                   style={{ marginLeft: "-3%", marginTop: "12%" }}
                 >
-                  All Status
+                  {data03}
                 </Dropdown.Toggle>
 
                 <Dropdown.Menu style={{ marginLeft: "7rem" }}>
-                  <Dropdown.Item href="#/action-1">
+                  <Dropdown.Item href="#/action-1" onClick={() => setdata03("Draft")}>
                     {" "}
                     <div style={{ display: "flex" }}>
-                      <input
-                        type="checkbox"
-                        id="vehicle2"
-                        name="vehicle2"
-                        value="Car"
-                      />
+                       
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
                         Draft
                       </h6>
                     </div>
                   </Dropdown.Item>
-                  <Dropdown.Item href="#/action-2">
+                  <Dropdown.Item href="#/action-2" onClick={() => setdata03("Publish")}>
                     {" "}
                     <div style={{ display: "flex" }}>
-                      <input
-                        type="checkbox"
-                        id="vehicle2"
-                        name="vehicle2"
-                        value="Car"
-                      />
+                       
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
                         Publish
                       </h6>
                     </div>
                   </Dropdown.Item>
-                  <Dropdown.Item href="#/action-3">
+                  <Dropdown.Item href="#/action-3" onClick={() => setdata03("Close")}>
                     {" "}
                     <div style={{ display: "flex" }}>
-                      <input
-                        type="checkbox"
-                        id="vehicle2"
-                        name="vehicle2"
-                        value="Car"
-                      />
+                       
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
                         Close
                       </h6>

@@ -47,7 +47,7 @@ function Signup() {
 
 
 
-    if(logindata.name == "sklfjlskdfjlsdk")
+    if(logindata.name == "sklfjlsk dfjlsdk")
     {
       setnameError("");
 
@@ -55,7 +55,7 @@ function Signup() {
     else
     {
    
-    const userregex = /^[a-zA-Z0-9]([._-](?![._-])|[a-zA-Z0-9]){3,18}[a-zA-Z0-9]$/;
+    const userregex = /^[a-zA-Z0-9]([._ -](?![._ -])|[a-zA-Z0-9]){3,18}[a-zA-Z0-9]$/;
 
     const regex = /^[a-zA-Z0-9]+@(?:[a-zA-Z0-7]+.)+[A-Za-z]+$/;
     const regexpassword =
@@ -71,6 +71,11 @@ function Signup() {
     }
   }
   };
+  const setborder = () => {
+    let k = document.getElementsByClassName('phoneInputInput');
+    console.log(k);
+    k.Style.border = "none";
+}
 
 useEffect(handleChange,[logindata]);
 
@@ -78,7 +83,7 @@ useEffect(handleChange,[logindata]);
 
 
 
-    if(logindata.name=="sklfjlskdfjlsdk" || logindata.emailaddress == "xyz@gmail.com")
+    if(logindata.name=="sklfjlsk dfjlsdk" || logindata.emailaddress == "xyz@gmail.com")
     {
                      
     }
@@ -86,7 +91,7 @@ useEffect(handleChange,[logindata]);
     {
 
     
-    const userregex = /^[a-zA-Z0-9]([._-](?![._-])|[a-zA-Z0-9]){3,18}[a-zA-Z0-9]$/;
+    const userregex = /^[a-zA-Z0-9]([. -](?![._-])|[a-zA-Z0-9]){3,18}[a-zA-Z0-9]$/;
 
     const regex = /^[a-zA-Z0-9]+@(?:[a-zA-Z0-7]+.)+[A-Za-z]+$/;
     // const regexpassword =
@@ -116,7 +121,7 @@ useEffect(handleChange,[logindata]);
 
     
 
-    if(logindata.name=="sklfjlskdfjlsdk" || logindata.emailaddress == "xyz@gmail.com" || logindata.password == "Uzumaki@2002")
+    if(logindata.name=="sklfjls kdfjlsdk" || logindata.emailaddress == "xyz@gmail.com" || logindata.password == "Uzumaki@2002")
     {
 
     }            
@@ -124,7 +129,7 @@ useEffect(handleChange,[logindata]);
     {
 
    
-    const userregex = /^[a-zA-Z0-9]([._-](?![._-])|[a-zA-Z0-9]){3,18}[a-zA-Z0-9]$/;
+    const userregex = /^[a-zA-Z0-9]([. -](?![._-])|[a-zA-Z0-9]){3,18}[a-zA-Z0-9]$/;
 
     const regex = /^[a-zA-Z0-9]+@(?:[a-zA-Z0-7]+.)+[A-Za-z]+$/;
     const regexpassword =
@@ -361,6 +366,7 @@ useEffect(handleChange,[logindata]);
                     }}
                   />
                   <p>{nameError}</p>
+                  <div className="pass-wrapper" style={{marginTop:"-1.5rem"}}></div>
                   <TextField
                     className="mt-5"
                     id="standard-email-input"
@@ -406,7 +412,7 @@ useEffect(handleChange,[logindata]);
                   <PhoneInput
                     international
                     defaultCountry="RU"
-                    style={{marginTop:'3%'}}
+                    style={{marginTop:'3rem'}}
                     onChange={setValue}
                     className="phone__signup"
                   />

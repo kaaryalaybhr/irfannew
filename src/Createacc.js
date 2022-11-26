@@ -38,7 +38,7 @@ function Createacc() {
     console.log(k);
   };
   return (
-    <div>
+    <div style={{backgroundColor:"#FDFDFD"}}>
       <Container>
         <Row>
           <Col className="text-end">

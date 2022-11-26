@@ -46,6 +46,7 @@ function RecrutmentMain() {
   const [evaluate, setevaluate] = useState(false);
   const [comment, setcomment] = useState(false);
   const [activity, setactivity] = useState(false);
+  const [data0, setdata0] = useState("Published");
 
   const showdata = (e) => {};
   const [sdate, setDate] = useState();
@@ -272,29 +273,29 @@ function RecrutmentMain() {
                     paddingLeft: "20%",
                   }}
                 >
-                  Published
+                  {data0}
                 </Dropdown.Toggle>
                 <Dropdown.Menu style={{ marginLeft: "8.5rem",}}>
-                  <Dropdown.Item href="#/action-1">
+                  <Dropdown.Item href="#/action-1" onClick={() => setdata0("Published")}>
                     {" "}
                     <div style={{ display: "flex" }}>
-                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
+                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }} >
                         Published
                       </h6>
                     </div>
                   </Dropdown.Item>
-                  <Dropdown.Item href="#/action-2">
+                  <Dropdown.Item href="#/action-2" onClick={() => setdata0("Internal Used")}>
                     {" "}
                     <div style={{ display: "flex" }}>
-                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
+                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }} >
                         Internal Used
                       </h6>
                     </div>
                   </Dropdown.Item>
-                  <Dropdown.Item href="#/action-3">
+                  <Dropdown.Item href="#/action-3" onClick={() => setdata0("Closed")}>
                     {" "}
                     <div style={{ display: "flex" }}>               
-                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
+                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }} >
                         Closed
                       </h6>
                     </div>

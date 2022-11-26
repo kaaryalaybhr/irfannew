@@ -22,7 +22,7 @@ function Resetpsd() {
     setPasswordShown1(passwordShown1 ? false : true);
   };
   return (
-    <div className="top">
+    <div className="top" style={{backgroundColor:"#FDFDFD"}}>
       <Container>
         <Row>
           <Col className="text-end">

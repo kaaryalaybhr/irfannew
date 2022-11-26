@@ -88,7 +88,7 @@ function Role() {
               <div
                 class="dropdown-menu"
                 aria-labelledby="dropdownMenuButton"
-                style={{ alignItems: "center", marginLeft: "70%",overflow:'hidden',}}
+                style={{ alignItems: "center", marginLeft: "90%",overflow:'hidden',}}
               >
                 <div
                   style={{ display: "flex", marginLeft: "3%" }}
@@ -96,13 +96,8 @@ function Role() {
                     storedata("Crypto");
                   }}
                 >
-                  <input
-                    type="radio"
-                    id="html"
-                    name="fav_language"
-                    value="HTML"                    
-                  />
-                  <a class="dropdown-item" href="#"  >
+                 
+                  <a class="dropdown-ite" href="#"  >
                     Crypto
                   </a>
                 </div>
@@ -112,13 +107,8 @@ function Role() {
                     storedata("E-commerce");
                   }}
                 >
-                  <input
-                    type="radio"
-                    id="html"
-                    name="fav_language"
-                    value="HTML"
-                  />
-                  <a class="dropdown-item" href="#"  >
+                 
+                  <a class="dropdown-ite" href="#"  >
                     E-commerce
                   </a>
                 </div>
@@ -128,13 +118,8 @@ function Role() {
                     storedata("Body Temperature");
                   }}
                 >
-                  <input
-                    type="radio"
-                    id="html"
-                    name="fav_language"
-                    value="HTML"
-                  />
-                  <a class="dropdown-item" href="#"  >
+                  
+                  <a class="dropdown-ite" href="#"  >
                     Body Temperature
                   </a>
                 </div>
@@ -144,13 +129,8 @@ function Role() {
                     storedata("Health Tech");
                   }}
                 >
-                  <input
-                    type="radio"
-                    id="html"
-                    name="fav_language"
-                    value="HTML"
-                  />
-                  <a class="dropdown-item" href="#"  >
+                  
+                  <a class="dropdown-ite" href="#"  >
                     Health Tech
                   </a>
                 </div>
@@ -160,13 +140,8 @@ function Role() {
                     storedata("Software OutReach");
                   }}
                 >
-                  <input
-                    type="radio"
-                    id="html"
-                    name="fav_language"
-                    value="HTML"
-                  />
-                  <a class="dropdown-item" href="#"  >
+                 
+                  <a class="dropdown-ite" href="#"  >
                     Software OutReach
                   </a>
                 </div>
@@ -176,13 +151,9 @@ function Role() {
                     storedata("Mood");
                   }}
                 >
-                  <input
-                    type="radio"
-                    id="html"
-                    name="fav_language"
-                    value="HTML"
-                  />
-                  <a class="dropdown-item" href="#"  >
+                  
+                  
+                  <a class="dropdown-ite" href="#"  >
                     Mood
                   </a>
                 </div>

@@ -144,7 +144,7 @@ function Login() {
     useEffect(handleChange,[logindata]);
     useEffect(handleChange1,[logindata])
   return (
-    <div className="st-1 top" style={{ overFlow: "hidden",background:'#ffffff',zIndex:'-100000' }}>
+    <div className="top" style={{backgroundColor:"#FDFDFD", opacity:"1"}}>
       <Container>
         <Row>
           <Col>
