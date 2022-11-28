@@ -98,7 +98,7 @@ function Evaluatedata() {
             </button>
           </div>
           <div className="eva-line"></div>
-          <p className="eva-name"> MUSKHAN BHATIA</p>
+          <p className="eva-name"> Mridul Bhatia</p>
 
           <div className="eva-8">
             <div className="eva-11">
@@ -113,7 +113,7 @@ function Evaluatedata() {
                   }}
                 >
                   <img
-                    src={sad}
+                    src={happy}
                     className="eva-10"
                     style={{ marginLeft: "2%" }}
                   />

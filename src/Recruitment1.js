@@ -999,65 +999,8 @@ function Recruitment1() {
                     </label>
                     <span className="required-sym"></span>
                   </div>
-                  <div
-                    className="descrip"
-                    style={{
-                      display: "flex",
-                      flexDirection: "row",
-                    }}
-                  >
-                    <div
-                      className="descrip-icon"
-                      style={{ display: "flex", flexDirection: "row" }}
-                    >
-                      <img
-                        src={b}
-                        className="descrip-icon-1 bold"
-                        id="bold"
-                        onClick={changeStyles}
-                      />
-                      <img
-                        src={i}
-                        className="descrip-icon-1 italic"
-                        id="italic"
-                        onClick={changeStyles}
-                      />
-                      <img
-                        src={u}
-                        className="descrip-icon-1 underline"
-                        id="underline"
-                        onClick={changeStyles}
-                      />
-                      <div className="vc"></div>
-                      <img
-                        src={mask1}
-                        className="descrip-icon-1"
-                        id="dotted-list"
-                        onClick={changetextstyle}
-                      />
-                      <img src={mask2} className="descrip-icon-1" />
-                      <img src={mask3} className="descrip-icon-1" />
-                      <img src={mask4} className="descrip-icon-1" />
-                      <img src={mask5} className="descrip-icon-1" />
-                      <img src={mask6} className="descrip-icon-1" />
-                    </div>
-                    <div className="up1" style={{ display: "flex" }}>
-                      <img
-                        src={group1}
-                        className="des-icon-1"
-                        style={{ height: "20px", width: "20px" }}
-                      />
-                      <p className="up-txt" style={{ marginLeft: "3px" }}>
-                        Upload
-                      </p>
-                    </div>
-                  </div>
                   <div className="txt-data">
-                    <textarea
-                      id="freeform"
-                      name="freeform"
-                      className="txt-upload"
-                    ></textarea>
+                    <RichTextEditor initialValue="" getValue={getValue} />
                   </div>
                 </div>
               </form>

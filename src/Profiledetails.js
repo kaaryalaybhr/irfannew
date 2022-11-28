@@ -1,8 +1,13 @@
 import React from 'react'
 import './Commonnavbar.css'
+import PhoneInput from "react-phone-number-input";
+import {useState} from 'react'
+
 
 
 function Profiledetails() {
+  const [value, setValue] = useState();
+
   return (
     <div style={{ overflow: "auto" }}>
       <div className="border-bas">
@@ -101,15 +106,13 @@ function Profiledetails() {
                   Phone Number
                 </label>
               </div>
-              <input
-                type="Number"
-                class="form-control"
-                id="exampleInputEmail1"
-                aria-describedby="emailHelp"
-                placeholder="Enter PhoneNumber"
-                className="bas-form-enter-1"
-                style={{ marginTop: "4%", paddingLeft: "20px"}}
-              />
+              <PhoneInput
+                    international
+                    defaultCountry="RU"
+                    style={{marginTop:'3rem'}}
+                    onChange={setValue}
+                    className="phone__signup"
+                  />
             </div>
           </div>
           <div

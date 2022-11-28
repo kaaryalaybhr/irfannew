@@ -1,12 +1,11 @@
 .or-title{
-    margin-top: 3.5%;
+  margin-top: 3.5%;
   font-family: 'Gorditas';
   font-style: normal;
   font-weight: 300;
   font-size: 24px;
   line-height: 29px;
   letter-spacing: -0.02em;
-  
   color: #E0791B;
 }
 
@@ -27,7 +26,7 @@ left: 1%;
 color: #000000;
 }
 .upload-upl{
-    position: relative;
+  position: relative;
   width: 120%;
   height: 38px;
   background: #003666;
@@ -125,11 +124,13 @@ float: left;
     width: 95%;
     border-radius: 10px;
     height: 10rem;
+    border: 0px;
+    background-color: #fcfcfd;
     overflow: auto;
-    background-image: url('./images/logo 6.png');
+    background-image: url('./images/logo 3.png');
     background-position: center center;
     background-size: 30rem;
     background-repeat: no-repeat;
-    opacity: 0.5;
+    opacity: 1;
     
 }

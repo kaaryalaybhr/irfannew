@@ -6,6 +6,7 @@ import add from "./images/Additional Information.png";
 import { Link } from "react-router-dom";
 import "./Newprofile.css";
 import PhoneInput from "react-phone-number-input";
+
 function NewProfile() {
   /* validations*/
   const initialValues = {
@@ -163,7 +164,7 @@ function NewProfile() {
   const [value, setValue] = useState();
   const [sdate, setDate] = useState();
   return (
-    <div>
+    <div className="Uploadim">
       <div className="newpro-1">
         <div className="newpro-2">
           <p>New Profile</p>
@@ -280,8 +281,8 @@ function NewProfile() {
               <PhoneInput
                 international
                 defaultCountry="RU"
-                className="bas-form-enter-1 phoneInput_1"
-                style={{ marginTop: "2%", paddingLeft:"5%" }}
+                className="phoneInput_1"
+                style={{ marginTop: "2%", paddingLeft:"5%", width:"28rem" }}
                 onChange={setValue}
               />
               <p>{phoneError}</p>

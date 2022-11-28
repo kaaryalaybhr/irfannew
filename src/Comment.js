@@ -21,7 +21,7 @@ function Evaluate() {
   const [evaluate, setevaluate] = useState(false);
   const [comment, setcomment] = useState(false);
   const [activity, setactivity] = useState(false);
-
+const[d,setd] = useState("applied")
   const showdata = (e) => {};
   return (
     <div style={{ overflow: "auto" }}>
@@ -62,31 +62,31 @@ function Evaluate() {
                   id="dropdown-basic"
                   className="rec-tog"
                 >
-                  Move To
+                  {d}
                 </Dropdown.Toggle>
 
                 <Dropdown.Menu style={{ color: "black" }}>
-                  <Dropdown.Item href="#/action-1" style={{ color: "black" }}>
+                  <Dropdown.Item href="#/action-1" style={{ color: "black" }} onClick={() => setd("Close")}>
                     <div style={{ display: "flex" }}>
                      
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
+                        Close
                       </h6>
                     </div>
                   </Dropdown.Item>
-                  <Dropdown.Item href="#/action-2" style={{ color: "black" }}>
+                  <Dropdown.Item href="#/action-2" style={{ color: "black" }} onClick={() => setd("Open")}>
                     <div style={{ display: "flex" }}>
                       
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
+                        Open
                       </h6>
                     </div>
                   </Dropdown.Item>
-                  <Dropdown.Item href="#/action-3" style={{ color: "black" }}>
+                  <Dropdown.Item href="#/action-3" style={{ color: "black" }} onClick={() => setd("Review")}>
                     <div style={{ display: "flex" }}>
                       
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
+                        Review
                       </h6>
                     </div>
                   </Dropdown.Item>
@@ -103,7 +103,7 @@ function Evaluate() {
                   background: "#E0791B",
                 }}
               >
-                Applied
+                {d}
               </button>
             </div>
           </div>

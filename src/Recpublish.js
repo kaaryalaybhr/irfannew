@@ -5,7 +5,7 @@ import './Recpublish.css';
 
 function Recpublish() {
   return (
-    <div className='up-back'>
+    <div className='up-back' >
       <div className="pub">
         <img
           src={circle}

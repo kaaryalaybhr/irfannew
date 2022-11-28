@@ -10,6 +10,8 @@ import { Dropdown } from 'react-bootstrap';
 import {Link} from 'react-router-dom'
 import './Commonnavbar.css';
 import backgroundimg from "./images/Recruitment jobs page 3.png";
+import PhoneInput from "react-phone-number-input";
+
 
 
 function Commonnavbar() {
@@ -38,6 +40,10 @@ function Commonnavbar() {
   const [moveto1, setmoveto1] = useState(false);
   const [moveto2, setmoveto2] = useState(false);
   const [moveto3, setmoveto3] = useState(false);
+  const [d, setd] = useState("Applied");
+  const [value, setValue] = useState();
+
+
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -323,31 +329,31 @@ function Commonnavbar() {
                   id="dropdown-basic"
                   className="reca-tog"
                 >
-                  Move To
+                  {d}
                 </Dropdown.Toggle>
 
                 <Dropdown.Menu style={{ color: "black" }}>
-                  <Dropdown.Item href="#/action-1" style={{ color: "black" }}>
+                  <Dropdown.Item href="#/action-1" style={{ color: "black" }} onClick={() => setd("Close")}>
                     <div style={{ display: "flex" }}>
                       
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
+                        Close
                       </h6>
                     </div>
                   </Dropdown.Item>
-                  <Dropdown.Item href="#/action-2" style={{ color: "black" }}>
+                  <Dropdown.Item href="#/action-2" style={{ color: "black" }} onClick={() => setd("open")}>
                     <div style={{ display: "flex" }}>
                       
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
+                        Open
                       </h6>
                     </div>
                   </Dropdown.Item>
-                  <Dropdown.Item href="#/action-3" style={{ color: "black" }}>
+                  <Dropdown.Item href="#/action-3" style={{ color: "black" }} onClick={() => setd("Review")}>
                     <div style={{ display: "flex" }}>
                      
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Action
+                        Review
                       </h6>
                     </div>
                   </Dropdown.Item>
@@ -363,7 +369,7 @@ function Commonnavbar() {
                   background: "#E0791B",
                 }}
               >
-                Applied
+                {d}
               </button>
             </div>
           </div>
@@ -529,15 +535,13 @@ function Commonnavbar() {
                               Phone Number
                             </label>
                           </div>
-                          <input
-                            type="text"
-                            class="form-control"
-                            id="exampleInputEmail1"
-                            aria-describedby="emailHelp"
-                            placeholder="Enter PhoneNumber"
-                            className="bas-form-enter-1"
-                            style={{ marginTop: "4%" }}
-                          />
+                          <PhoneInput
+                    international
+                    defaultCountry="RU"
+                    style={{marginTop:'1rem', width:"18.5rem"}}
+                    onChange={setValue}
+                    className="phone__signup"
+                  />
                         </div>
                       </div>
                       <div

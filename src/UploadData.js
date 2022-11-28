@@ -4,12 +4,13 @@ import profileimg from "./images/Ellipse 52.png";
 import organge from "./images/Group-bas.png";
 import {Link} from 'react-router-dom'
 import './Upload.css'
+import PhoneInput from "react-phone-number-input";
 import or from "./images/logo 3.png";
 
 
 
 function UploadData() {
-
+  const [value, setValue] = useState();
 
   const initialValues = {
     name: "",
@@ -329,15 +330,13 @@ function UploadData() {
                   PHONE NUMBER
                 </label>
               </div>
-              <input
-                type="text"
-                class="form-control"
-                id="exampleInputEmail1"
-                aria-describedby="emailHelp"
-                placeholder="Phone Number"
-                className="bas-form-enter-1"
-                style={{ marginTop: "4%", paddingLeft: "20px" }}
-              />
+              <PhoneInput
+                    international
+                    defaultCountry="RU"
+                    style={{marginTop:'1rem', width:"18rem"}}
+                    onChange={setValue}
+                    className="phone__signup"
+                  />
             </div>
           </div>
           <div
@@ -400,7 +399,7 @@ function UploadData() {
           </div>
 
           <div className="bos-cover">
-            <p className="bos-letter">COVER LETTER</p>
+            <p className="bos-letter" style={{paddingBottom:"1rem"}}>COVER LETTER</p>
             
           </div>
           <textarea
