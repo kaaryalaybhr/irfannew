@@ -71,7 +71,15 @@ import Employee10 from "./Employee10";
 import Employee11 from "./Employee11";
 import Employee12 from "./Employee12";
 import Employee13 from "./Employee13";
-import News from "./News.js"
+import News1 from "./News1.js"
+import CheckList1 from "./CheckList1";
+import CheckList2 from "./CheckList2";
+import CheckList3 from "./CheckList3";
+import CheckList4 from "./CheckList4";
+import CheckList5 from "./CheckList5";
+import CheckList6 from "./CheckList6";
+import CheckList7 from "./CheckList7";
+
 
 function App() {
   return (
@@ -149,7 +157,18 @@ function App() {
           <Route path="/Mytimeoff13" element={<EditPolicy/>}/>
           <Route path="/Mytimeoff14" element={<EditEligibility/>}/>
           <Route path="/Mytimeoff15" element={<EditHoliday1/>}/>
-          <Route path="/News1" element={<News/>}/>
+          <Route path="/News1" element={<News1 />} />
+          <Route path="/CheckList1" element={<CheckList1/>}/>
+          <Route path="/CheckList2" element={<CheckList2/>}/>
+          <Route path="/CheckList3" element={<CheckList3/>}/>
+          <Route path="/CheckList4" element={<CheckList4/>}/>
+          <Route path="/CheckList5" element={<CheckList5/>}/>
+          <Route path="/CheckList6" element={<CheckList6/>}/>
+          <Route path="/CheckList7" element={<CheckList7/>}/>
+          
+
+
+
         </Routes>
       </BrowserRouter>
     </div>

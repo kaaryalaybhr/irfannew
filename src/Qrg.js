@@ -44,60 +44,60 @@ return (
         <ul>
             
             <li>
-                <a href="#"><img src={image1} /><span style={{FontFamily:"gorditas"}}>BEYONG HUMAN RESOURCE</span></a>
+                <a href="#"><img src={image1} /><span><img src={image1} style={{Top:"1rem"}}/>BEYONG HUMAN RESOURCE</span></a>
                 
         <ul>
             <li> 
 
-            <a href="#"><img src={image2 } /><span> SUMIT <br />Director <br /> Management</span></a>
+            <a href="#"> <span style={{width:"12rem", height:"5rem", fontSize:"20px",Top:"10rem"}}><img src={image2 }/> SUMIT <p style={{fontSize:"6px", marginLeft:"3.8rem", marginTop:"-1rem"}}>Director <br /> Management </p></span></a>
         <ul>
                 <li>
-                <a href="#"><img src={image3 } /><span> MRIDUL <br /> UI/UX <br /> Designer</span></a>
+                <a href="#"><span style={{width:"12rem", height:"5rem", fontSize:"20px",Top:"10rem"}}><img src={image3 } /> MRIDUL <p style={{fontSize:"6px", marginLeft:"3.8rem", marginTop:"-1rem"}}> UI/UX <br /> Designer </p></span></a>
                 <ul>
                 
                 <li>
-                <a href="#"><img src={image3 } /><span> </span></a>
+                <a href="#"><span style={{width:"5rem", height:"4rem", fontSize:"20px",Top:"10rem"}}><img src={image3 } /> </span></a>
                 </li>
                 <li>
-                <a href="#"><img src={image4 } /><span> </span></a>
+                <a href="#"><span style={{width:"5rem", height:"4rem", fontSize:"20px",Top:"10rem"}}><img src={image3 } /> </span></a>
                 </li>
         </ul>
                 </li>
                 <li>
-                <a href="#"><img src={image4 } /><span> PRIYA <br /> HR <br /> Beyond HUMAN RESOURCE</span></a>
+                <a href="#"><span style={{width:"12rem", height:"5rem", fontSize:"20px",Top:"10rem"}}><img src={image3 } /> PRIYA <p style={{fontSize:"6px", marginLeft:"3.8rem", marginTop:"-1rem"}}   > HR <br /> Beyond HUMAN RESOURCE</p></span></a>
                 <ul>
                 <li>
-                <a href="#"><img src={image3 } /><span> </span></a>
+                <a href="#"><span style={{width:"5rem", height:"4rem", fontSize:"20px",Top:"10rem"}}><img src={image3 } /> </span></a>
                 </li>
                 <li>
-                <a href="#"><img src={image4 } /><span></span></a>
+                <a href="#"><span style={{width:"5rem", height:"4rem", fontSize:"20px",Top:"10rem"}}><img src={image3 } /></span></a>
                 </li>
         </ul>
                 </li>
         </ul>
         </li>
                     <li>
-                        <a href="#"><img src={image5 } /><span> MUSKAN <br />Director <br /> Management</span></a>
+                        <a href="#"><span style={{width:"12rem", height:"5rem", fontSize:"20px",Top:"10rem"}}><img src={image3 } /> MUSKAN <p style={{fontSize:"6px", marginLeft:"3.8rem", marginTop:"-1rem"}}>Director <br /> Management</p></span></a>
         <ul>
                     <li>
-                        <a href="#"><img src={image6 } /><span> Great Grand Child</span></a>
+                        <a href="#"><span style={{width:"12rem", height:"5rem", fontSize:"10px",Top:"10rem"}}> <img src={image6 } />Great Grand Child</span></a>
                         <ul>
                 <li>
-                <a href="#"><img src={image3 } /><span> </span></a>
+                <a href="#"><span style={{width:"5rem", height:"4rem", fontSize:"10px",Top:"10rem"}}><img src={image6 } /> </span></a>
                 </li>
                 <li>
-                <a href="#"><img src={image4 } /><span></span></a>
+                <a href="#"><span style={{width:"5rem", height:"4rem", fontSize:"10px",Top:"10rem"}}><img src={image6 } /></span></a>
                 </li>
         </ul>
                     </li>
                     <li>
-                        <a href="#"><img src={image7 } /><span> Great Grand Child</span></a>
+                        <a href="#"><span style={{width:"12rem", height:"5rem", fontSize:"10px",Top:"10rem"}}><img src={image6 } /> Great Grand Child</span></a>
                         <ul>
                 <li>
-                <a href="#"><img src={image3 } /><span> </span></a>
+                <a href="#"><span style={{width:"5rem", height:"4rem", fontSize:"20px",Top:"10rem"}}><img src={image6 } /> </span></a>
                 </li>
                 <li>
-                <a href="#"><img src={image4 } /><span></span></a>
+                <a href="#"><span style={{width:"5rem", height:"4rem", fontSize:"20px",Top:"10rem"}}><img src={image6 } /></span></a>
                 </li>
         </ul>
                     </li>

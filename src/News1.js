@@ -1,6 +1,6 @@
-/*import React from "react";
+import React from "react";
 import {useState} from 'react';
-import './News.css';
+import './News1.css';
 import Header from "./Header";
 import { Container, Row, Col, Dropdown } from "react-bootstrap";
 import searchbar from "./images/search_black_24dp 1.png";
@@ -9,7 +9,7 @@ import searchbar from "./images/search_black_24dp 1.png";
 
 function News(){
     const [data, setda] = useState(true);
-    const [opac, seto] = useState("10");
+    const [o, seto] = useState("10");
  
     
     const shows = () => {
@@ -34,7 +34,7 @@ function News(){
               <img
                 src={searchbar}
                 className="New-3"
-                style={{ opacity: opac }}
+                style={{ opacity: o }}
               />
 
               <input
@@ -51,4 +51,4 @@ function News(){
 
     )
 }
-export default News()*/
+export default News
