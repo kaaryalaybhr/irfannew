@@ -104,7 +104,7 @@ function Popups() {
                 }}
               >
                
-                <a class="dropdown-ite" href="#">
+                <a class="dropdown-item" href="#">
                   Crypto
                 </a>
               </div>
@@ -115,7 +115,7 @@ function Popups() {
                 }}
               >
                
-                <a class="dropdown-ite" href="#">
+                <a class="dropdown-item" href="#">
                   E-commerce
                 </a>
               </div>
@@ -126,7 +126,7 @@ function Popups() {
                 }}
               >
                
-                <a class="dropdown-ite" href="#">
+                <a class="dropdown-item" href="#">
                   Body Temperature
                 </a>
               </div>
@@ -137,7 +137,7 @@ function Popups() {
                 }}
               >
               
-                <a class="dropdown-ite" href="#">
+                <a class="dropdown-item" href="#">
                   Health Tech
                 </a>
               </div>
@@ -148,7 +148,7 @@ function Popups() {
                 }}
               >
                 
-                <a class="dropdown-ite" href="#">
+                <a class="dropdown-item" href="#">
                   Software OutReach
                 </a>
               </div>
@@ -159,7 +159,7 @@ function Popups() {
                 }}
               >
                 
-                <a class="dropdown-ite" href="#" >
+                <a class="dropdown-item" href="#" >
                   Mood
                 </a>
               </div>

@@ -40,7 +40,7 @@ function Hire() {
      const dragItem = useRef();
      const dragOverItem = useRef();
      const [list, setList] = useState([
-        "screening",
+        "Screening",
         "1st Interview",
        "2nd Interview"
      ]);
@@ -231,14 +231,14 @@ function Hire() {
             className="soc-rec-drop"
             style={{ marginLeft: "2%", position: "relative", left: "0%" }}
           >
-            <p style={{ color: "#E0791B" }}>Hiring Workflow</p>
+            <p style={{ color: "#E0791B", paddingTop:"0.2rem" }}>Hiring Workflow</p>
           </div>
           <Link to="/tag" style={{ textDecoration: "none", listStyle: "none" }}>
             <div
               className="soc-rec-drop"
               style={{ marginLeft: "50%", position: "relative", left: "0%" }}
             >
-              <p>Tags & sources</p>
+              <p style={{paddingTop:"0.2rem"}}>Tags & sources</p>
             </div>
           </Link>
           <Link
@@ -249,7 +249,7 @@ function Hire() {
               className="soc-rec-drop"
               style={{ marginLeft: "100%", position: "relative", left: "0%" }}
             >
-              <p>Email Templates</p>
+              <p style={{paddingTop:"0.2rem"}}>Email Templates</p>
             </div>
           </Link>
           <Link

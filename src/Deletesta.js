@@ -18,7 +18,7 @@ function Deletesta() {
           <p className="testing-p">Delete Stage</p>
           <hr />
 
-          <div className="testing-btn">
+          <div className="testing-btn" style={{paddingTop:"6%"}}>
             
           <Link
                 to="/Hire"

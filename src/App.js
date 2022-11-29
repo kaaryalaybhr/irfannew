@@ -79,7 +79,9 @@ import CheckList4 from "./CheckList4";
 import CheckList5 from "./CheckList5";
 import CheckList6 from "./CheckList6";
 import CheckList7 from "./CheckList7";
-
+import Del from "./Del.js";
+import NewEmail from "./NewEmail.js";
+import Edi from "./Edi.js";
 
 function App() {
   return (
@@ -125,6 +127,7 @@ function App() {
           <Route path="/deletetag" element={<DeleteCv />} />
           <Route path="/newcv" element={<NewTag />} />
           <Route path="/EmailTemplate" element={<EmailTemplate />} />
+          <Route path="/NewEmail" element={<NewEmail />} />
           <Route path="/Emailoffer" element={<EmailOffer />} />
           <Route path="/EmailRejection" element={<EmailReject />} />
           <Route path="/Mytimeoff" element={<Mytimeoff />} />
@@ -165,7 +168,9 @@ function App() {
           <Route path="/CheckList5" element={<CheckList5/>}/>
           <Route path="/CheckList6" element={<CheckList6/>}/>
           <Route path="/CheckList7" element={<CheckList7/>}/>
-          
+          <Route path="/Del" element={<Del />}/>
+          <Route path="/Edi" element={<Edi />}/>
+
 
 
 

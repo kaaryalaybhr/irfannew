@@ -400,7 +400,7 @@ const[d, setd] = useState("Published")
               marginTop: "5%",
             }}
             className="icons-div"
-          >
+          ><Link to="/Activity">
             <BsClockHistory
               style={{
                 height: "35px",
@@ -409,6 +409,8 @@ const[d, setd] = useState("Published")
                 color: "#003666",
               }}
             />
+            </Link>
+            <Link to="/Edi">
             <FaRegEdit
               style={{
                 height: "35px",
@@ -416,7 +418,8 @@ const[d, setd] = useState("Published")
                 width: "35px",
                 color: "#003666",
               }}
-            />
+            /></Link>
+            <Link to="/Del">
             <RiDeleteBin6Line
               style={{
                 height: "35px",
@@ -425,6 +428,7 @@ const[d, setd] = useState("Published")
                 color: "#003666",
               }}
             />
+            </Link>
           </div>
         </div>
       </div>
@@ -788,7 +792,7 @@ const[d, setd] = useState("Published")
 
                           width: "100%",
                           fontSize: "14px",
-                          opacity: "0.5",
+                          opacity: "1",
                         }}
                       >
                         <label for="exampleInputEmail1" className="jobtitle">

@@ -17,7 +17,7 @@ function Deletes() {
           <p className="testing-p">Delete Source</p>
           <hr />
 
-          <div className="testing-btn">
+          <div className="testing-btn" style={{paddingTop:"7%"}}>
           <Link
                 to="/tag"
                 style={{ textDecoration: "none", color: "white" }}

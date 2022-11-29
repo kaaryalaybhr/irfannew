@@ -17,7 +17,7 @@ function DeleteCv() {
           <p className="testing-p">Delete Tag</p>
           <hr />
 
-          <div className="testing-btn">
+          <div className="testing-btn" style={{paddingTop:"7%"}}>
           <Link
                 to="/Source"
                 style={{ textDecoration: "none", color: "white" }}

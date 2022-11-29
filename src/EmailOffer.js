@@ -27,6 +27,7 @@ import mask4 from "./images/Group 2394-1.png";
 import mask5 from "./images/Group 2395-2.png";
 import mask6 from "./images/Mask group-link.png";
 import group1 from "./images/Group.png";
+import RichTextEditor from "./shared/RichTextEditor";
 
 function EmailOffer() {
   const [back, setback] = useState("none");
@@ -35,6 +36,11 @@ function EmailOffer() {
     setdec(true);
     setback("blur(8px)");
   };
+  const getValue = (value) => {
+    setValue(value);
+  };
+  const [value, setValue] = useState("");
+
   const clickbtnn = () => {
     setdec(false);
     setback("none");
@@ -200,7 +206,7 @@ function EmailOffer() {
           className="new-jobo"
           style={{ marginLeft: "5%", position: "relative", left: "5%" }}
           onClick={clickbtn}
-        >
+        ><Link to="/NewEmail" style={{textDecoration:"none"}}>
           <div div className="user-job">
             <div>
               {" "}
@@ -213,6 +219,7 @@ function EmailOffer() {
               <p>NEW EMAIL</p>
             </div>
           </div>
+          </Link>
         </div>
       </div>
       <div className="Email-1">
@@ -237,7 +244,6 @@ function EmailOffer() {
                 marginLeft: "3%",
               }}
             >
-              <input type="radio" style={{ marginTop: "-10%" }} />
               <p className="email-p-1" style={{ color: "#003666" }}>
                 <Link
                   to="/EmailTemplate"
@@ -246,6 +252,7 @@ function EmailOffer() {
                     color: "#003666",
                     fontWeight: "400",
                     fontSize: "20",
+                    paddingLeft:"0.4rem"
                   }}
                 >
                   Auto Conformation
@@ -268,9 +275,9 @@ function EmailOffer() {
                 textAlign: "center",
                 marginTop: "5%",
                 marginLeft: "3%",
+                paddingLeft:"0.9rem"
               }}
             >
-              <input type="radio" style={{ marginTop: "-20%" }} />
               <p className="email-p-1" style={{ color: "white" }}>
                 Offer
               </p>
@@ -282,6 +289,7 @@ function EmailOffer() {
               marginLeft: "1%",
               width: "100px",
               backgroundColor: "white",
+              
             }}
           >
             <div
@@ -293,7 +301,6 @@ function EmailOffer() {
                 marginLeft: "3%",
               }}
             >
-              <input type="radio" style={{ marginTop: "-17%" }} />
               <p className="email-p-1" style={{ color: "#003666" }}>
                 <Link
                   to="/EmailRejection"
@@ -302,6 +309,7 @@ function EmailOffer() {
                     color: "#003666",
                     fontWeight: "400",
                     fontSize: "20",
+                    paddingLeft:"0.6rem"
                   }}
                 >
                   Rejection
@@ -331,63 +339,9 @@ function EmailOffer() {
             placeholder="Thankyou for application at company name"
             className="email-input"
           />{" "}
-          <div
-            className="description1"
-            style={{ display: "flex", flexDirection: "row", marginTop: "5%" }}
-          >
-            <div
-              className="descrip-icon"
-              style={{ display: "flex", flexDirection: "row" }}
-            >
-              <img
-                src={b}
-                className="descrip-icon-1 bold"
-                id="bold"
-                onClick={changeStyles}
-              />
-              <img
-                src={i}
-                className="descrip-icon-1 italic"
-                id="italic"
-                onClick={changeStyles}
-              />
-              <img
-                src={u}
-                className="descrip-icon-1 underline"
-                id="underline"
-                onClick={changeStyles}
-              />
-              <div className="vc"></div>
-              <img
-                src={mask1}
-                className="descrip-icon-1"
-                id="dotted-list"
-                onClick={changetextstyle}
-              />
-              <img src={mask2} className="descrip-icon-1" />
-              <img src={mask3} className="descrip-icon-1" />
-              <img src={mask4} className="descrip-icon-1" />
-              <img src={mask5} className="descrip-icon-1" />
-              <img src={mask6} className="descrip-icon-1" />
-            </div>
-            <div className="upload100" style={{ display: "flex" }}>
-              <img
-                src={group1}
-                className="descrip-icon-1"
-                style={{ height: "20px", width: "18px" }}
-              />
-              <p className="upload-txt100" style={{ marginLeft: "3px" }}>
-                Upload
-              </p>
-            </div>
-          </div>
-          <div className="txt-data">
-            <textarea
-              id="freeform"
-              name="freeform"
-              className="txt-upload"
-            ></textarea>
-          </div>
+           <div className="txt-data" style={{paddingTop:"2rem", paddingBottom:"1.5rem"}}>
+                    <RichTextEditor initialValue="" getValue={getValue} />
+                  </div>
           <p className="email-p">PLACEHOLDERS *</p>
           <input
             type="text"

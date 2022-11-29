@@ -158,7 +158,7 @@ function Mytimeoff1() {
                   <img
                     src={off}
                     className="bog-icon-2"
-                    style={{ marginTop: "0px", height: "25px", width: "25px" }}
+                    style={{ marginTop: "0px", height: "25px", width: "25px",marginLeft:'8px'}}
                   />
                   <p
                     style={{

@@ -86,7 +86,7 @@ function Mytimeoff2() {
   ];
   return (
     <div>
-      <Header Timeoff = "true"/>
+      <Header Timeoff="true" />
       <Container>
         <div
           onClick={showsearch}
@@ -115,7 +115,10 @@ function Mytimeoff2() {
                 width: "80px",
               }}
             >
-              <Link   to="/Mytimeoff" style={{ listStyle: "none", textDecoration: "none" }}>
+              <Link
+                to="/Mytimeoff"
+                style={{ listStyle: "none", textDecoration: "none" }}
+              >
                 <div
                   style={{
                     display: "flex",
@@ -158,8 +161,10 @@ function Mytimeoff2() {
                 width: "80px",
               }}
             >
-              <Link  to="#"
-              style={{ listStyle: "none", textDecoration: "none" }}>
+              <Link
+                to="#"
+                style={{ listStyle: "none", textDecoration: "none" }}
+              >
                 <div
                   style={{
                     display: "flex",
@@ -171,7 +176,12 @@ function Mytimeoff2() {
                   <img
                     src={off}
                     className="bog-icon-2"
-                    style={{ marginTop: "0px", height: "25px", width: "25px" }}
+                    style={{
+                      marginTop: "0px",
+                      height: "25px",
+                      width: "25px",
+                      marginLeft: "8px",
+                    }}
                   />
                   <p
                     style={{
@@ -301,8 +311,8 @@ function Mytimeoff2() {
             />
           </div>
         </div>
-        
-       <div className="timeoff-dropdowns">
+
+        <div className="timeoff-dropdowns">
           <div className="timeoff-dropdowns-1">
             <div
               className="rec-drop"
@@ -467,24 +477,32 @@ function Mytimeoff2() {
               />
             </div>
             <div className="iccc" style={{ marginTop: "-0.7%" }}>
-                <div div className="user-job">
-                  <div>
-                    {" "}
-                    <Link to="/Mytimeoff16">
+              <div div className="user-job">
+                <div>
+                  {" "}
+                  <Link to="/Mytimeoff16">
                     <img
                       src={image26}
-                      style={{ marginLeft: "15px", marginTop: "10px", width:"35px" }}
+                      style={{
+                        marginLeft: "15px",
+                        marginTop: "10px",
+                        width: "35px",
+                      }}
                     />
-                    </Link>
-                  </div>
-                  <div>
-                    {" "}
-                    <img
-                      src={image27}
-                      style={{ marginLeft: "15px", marginTop: "10px", width:"35px" }}
-                    />
-                  </div>
+                  </Link>
                 </div>
+                <div>
+                  {" "}
+                  <img
+                    src={image27}
+                    style={{
+                      marginLeft: "15px",
+                      marginTop: "10px",
+                      width: "35px",
+                    }}
+                  />
+                </div>
+              </div>
             </div>
           </div>
         </div>

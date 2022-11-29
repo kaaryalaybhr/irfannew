@@ -9,6 +9,10 @@ import group from "./images/Group 148.png";
 import vector from "./images/Vector-1.png";
 import profile from "./images/Group 147.png";
 import './Header.css'
+import { Dropdown } from "react-bootstrap";
+import DropdownToggle from "react-bootstrap/esm/DropdownToggle";
+import DropdownMenu from "react-bootstrap/esm/DropdownMenu";
+import DropdownItem from "react-bootstrap/esm/DropdownItem";
 
 function Header({ dashboard, checkList, Recruitment,Employee, Timeoff }) {
   const color = dashboard == "true" ? "#E0791B" : "#fffff";
@@ -41,7 +45,7 @@ function Header({ dashboard, checkList, Recruitment,Employee, Timeoff }) {
           <Navbar.Toggle aria-controls="responsive-navbar-nav" />
           <Navbar.Collapse id="responsive-navbar-nav">
             <Nav className="mx-auto s-2 justify-content-center">
-              <Link to="/Dashboard" className="s-1" style={{ color: color }}>
+              <Link to="/Dashboard" className="s-1" style={{ color: color}}>
                 DashBoard
               </Link>
               <Link
@@ -81,9 +85,42 @@ function Header({ dashboard, checkList, Recruitment,Employee, Timeoff }) {
               <a href="#pricing" className="s-1" activeClassName="active-link">
                 Payroll
               </a>
-              <a href="#pricing" className="s-1">
-                More
-              </a>
+              <Dropdown>
+                <DropdownToggle
+                  className="s-1"
+                  style={{
+                    marginLeft: "4%",
+                    marginTop: "0%",
+                    paddingLeft: "2rem",
+                    fontSize: "16px",
+                    border:"0px"
+                  }}>
+                    More
+                </DropdownToggle>
+                <DropdownMenu>
+                  <DropdownItem>
+                  <div style={{ display: "flex" }}>
+                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
+                        Contractor
+                      </h6>
+                    </div>
+                  </DropdownItem>
+                  <DropdownItem>
+                  <div style={{ display: "flex" }}>
+                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
+                        Contractor
+                      </h6>
+                    </div>
+                  </DropdownItem>
+                  <DropdownItem>
+                  <div style={{ display: "flex" }}>
+                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
+                        Contractor
+                      </h6>
+                    </div>
+                  </DropdownItem>
+                </DropdownMenu>
+              </Dropdown>
             </Nav>
             <NavbarCollapse className="justify-content-start h-1">
               <a href="#deets">

@@ -89,7 +89,7 @@ function Mytimeoff3() {
   ];
   return (
     <div>
-      <Header Timeoff = "true"/>
+      <Header Timeoff="true" />
       <Container>
         <div
           onClick={showsearch}
@@ -118,8 +118,10 @@ function Mytimeoff3() {
                 width: "80px",
               }}
             >
-              <Link  to="/Mytimeoff"
-              style={{ listStyle: "none", textDecoration: "none" }}>
+              <Link
+                to="/Mytimeoff"
+                style={{ listStyle: "none", textDecoration: "none" }}
+              >
                 <div
                   style={{
                     display: "flex",
@@ -162,7 +164,10 @@ function Mytimeoff3() {
                 width: "80px",
               }}
             >
-              <Link  to="/Mytimeoff3"style={{ listStyle: "none", textDecoration: "none" }}>
+              <Link
+                to="/Mytimeoff3"
+                style={{ listStyle: "none", textDecoration: "none" }}
+              >
                 <div
                   style={{
                     display: "flex",
@@ -174,7 +179,12 @@ function Mytimeoff3() {
                   <img
                     src={off}
                     className="bog-icon-2"
-                    style={{ marginTop: "0px", height: "25px", width: "25px" }}
+                    style={{
+                      marginTop: "0px",
+                      height: "25px",
+                      width: "25px",
+                      marginLeft: "8px",
+                    }}
                   />
                   <p
                     style={{
@@ -281,7 +291,7 @@ function Mytimeoff3() {
             </div>
           </div>
         </div>
-        <div className="timeoff-dropdowns" style={{marginTop:'4%'}}>
+        <div className="timeoff-dropdowns" style={{ marginTop: "4%" }}>
           <div className="timeoff-dropdowns-1">
             <div
               className="rec-drop"
@@ -445,7 +455,7 @@ function Mytimeoff3() {
                 className="timeoff-dateinput"
               />
             </div>
-            <div className="new-jab" style={{marginTop:'-0.4%'}}>
+            <div className="new-jab" style={{ marginTop: "-0.4%" }}>
               <Link
                 style={{ textDecoration: "none", listStyle: "none" }}
                 to="/Timeoffnewreq"

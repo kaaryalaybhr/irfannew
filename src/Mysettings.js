@@ -64,7 +64,7 @@ function Mysettings() {
   ];
   return (
     <div style={{ boxShadow: "none" }}>
-      <Header Timeoff = "true"/>
+      <Header Timeoff="true" />
       <Container>
         <div
           onClick={showsearch}
@@ -93,7 +93,10 @@ function Mysettings() {
                 width: "80px",
               }}
             >
-              <Link   to="/Mytimeoff" style={{ listStyle: "none", textDecoration: "none" }}>
+              <Link
+                to="/Mytimeoff"
+                style={{ listStyle: "none", textDecoration: "none" }}
+              >
                 <div
                   style={{
                     display: "flex",
@@ -136,7 +139,10 @@ function Mysettings() {
                 width: "80px",
               }}
             >
-              <Link  to="/Mytimeoff3" style={{ listStyle: "none", textDecoration: "none" }}>
+              <Link
+                to="/Mytimeoff3"
+                style={{ listStyle: "none", textDecoration: "none" }}
+              >
                 <div
                   style={{
                     display: "flex",
@@ -148,7 +154,12 @@ function Mysettings() {
                   <img
                     src={off}
                     className="bog-icon-2"
-                    style={{ marginTop: "0px", height: "25px", width: "25px" }}
+                    style={{
+                      marginTop: "0px",
+                      height: "25px",
+                      width: "25px",
+                      marginLeft: "8px",
+                    }}
                   />
                   <p
                     style={{
@@ -174,7 +185,10 @@ function Mysettings() {
                 width: "80px",
               }}
             >
-              <Link   to="/Mytimeoff4" style={{ listStyle: "none", textDecoration: "none" }}>
+              <Link
+                to="/Mytimeoff4"
+                style={{ listStyle: "none", textDecoration: "none" }}
+              >
                 <div
                   style={{
                     display: "flex",
@@ -217,7 +231,10 @@ function Mysettings() {
                 width: "80px",
               }}
             >
-              <Link  to="#" style={{ listStyle: "none", textDecoration: "none" }}>
+              <Link
+                to="#"
+                style={{ listStyle: "none", textDecoration: "none" }}
+              >
                 <div
                   style={{
                     display: "flex",
@@ -279,7 +296,7 @@ function Mysettings() {
                     fontWeight: "400",
                     marginTop: "8.5%",
                     paddingTop: "5%",
-                    color:"#e0791B"
+                    color: "#e0791B",
                   }}
                 >
                   Holidays
@@ -350,13 +367,13 @@ function Mysettings() {
               aria-labelledby="dropdownMenuButton"
               style={{ marginLeft: "17rem", marginTop: "0rem" }}
             >
-              <a class="dropdown-item" href="#"  style={{fontFamily:"inter"}}>
+              <a class="dropdown-item" href="#" style={{ fontFamily: "inter" }}>
                 Action
               </a>
-              <a class="dropdown-item" href="#"  style={{fontFamily:"inter"}}>
+              <a class="dropdown-item" href="#" style={{ fontFamily: "inter" }}>
                 Another action
               </a>
-              <a class="dropdown-item" href="#"  style={{fontFamily:"inter"}}>
+              <a class="dropdown-item" href="#" style={{ fontFamily: "inter" }}>
                 Something else here
               </a>
             </div>
@@ -378,14 +395,14 @@ function Mysettings() {
               aria-labelledby="dropdownMenuButton"
               style={{ marginLeft: "6rem", marginTop: "0rem" }}
             >
-              <a class="dropdown-item" href="#" style={{fontFamily:"inter"}}>
+              <a class="dropdown-item" href="#" style={{ fontFamily: "inter" }}>
                 2022
               </a>
-              <a class="dropdown-item" href="#"  style={{fontFamily:"inter"}}>
+              <a class="dropdown-item" href="#" style={{ fontFamily: "inter" }}>
                 2023
               </a>
-              <a class="dropdown-item" href="#"  style={{fontFamily:"inter"}}>
-               2024
+              <a class="dropdown-item" href="#" style={{ fontFamily: "inter" }}>
+                2024
               </a>
             </div>
           </div>

@@ -301,8 +301,7 @@ function Socialdata() {
                   marginLeft: "3%",
                   marginTop: "3%",
                   width: "100%",
-                }}
-              >
+                }}>
                 <div className="soc-5">
                   <img src={twitter} />
                 </div>

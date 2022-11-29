@@ -82,7 +82,7 @@ function Mytimeoff() {
        ];
   return (
     <div>
-      <Header Timeoff = "true"/>
+      <Header Timeoff="true" />
       <Container>
         <div
           onClick={showsearch}
@@ -151,7 +151,10 @@ function Mytimeoff() {
                 width: "80px",
               }}
             >
-              <Link   to="/Mytimeoff3" style={{ listStyle: "none", textDecoration: "none" }}>
+              <Link
+                to="/Mytimeoff3"
+                style={{ listStyle: "none", textDecoration: "none" }}
+              >
                 <div
                   style={{
                     display: "flex",
@@ -163,7 +166,12 @@ function Mytimeoff() {
                   <img
                     src={off}
                     className="bog-icon-2"
-                    style={{ marginTop: "0px", height: "25px", width: "25px" }}
+                    style={{
+                      marginTop: "0px",
+                      height: "25px",
+                      width: "25px",
+                      marginLeft: "8px",
+                    }}
                   />
                   <p
                     style={{
@@ -189,7 +197,10 @@ function Mytimeoff() {
                 width: "80px",
               }}
             >
-              <Link   to="/Mytimeoff4" style={{ listStyle: "none", textDecoration: "none" }}>
+              <Link
+                to="/Mytimeoff4"
+                style={{ listStyle: "none", textDecoration: "none" }}
+              >
                 <div
                   style={{
                     display: "flex",
@@ -276,7 +287,7 @@ function Mytimeoff() {
               display: "flex",
               flexDirection: "row",
               position: "relative",
-              marginTop:"-1%"
+              marginTop: "-1%",
             }}
           >
             <p className="dash-time-p">You have 5.323 Annual days left.</p>
@@ -435,8 +446,6 @@ function Mytimeoff() {
                 name="dateRequired"
                 defaultValue={defaultValue}
                 className="timeoff-dateinput"
-               
-                
               />
             </div>
             <div
@@ -455,15 +464,14 @@ function Mytimeoff() {
                 name="dateRequired"
                 defaultValue={defaultValue}
                 className="timeoff-dateinput"
-               
               />
             </div>
-            <div className="new-jab" style={{marginTop:'-0.5%'}}>
+            <div className="new-jab" style={{ marginTop: "-0.5%" }}>
               <Link
                 style={{ textDecoration: "none", listStyle: "none" }}
                 to="/Mytimeoff2"
               >
-                <div div className="user-job" >
+                <div div className="user-job">
                   <div>
                     {" "}
                     <img

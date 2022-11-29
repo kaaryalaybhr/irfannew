@@ -74,8 +74,29 @@ const rows = [
   
 ];
 
+
+
+
+
+
 export default function Userdata() {
 
+
+
+
+   const [data0, setdata0] = useState("All Jobs Titles");
+   const [data01, setdata01] = useState("All Departments");
+   const [data02, setdata02] = useState("All Offices");
+   const [data03, setdata03] = useState("All Status");
+
+   const [data5, setdata5] = useState("All Work Schedules");
+
+   const [data6, setdata6] = useState("Employee Name");
+   const [data1, setdata1] = useState("Job Title");
+   const [data7, setdata7] = useState("Line manager");
+   const [data2, setdata2] = useState("Joinig Date");
+   const [data3, setdata3] = useState("Office");
+   const [data4, setdata4] = useState("Employee Status");
 
   
    const [sdate, setDate] = useState();
@@ -181,7 +202,7 @@ export default function Userdata() {
 
   return (
     <div style={{ overflow: "hidden", width: "100%" }}>
-      <Header Employee="true"/>
+      <Header Employee="true" />
       <Container>
         <div onClick={showsearch} className="Ma">
           <div className="Boo" style={{ display: "flex" }}>
@@ -195,65 +216,65 @@ export default function Userdata() {
               onClick={showicon}
             />
             <div className="BGG">
-              <Link to="#" style={{textDecoration:"none"}}>
-              <div>
-                        <img src={jobs} className="Employee5-5-icon" />
-                        <p
-                          style={{
-                            fontSize: "7px",
-                            marginLeft: "4%",
-                            textDecoration: "none",
-                            color:"#E0791B",
-                            fontFamily:"gorditas",
-                            textAlign:"center",
-                          }}
-                        >
-                          MANAGE <br /> EMPLOYEE
-                        </p>
-                      </div>
-                    </Link>
-                  </div>
-                  <div className="Employee5-5" style={{ backgroundColor: "#ffffff" }}>
-                    <Link to="/Employee12" style={{textDecoration:"none"}}>
-                      <div style={{ display: "flex", flexDirection: "column" }}>
-                        <img src={candidate} className="Employee5-5-icon-1" />
-                        <p
-                          style={{
-                            fontSize: "7px",
-                            marginLeft: "4%",
-                            color: "#003666",
-                            fontFamily:"gorditas",
-                            textAlign:"center",
-                            textDecoration: "none",
-                          }}
-                        >
-                          DIRECTORY
-                        </p>
-                      </div>
-                    </Link>
-                  </div>
-                  <div className="Employee5-5" style={{ backgroundColor: "#ffffff" }}>
-                    <Link to="/Employee13" style={{textDecoration:"none"}}>
-                      <div style={{ display: "flex", flexDirection: "column" }}>
-                        <img src={setting} className="Employee5-5-icon-2" />
-                        <p
-                          style={{
-                            fontSize: "7px",
-                            color: "#003666",
-                            marginLeft: "-17%",
-                            width: "4rem",
-                            fontFamily:"gorditas",
-                            textAlign:"center",
-                            textDecoration: "none",
-                          }}
-                        >
-                          ORG CHART
-                        </p>
-                      </div>
-                    </Link>
-                  </div>
+              <Link to="#" style={{ textDecoration: "none" }}>
+                <div>
+                  <img src={jobs} className="Employee5-5-icon" />
+                  <p
+                    style={{
+                      fontSize: "7px",
+                      marginLeft: "4%",
+                      textDecoration: "none",
+                      color: "#E0791B",
+                      fontFamily: "gorditas",
+                      textAlign: "center",
+                    }}
+                  >
+                    MANAGE <br /> EMPLOYEE
+                  </p>
                 </div>
-              </div>
+              </Link>
+            </div>
+            <div className="Employee5-5" style={{ backgroundColor: "#ffffff" }}>
+              <Link to="/Employee12" style={{ textDecoration: "none" }}>
+                <div style={{ display: "flex", flexDirection: "column" }}>
+                  <img src={candidate} className="Employee5-5-icon-1" />
+                  <p
+                    style={{
+                      fontSize: "7px",
+                      marginLeft: "4%",
+                      color: "#003666",
+                      fontFamily: "gorditas",
+                      textAlign: "center",
+                      textDecoration: "none",
+                    }}
+                  >
+                    DIRECTORY
+                  </p>
+                </div>
+              </Link>
+            </div>
+            <div className="Employee5-5" style={{ backgroundColor: "#ffffff" }}>
+              <Link to="/Employee13" style={{ textDecoration: "none" }}>
+                <div style={{ display: "flex", flexDirection: "column" }}>
+                  <img src={setting} className="Employee5-5-icon-2" />
+                  <p
+                    style={{
+                      fontSize: "7px",
+                      color: "#003666",
+                      marginLeft: "-17%",
+                      width: "4rem",
+                      fontFamily: "gorditas",
+                      textAlign: "center",
+                      textDecoration: "none",
+                    }}
+                  >
+                    ORG CHART
+                  </p>
+                </div>
+              </Link>
+            </div>
+          </div>
+        </div>
         <div
           style={{
             display: "flex",
@@ -276,49 +297,39 @@ export default function Userdata() {
                   marginLeft: "-3%",
                   marginTop: "4.2%",
                   fontSize: "16px",
+                  width: "9rem",
                 }}
               >
-                All Jobs Titles
+                {data0}
               </Dropdown.Toggle>
 
               <Dropdown.Menu style={{ marginLeft: "8rem" }}>
                 <Dropdown.Item href="#/action-1">
                   {" "}
-                  <div style={{ display: "flex" }}>
-                    <input
-                      type="checkbox"
-                      id="vehicle2"
-                      name="vehicle2"
-                      value="Car"
-                    />
-                    <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                      Admin
-                    </h6>
+                  <div
+                    style={{ display: "flex" }}
+                    onClick={() => setdata0("Admin")}
+                  >
+                    <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>Admin</h6>
                   </div>
                 </Dropdown.Item>
                 <Dropdown.Item href="#/action-2">
                   {" "}
-                  <div style={{ display: "flex" }}>
-                    <input
-                      type="checkbox"
-                      id="vehicle2"
-                      name="vehicle2"
-                      value="Car"
-                    />
+                  <div
+                    style={{ display: "flex" }}
+                    onClick={() => setdata0("Account")}
+                  >
                     <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                      Account 
+                      Account
                     </h6>
                   </div>
                 </Dropdown.Item>
                 <Dropdown.Item href="#/action-3">
                   {" "}
-                  <div style={{ display: "flex" }}>
-                    <input
-                      type="checkbox"
-                      id="vehicle2"
-                      name="vehicle2"
-                      value="Car"
-                    />
+                  <div
+                    style={{ display: "flex" }}
+                    onClick={() => setdata0("HR Manager")}
+                  >
                     <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
                       HR Manager
                     </h6>
@@ -329,7 +340,7 @@ export default function Userdata() {
           </div>
           <div
             className="rec-drop"
-            style={{ marginLeft: "-4%", position: "relative", left: "6%" }}
+            style={{ position: "relative", left: "1%" }}
           >
             <Dropdown style={{ marginTop: "2%" }}>
               <Dropdown.Toggle
@@ -338,23 +349,21 @@ export default function Userdata() {
                 className="dropdown__status"
                 style={{
                   marginLeft: "-3%",
-                  marginTop: "4.2%",
+                  marginTop: "3.8%",
                   fontSize: "16px",
+                  width: "12rem",
                 }}
               >
-                All Department
+                {data01}
               </Dropdown.Toggle>
 
               <Dropdown.Menu style={{ marginLeft: "8.5rem" }}>
                 <Dropdown.Item href="#/action-1">
                   {" "}
-                  <div style={{ display: "flex" }}>
-                    <input
-                      type="checkbox"
-                      id="vehicle2"
-                      name="vehicle2"
-                      value="Car"
-                    />
+                  <div
+                    style={{ display: "flex" }}
+                    onClick={() => setdata01("Account Team")}
+                  >
                     <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
                       Account Team
                     </h6>
@@ -363,26 +372,20 @@ export default function Userdata() {
                 <Dropdown.Item href="#/action-2">
                   {" "}
                   <div style={{ display: "flex" }}>
-                    <input
-                      type="checkbox"
-                      id="vehicle2"
-                      name="vehicle2"
-                      value="Car"
-                    />
-                    <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
+                    <h6
+                      style={{ marginLeft: "5%", marginTop: "5%" }}
+                      onClick={() => setdata01("Designer")}
+                    >
                       Designer
                     </h6>
                   </div>
                 </Dropdown.Item>
                 <Dropdown.Item href="#/action-3">
                   {" "}
-                  <div style={{ display: "flex" }}>
-                    <input
-                      type="checkbox"
-                      id="vehicle2"
-                      name="vehicle2"
-                      value="Car"
-                    />
+                  <div
+                    style={{ display: "flex" }}
+                    onClick={() => setdata01("Developer")}
+                  >
                     <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
                       Developer
                     </h6>
@@ -396,7 +399,7 @@ export default function Userdata() {
             style={{
               marginLeft: "2%",
               position: "relative",
-              left: "6%",
+
               marginTop: "0.1%",
             }}
           >
@@ -407,29 +410,26 @@ export default function Userdata() {
                 className="dropdown__status"
                 style={{
                   marginLeft: "-3%",
-                  marginTop: "4.2%",
+                  marginTop: "2.2%",
                   fontSize: "16px",
+                  width: "15rem",
                 }}
               >
-                All Offices
+                {data02}
               </Dropdown.Toggle>
 
               <Dropdown.Menu style={{ marginLeft: "6.2rem" }}>
                 <Dropdown.Item href="#/action-1">
                   {" "}
-                  <div style={{ display: "flex" }}>
-                    <input
-                      type="checkbox"
-                      id="vehicle2"
-                      name="vehicle2"
-                      value="Car"
-                    />
+                  <div
+                    style={{ display: "flex" }}
+                    onClick={() => setdata02("Beyond Human Resource")}
+                  >
                     <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
                       Beyond Human Resource
                     </h6>
                   </div>
                 </Dropdown.Item>
-                
               </Dropdown.Menu>
             </Dropdown>
           </div>
@@ -438,7 +438,7 @@ export default function Userdata() {
             style={{
               marginLeft: "1%",
               position: "relative",
-              left: "7%",
+
               marginTop: "0.1%",
             }}
           >
@@ -451,51 +451,41 @@ export default function Userdata() {
                   marginLeft: "-3%",
                   marginTop: "4.2%",
                   fontSize: "16px",
+                  width: "8rem",
                 }}
               >
-                All Status
+                {data03}
               </Dropdown.Toggle>
 
               <Dropdown.Menu style={{ marginLeft: "6rem" }}>
                 <Dropdown.Item href="#/action-1">
                   {" "}
                   <div style={{ display: "flex" }}>
-                    <input
-                      type="checkbox"
-                      id="vehicle2"
-                      name="vehicle2"
-                      value="Car"
-                    />
-                    <Link to="/Employee3" style={{textDecoration:"none", color:"black"}}>
-                    <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                      Onboarding
-                    </h6>
+                    <Link style={{ textDecoration: "none", color: "black" }}>
+                      <h6
+                        style={{ marginLeft: "5%", marginTop: "5%" }}
+                        onClick={() => setdata03("Onboarding")}
+                      >
+                        Onboarding
+                      </h6>
                     </Link>
                   </div>
                 </Dropdown.Item>
                 <Dropdown.Item href="#/action-2">
                   {" "}
-                  <div style={{ display: "flex" }}>
-                    <input
-                      type="checkbox"
-                      id="vehicle2"
-                      name="vehicle2"
-                      value="Car"
-                    />
-                    <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                      Leave
-                    </h6>
+                  <div
+                    style={{ display: "flex" }}
+                    onClick={() => setdata03("Leave")}
+                  >
+                    <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>Leave</h6>
                   </div>
                 </Dropdown.Item>
                 <Dropdown.Item href="#/action-3">
                   {" "}
-                  <div style={{ display: "flex" }}>
-                    <input
-                      type="checkbox"
-                      id="vehicle2"
-                      name="vehicle2"
-                      value="Car"
-                    />
+                  <div
+                    style={{ display: "flex" }}
+                    onClick={() => setdata03("Active")}
+                  >
                     <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
                       Active
                     </h6>
@@ -506,7 +496,7 @@ export default function Userdata() {
           </div>
           <div
             className="rec-drop"
-            style={{ marginLeft: "2%", position: "relative", left: "7%" }}
+            style={{ marginLeft: "2%", position: "relative" }}
           >
             <Dropdown style={{ marginTop: "2%" }}>
               <Dropdown.Toggle
@@ -515,51 +505,43 @@ export default function Userdata() {
                 className="dropdown__status"
                 style={{
                   marginLeft: "-3%",
-                  marginTop: "4.2%",
+                  marginTop: "2.2%",
                   fontSize: "16px",
+                  width: "19rem",
                 }}
               >
-                All Work Schedules
+                {data5}
               </Dropdown.Toggle>
 
               <Dropdown.Menu style={{ marginLeft: "11rem" }}>
                 <Dropdown.Item href="#/action-1">
                   {" "}
-                  <div style={{ display: "flex" }}>
-                    <input
-                      type="checkbox"
-                      id="vehicle2"
-                      name="vehicle2"
-                      value="Car"
-                    />
+                  <div
+                    style={{ display: "flex" }}
+                    onClick={() => setdata5("Mon-Fri, Duration 40 hours/week")}
+                  >
                     <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                    Mon-Fri, Duration 40 hours/week
+                      Mon-Fri, Duration 40 hours/week
                     </h6>
                   </div>
                 </Dropdown.Item>
                 <Dropdown.Item href="#/action-2">
                   {" "}
-                  <div style={{ display: "flex" }}>
-                    <input
-                      type="checkbox"
-                      id="vehicle2"
-                      name="vehicle2"
-                      value="Car"
-                    />
+                  <div
+                    style={{ display: "flex" }}
+                    onClick={() => setdata5("Mon-Fri, Duration 45 hours/week")}
+                  >
                     <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                    Mon-Fri, Duration 45 hours/week
+                      Mon-Fri, Duration 45 hours/week
                     </h6>
                   </div>
                 </Dropdown.Item>
                 <Dropdown.Item href="#/action-3">
                   {" "}
-                  <div style={{ display: "flex" }}>
-                    <input
-                      type="checkbox"
-                      id="vehicle2"
-                      name="vehicle2"
-                      value="Car"
-                    />
+                  <div
+                    style={{ display: "flex" }}
+                    onClick={() => setdata5("New Schedule")}
+                  >
                     <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
                       New Schedule
                     </h6>
@@ -568,7 +550,11 @@ export default function Userdata() {
               </Dropdown.Menu>
             </Dropdown>
           </div>
-          <div className="newG" onClick={clickbtn}>
+          <div
+            className="newG"
+            onClick={clickbtn}
+            style={{ marginLeft: "-3%", width: "10rem" }}
+          >
             <Link
               to="/Employee2"
               style={{
@@ -592,10 +578,10 @@ export default function Userdata() {
               </div>
             </Link>
           </div>
-          
+
           <div
             className="newG"
-            style={{ position: "relative", marginLeft: "4rem" }}
+            style={{ position: "relative", marginLeft: "1rem", width: "12rem" }}
           >
             <Link
               to="#"
@@ -606,12 +592,11 @@ export default function Userdata() {
                 fontSize: "20",
               }}
             >
-            <div style={{ position: "relative", marginLeft: "1.8rem" }}>
-              <p className="postG">DOWNLOAD CSV</p>
-            </div>
+              <div style={{ position: "relative", marginLeft: "1.8rem" }}>
+                <p className="postG">DOWNLOAD CSV</p>
+              </div>
             </Link>
           </div>
-         
         </div>
       </Container>
       <TableContainer
@@ -636,7 +621,7 @@ export default function Userdata() {
                     className="dropdown__status"
                     style={{
                       marginTop: "4.2%",
-                      fontSize: "16px",
+                      fontSize: "14px",
                     }}
                   >
                     Employee Name
@@ -689,14 +674,14 @@ export default function Userdata() {
                 </Dropdown>
               </TableCell>
               <TableCell>
-                <Dropdown style={{ marginTop: "2%", marginLeft: "17%"  }}>
+                <Dropdown style={{ marginTop: "2%", marginLeft: "17%" }}>
                   <Dropdown.Toggle
                     variant="success"
                     id="dropdown-basic"
                     className="dropdown__status"
                     style={{
                       marginTop: "4.2%",
-                      fontSize: "16px",
+                      fontSize: "14px",
                     }}
                   >
                     Job Title
@@ -749,15 +734,14 @@ export default function Userdata() {
                 </Dropdown>
               </TableCell>
               <TableCell>
-                <Dropdown style={{ marginTop: "2%",marginLeft: "17%", }}>
+                <Dropdown style={{ marginTop: "2%", marginLeft: "17%" }}>
                   <Dropdown.Toggle
                     variant="success"
                     id="dropdown-basic"
                     className="dropdown__status"
                     style={{
-                      
                       marginTop: "4.2%",
-                      fontSize: "16px",
+                      fontSize: "14px",
                     }}
                   >
                     Line Manager
@@ -810,15 +794,14 @@ export default function Userdata() {
                 </Dropdown>
               </TableCell>
               <TableCell>
-                <Dropdown style={{ marginTop: "2%",marginLeft: "19%", }}>
+                <Dropdown style={{ marginTop: "2%", marginLeft: "19%" }}>
                   <Dropdown.Toggle
                     variant="success"
                     id="dropdown-basic"
                     className="dropdown__status"
                     style={{
-                      
                       marginTop: "4.2%",
-                      fontSize: "16px",
+                      fontSize: "14px",
                     }}
                   >
                     Joining Date
@@ -871,15 +854,14 @@ export default function Userdata() {
                 </Dropdown>
               </TableCell>
               <TableCell>
-                <Dropdown style={{ marginTop: "2%",marginLeft: "22%", }}>
+                <Dropdown style={{ marginTop: "2%", marginLeft: "22%" }}>
                   <Dropdown.Toggle
                     variant="success"
                     id="dropdown-basic"
                     className="dropdown__status"
                     style={{
-                      
                       marginTop: "4.2%",
-                      fontSize: "16px",
+                      fontSize: "14px",
                     }}
                   >
                     Office
@@ -932,15 +914,14 @@ export default function Userdata() {
                 </Dropdown>
               </TableCell>
               <TableCell>
-                <Dropdown style={{ marginTop: "2%",marginLeft: "13%", }}>
+                <Dropdown style={{ marginTop: "2%", marginLeft: "13%" }}>
                   <Dropdown.Toggle
                     variant="success"
                     id="dropdown-basic"
                     className="dropdown__status"
                     style={{
-                      
                       marginTop: "4.2%",
-                      fontSize: "16px",
+                      fontSize: "14px",
                     }}
                   >
                     Employee Status
@@ -1010,14 +991,22 @@ export default function Userdata() {
                   style={{
                     position: "relative",
                     textAlign: "center",
-                    fontSize: "16px",
+                    fontSize: "14+px",
                     left: "1em",
                     fontWeight: "500",
                     fontFamily: "Inter",
                   }}
                   className="user-table"
-                ><Link to="/Employee5" style={{textDecoration: "none", listStyle: "none", color:"#1A3353"}}>
-                  {row.name}
+                >
+                  <Link
+                    to="/Employee5"
+                    style={{
+                      textDecoration: "none",
+                      listStyle: "none",
+                      color: "#1A3353",
+                    }}
+                  >
+                    {row.name}
                   </Link>
                 </TableCell>
                 <TableCell
@@ -1084,9 +1073,13 @@ export default function Userdata() {
                       variant="success"
                       id="dropdown-basic"
                       className="dropdown__status timeoff-dropdwons-padding"
-                      style={{ marginLeft: "-3%", marginTop: "0.2%",fontSize:'16px' }}
+                      style={{
+                        marginLeft: "-3%",
+                        marginTop: "0.2%",
+                        fontSize: "16px",
+                      }}
                     >
-                     {row.protein}
+                      {row.protein}
                     </Dropdown.Toggle>
 
                     <Dropdown.Menu style={{ marginLeft: "9rem" }}>

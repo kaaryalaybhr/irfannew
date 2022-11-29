@@ -67,7 +67,7 @@ function Mysettings1() {
   ];
   return (
     <div style={{ boxShadow: "none" }}>
-      <Header Timeoff = "true"/>
+      <Header Timeoff="true" />
       <Container>
         <div
           onClick={showsearch}
@@ -96,7 +96,10 @@ function Mysettings1() {
                 width: "80px",
               }}
             >
-              <Link to="/Mytimeoff" style={{ listStyle: "none", textDecoration: "none" }}>
+              <Link
+                to="/Mytimeoff"
+                style={{ listStyle: "none", textDecoration: "none" }}
+              >
                 <div
                   style={{
                     display: "flex",
@@ -139,7 +142,10 @@ function Mysettings1() {
                 width: "80px",
               }}
             >
-              <Link to="/Mytimeoff3" style={{ listStyle: "none", textDecoration: "none" }}>
+              <Link
+                to="/Mytimeoff3"
+                style={{ listStyle: "none", textDecoration: "none" }}
+              >
                 <div
                   style={{
                     display: "flex",
@@ -151,7 +157,12 @@ function Mysettings1() {
                   <img
                     src={off}
                     className="bog-icon-2"
-                    style={{ marginTop: "0px", height: "25px", width: "25px" }}
+                    style={{
+                      marginTop: "0px",
+                      height: "25px",
+                      width: "25px",
+                      marginLeft: "8px",
+                    }}
                   />
                   <p
                     style={{
@@ -177,7 +188,10 @@ function Mysettings1() {
                 width: "80px",
               }}
             >
-              <Link to="/Mytimeoff4" style={{ listStyle: "none", textDecoration: "none" }}>
+              <Link
+                to="/Mytimeoff4"
+                style={{ listStyle: "none", textDecoration: "none" }}
+              >
                 <div
                   style={{
                     display: "flex",
@@ -220,7 +234,10 @@ function Mysettings1() {
                 width: "80px",
               }}
             >
-              <Link to="/Mytimeoff5" style={{ listStyle: "none", textDecoration: "none" }}>
+              <Link
+                to="/Mytimeoff5"
+                style={{ listStyle: "none", textDecoration: "none" }}
+              >
                 <div
                   style={{
                     display: "flex",
@@ -274,7 +291,7 @@ function Mysettings1() {
                   border: "none",
                   width: "250px",
                   boxShadow: "none",
-                  height:'40px'
+                  height: "40px",
                 }}
               >
                 <p
@@ -297,7 +314,6 @@ function Mysettings1() {
                 listStyle: "none",
                 textDecoration: "none",
                 marginLeft: "5%",
-
               }}
             >
               <div
@@ -309,7 +325,7 @@ function Mysettings1() {
                   border: "none",
                   width: "250px",
                   boxShadow: "none",
-                  height:'40px'
+                  height: "40px",
                 }}
               >
                 <p
@@ -326,7 +342,10 @@ function Mysettings1() {
                 </p>
               </div>
             </Link>
-            <div className="new-jab" style={{ marginTop: "1.6%",width:'15%' }}>
+            <div
+              className="new-jab"
+              style={{ marginTop: "1.6%", width: "15%" }}
+            >
               <Link
                 style={{ textDecoration: "none", listStyle: "none" }}
                 to="/Mytimeoff9"
@@ -375,7 +394,7 @@ function Mysettings1() {
         >
           <Dropdown
             className="rec-dow"
-            style={{ border: "none", outline: "none",paddingBottom:"2rem" }}
+            style={{ border: "none", outline: "none", paddingBottom: "2rem" }}
             multiple
           >
             <Dropdown.Toggle
@@ -383,7 +402,7 @@ function Mysettings1() {
                 backgroundColor: " #FAFAFA",
                 color: "black",
                 border: "none",
-                marginTop:"1rem"
+                marginTop: "1rem",
               }}
               id="dropdown-basic"
               className="rec-tog"
@@ -392,7 +411,13 @@ function Mysettings1() {
               All Status
             </Dropdown.Toggle>
 
-            <Dropdown.Menu style={{ color: "black", marginLeft: "6.2rem",marginTop:"0rem" }}>
+            <Dropdown.Menu
+              style={{
+                color: "black",
+                marginLeft: "6.2rem",
+                marginTop: "0rem",
+              }}
+            >
               <Dropdown.Item
                 href="#/action-1"
                 style={{ color: "black" }}
@@ -440,7 +465,7 @@ function Mysettings1() {
               </Dropdown.Item>
             </Dropdown.Menu>
           </Dropdown>
-          <img src={cloud}  className="clou"/>
+          <img src={cloud} className="clou" />
         </div>
         <div className="mysetting1__data" style={{ marginTop: "1%" }}>
           <div
@@ -520,10 +545,18 @@ function Mysettings1() {
                   ></div>
                 </div>
                 <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                  <Link to="/Mytimeoff9" class="dropdown-item" style={{fontFamily:"Inter"}}>
+                  <Link
+                    to="/Mytimeoff9"
+                    class="dropdown-item"
+                    style={{ fontFamily: "Inter" }}
+                  >
                     Edit Type
                   </Link>
-                  <Link to="/Mytimeoff10" class="dropdown-item"  style={{fontFamily:"Inter"}}>
+                  <Link
+                    to="/Mytimeoff10"
+                    class="dropdown-item"
+                    style={{ fontFamily: "Inter" }}
+                  >
                     Delete Type
                   </Link>
                 </div>
@@ -603,10 +636,18 @@ function Mysettings1() {
                   ></div>
                 </div>
                 <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                <Link to="/Mytimeoff9" class="dropdown-item" style={{fontFamily:"Inter"}}>
+                  <Link
+                    to="/Mytimeoff9"
+                    class="dropdown-item"
+                    style={{ fontFamily: "Inter" }}
+                  >
                     Edit Type
                   </Link>
-                  <Link to="/Mytimeoff10" class="dropdown-item"  style={{fontFamily:"Inter"}}>
+                  <Link
+                    to="/Mytimeoff10"
+                    class="dropdown-item"
+                    style={{ fontFamily: "Inter" }}
+                  >
                     Delete Type
                   </Link>
                 </div>
@@ -685,10 +726,18 @@ function Mysettings1() {
                   ></div>
                 </div>
                 <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                <Link to="/Mytimeoff9" class="dropdown-item" style={{fontFamily:"Inter"}}>
+                  <Link
+                    to="/Mytimeoff9"
+                    class="dropdown-item"
+                    style={{ fontFamily: "Inter" }}
+                  >
                     Edit Type
                   </Link>
-                  <Link to="/Mytimeoff10" class="dropdown-item"  style={{fontFamily:"Inter"}}>
+                  <Link
+                    to="/Mytimeoff10"
+                    class="dropdown-item"
+                    style={{ fontFamily: "Inter" }}
+                  >
                     Delete Type
                   </Link>
                 </div>
@@ -768,10 +817,18 @@ function Mysettings1() {
                   ></div>
                 </div>
                 <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                <Link to="/Mytimeoff9" class="dropdown-item" style={{fontFamily:"Inter"}}>
+                  <Link
+                    to="/Mytimeoff9"
+                    class="dropdown-item"
+                    style={{ fontFamily: "Inter" }}
+                  >
                     Edit Type
                   </Link>
-                  <Link to="/Mytimeoff10" class="dropdown-item"  style={{fontFamily:"Inter"}}>
+                  <Link
+                    to="/Mytimeoff10"
+                    class="dropdown-item"
+                    style={{ fontFamily: "Inter" }}
+                  >
                     Delete Type
                   </Link>
                 </div>
@@ -850,10 +907,18 @@ function Mysettings1() {
                   ></div>
                 </div>
                 <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                <Link to="/Mytimeoff9" class="dropdown-item" style={{fontFamily:"Inter"}}>
+                  <Link
+                    to="/Mytimeoff9"
+                    class="dropdown-item"
+                    style={{ fontFamily: "Inter" }}
+                  >
                     Edit Type
                   </Link>
-                  <Link to="/Mytimeoff10" class="dropdown-item"  style={{fontFamily:"Inter"}}>
+                  <Link
+                    to="/Mytimeoff10"
+                    class="dropdown-item"
+                    style={{ fontFamily: "Inter" }}
+                  >
                     Delete Type
                   </Link>
                 </div>
@@ -861,7 +926,10 @@ function Mysettings1() {
             </div>
           </div>
         </div>
-        <div className="mysetting1__data" style={{ marginTop: "2%" ,marginBottom:'5%'}}>
+        <div
+          className="mysetting1__data"
+          style={{ marginTop: "2%", marginBottom: "5%" }}
+        >
           <div
             className="mysetting1__data_1"
             style={{
@@ -933,10 +1001,18 @@ function Mysettings1() {
                   ></div>
                 </div>
                 <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                <Link to="/Mytimeoff9" class="dropdown-item" style={{fontFamily:"Inter"}}>
+                  <Link
+                    to="/Mytimeoff9"
+                    class="dropdown-item"
+                    style={{ fontFamily: "Inter" }}
+                  >
                     Edit Type
                   </Link>
-                  <Link to="/Mytimeoff10" class="dropdown-item"  style={{fontFamily:"Inter"}}>
+                  <Link
+                    to="/Mytimeoff10"
+                    class="dropdown-item"
+                    style={{ fontFamily: "Inter" }}
+                  >
                     Delete Type
                   </Link>
                 </div>

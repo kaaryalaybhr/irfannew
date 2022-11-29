@@ -217,9 +217,8 @@ function Recruitment1() {
   const [selected, setSelected] = useState("All Status");
   return (
     <div>
-      
       <div style={{ filter: back }}>
-        <Header Recruitment="true"/>
+        <Header Recruitment="true" />
         <div
           onClick={showsearch}
           className="searchbar1"
@@ -248,18 +247,22 @@ function Recruitment1() {
               </Link>
             </div>
             <div className="bog" style={{ backgroundColor: "#ffffff" }}>
-              <Link to="/Candidate" style={{textDecoration:"none", ListStyle:"none"}}>
+              <Link
+                to="/Candidate"
+                style={{ textDecoration: "none", ListStyle: "none" }}
+              >
                 <div style={{ display: "flex", flexDirection: "column" }}>
                   <img src={candidate} className="bog-icon-1" />
-                 
                 </div>
               </Link>
             </div>
             <div className="bog" style={{ backgroundColor: "#ffffff" }}>
-              <Link to="/Hire" style={{textDecoration:"none", ListStyle:"none"}}>
+              <Link
+                to="/Hire"
+                style={{ textDecoration: "none", ListStyle: "none" }}
+              >
                 <div style={{ display: "flex", flexDirection: "column" }}>
                   <img src={setting} className="bog-icon-2" />
-                  
                 </div>
               </Link>
             </div>
@@ -282,7 +285,13 @@ function Recruitment1() {
                   variant="success"
                   id="dropdown-basic"
                   className="dropdown__status"
-                  style={{ marginLeft: "-3%", marginTop: "7%",}}
+                  style={{
+                    marginLeft: "0%",
+                    marginTop: "7%",
+                    width: "12rem",
+                    paddingLeft: "1rem",
+                    fontSize: "16px",
+                  }}
                 >
                   {data0}
                 </Dropdown.Toggle>
@@ -291,26 +300,29 @@ function Recruitment1() {
                   <Dropdown.Item onClick={() => setdata0("Contractor")}>
                     {" "}
                     <div style={{ display: "flex" }}>
-                       
-                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }} >
+                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
                         Contractor
                       </h6>
                     </div>
                   </Dropdown.Item>
-                  <Dropdown.Item href="#/action-2" onClick={() => setdata0("Freelancer")}>
+                  <Dropdown.Item
+                    href="#/action-2"
+                    onClick={() => setdata0("Freelancer")}
+                  >
                     {" "}
                     <div style={{ display: "flex" }}>
-                       
-                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }} >
+                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
                         Freelancer
                       </h6>
                     </div>
                   </Dropdown.Item>
-                  <Dropdown.Item href="#/action-3" onClick={() => setdata0("Developer")}>
+                  <Dropdown.Item
+                    href="#/action-3"
+                    onClick={() => setdata0("Developer")}
+                  >
                     {" "}
                     <div style={{ display: "flex" }}>
-                       
-                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }} >
+                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
                         Developer
                       </h6>
                     </div>
@@ -320,53 +332,7 @@ function Recruitment1() {
             </div>
             <div
               className="rec-drop"
-              style={{ marginLeft: "7%", position: "relative" }}
-            >
-              <Dropdown>
-                <Dropdown.Toggle
-                  variant="success"
-                  id="dropdown-basic"
-                  className="dropdown__status"
-                  style={{ marginLeft: "0%", marginTop: "7%" }}
-                >
-                  {data01}
-                </Dropdown.Toggle>
-
-                <Dropdown.Menu style={{ marginLeft: "10.2rem" }}>
-                  <Dropdown.Item href="#/action-1" onClick={() => setdata01("HR")}>
-                    {" "}
-                    <div>
-                      
-                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        HR
-                      </h6>
-                    </div>
-                  </Dropdown.Item>
-                  <Dropdown.Item href="#/action-2" onClick={() => setdata01("Developer")}>
-                    {" "}
-                    <div style={{ display: "flex" }}>
-                       
-                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Developer
-                      </h6>
-                    </div>
-                  </Dropdown.Item>
-                  <Dropdown.Item href="#/action-3" onClick={() => setdata01("Admin")}>
-                    {" "}
-                    <div style={{ display: "flex" }}>
-                       
-                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
-                        Admin
-                      </h6>
-                    </div>
-                  </Dropdown.Item>
-                  
-                </Dropdown.Menu>
-              </Dropdown>
-            </div>
-            <div
-              className="rec-drop"
-              style={{ marginLeft: "7%", position: "relative" }}
+              style={{ marginLeft: "3%", position: "relative" }}
             >
               <Dropdown>
                 <Dropdown.Toggle
@@ -374,20 +340,45 @@ function Recruitment1() {
                   id="dropdown-basic"
                   className="dropdown__status"
                   style={{
-                    marginLeft: "-3%",
-                    marginTop: "12%",
+                    marginLeft: "0%",
+                    marginTop: "7%",
+                    width: "12rem",
+                    paddingLeft: "1rem",
+                    fontSize: "16px",
                   }}
                 >
-                  {data02}
+                  {data01}
                 </Dropdown.Toggle>
 
-                <Dropdown.Menu style={{ marginLeft: "6.5rem" }}>
-                  <Dropdown.Item href="#/action-1" onClick={() => setdata02("Beyond Human Resoruce")}>
+                <Dropdown.Menu style={{ marginLeft: "10.2rem" }}>
+                  <Dropdown.Item
+                    href="#/action-1"
+                    onClick={() => setdata01("HR")}
+                  >
+                    {" "}
+                    <div>
+                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>HR</h6>
+                    </div>
+                  </Dropdown.Item>
+                  <Dropdown.Item
+                    href="#/action-2"
+                    onClick={() => setdata01("Developer")}
+                  >
                     {" "}
                     <div style={{ display: "flex" }}>
-                       
-                      <h6 style={{ marginLeft: "0%", marginTop: "0%" }}>
-                        Beyond Human Resoruce
+                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
+                        Developer
+                      </h6>
+                    </div>
+                  </Dropdown.Item>
+                  <Dropdown.Item
+                    href="#/action-3"
+                    onClick={() => setdata01("Admin")}
+                  >
+                    {" "}
+                    <div style={{ display: "flex" }}>
+                      <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
+                        Admin
                       </h6>
                     </div>
                   </Dropdown.Item>
@@ -396,41 +387,88 @@ function Recruitment1() {
             </div>
             <div
               className="rec-drop"
-              style={{ marginLeft: "7%", position: "relative", left: "0%" }}
+              style={{ marginLeft: "5%", position: "relative" }}
             >
               <Dropdown>
                 <Dropdown.Toggle
                   variant="success"
                   id="dropdown-basic"
                   className="dropdown__status"
-                  style={{ marginLeft: "-3%", marginTop: "12%" }}
+                  style={{
+                    marginLeft: "0%",
+                    marginTop: "6%",
+                    width: "15rem",
+
+                    fontSize: "16px",
+                  }}
+                >
+                  {data02}
+                </Dropdown.Toggle>
+
+                <Dropdown.Menu style={{ marginLeft: "13.8rem" }}>
+                  <Dropdown.Item
+                    href="#/action-1"
+                    onClick={() => setdata02("Beyond Human Resoruce")}
+                  >
+                    {" "}
+                    <div style={{ display: "flex" }}>
+                      <h6 style={{ marginLeft: "0%", marginTop: "0%" }}>
+                        Beyond Human Resoruce
+                      </h6>
+                    </div>
+                  </Dropdown.Item>                  
+                </Dropdown.Menu>
+              </Dropdown>
+            </div>
+            <div
+              className="rec-drop"
+              style={{ marginLeft: "3%", position: "relative", left: "0%" }}
+            >
+              <Dropdown>
+                <Dropdown.Toggle
+                  variant="success"
+                  id="dropdown-basic"
+                  className="dropdown__status"
+                  style={{
+                    marginLeft: "0%",
+                    marginTop: "8%",
+                    width: "12rem",
+                    paddingLeft: "1rem",
+                    fontSize: "16px",
+                  }}
                 >
                   {data03}
                 </Dropdown.Toggle>
 
-                <Dropdown.Menu style={{ marginLeft: "7rem" }}>
-                  <Dropdown.Item href="#/action-1" onClick={() => setdata03("Draft")}>
+                <Dropdown.Menu style={{ marginLeft: "11rem" }}>
+                  <Dropdown.Item
+                    href="#/action-1"
+                    onClick={() => setdata03("Draft")}
+                  >
                     {" "}
                     <div style={{ display: "flex" }}>
-                       
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
                         Draft
                       </h6>
                     </div>
                   </Dropdown.Item>
-                  <Dropdown.Item href="#/action-2" onClick={() => setdata03("Publish")}>
+                  <Dropdown.Item
+                    href="#/action-2"
+                    onClick={() => setdata03("Publish")}
+                  >
                     {" "}
                     <div style={{ display: "flex" }}>
-                       
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
                         Publish
                       </h6>
                     </div>
                   </Dropdown.Item>
-                  <Dropdown.Item href="#/action-3" onClick={() => setdata03("Close")}>
+                  <Dropdown.Item
+                    href="#/action-3"
+                    onClick={() => setdata03("Close")}
+                  >
                     {" "}
                     <div style={{ display: "flex" }}>
-                       
                       <h6 style={{ marginLeft: "5%", marginTop: "5%" }}>
                         Close
                       </h6>
@@ -439,7 +477,7 @@ function Recruitment1() {
                 </Dropdown.Menu>
               </Dropdown>
             </div>
-            <div className="new-jab" onClick={clickbtn}>
+            <div className="new-jab" onClick={clickbtn} style={{marginLeft:'-4%'}}>
               <div div className="user-job">
                 <div>
                   {" "}
@@ -776,7 +814,7 @@ function Recruitment1() {
 
                           width: "100%",
                           fontSize: "14px",
-                          opacity: "0.5",
+                          opacity: "1",
                         }}
                       >
                         <label for="exampleInputEmail1" className="jobtitle">
