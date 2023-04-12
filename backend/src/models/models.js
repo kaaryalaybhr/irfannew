@@ -1,44 +1,61 @@
 const mongoose = require('mongoose');
+const bcrypt = require("bcrypt");
+const validator = require("validator");
+const jwt = require ("jsonwebtoken")
 
 const UserSchema = mongoose.Schema({
     name :{
         type:String,
-        required:true
+        required:true,
+        maxLength:40,
+        minLength:2
     },
     emailaddress:{
         type:String,
-        required:true
+        required:true,
+        unique:true,
+        validate: validator.isEmail
     },
     password:{
         type:String,
-        required:true
+        required:true,
+        Select:false
     },
     phone:{
         type: Number,
         required:true
     },
-})
-module.exports = mongoose.model("SignUp", UserSchema);
-
-
-const dropdownSchema = new mongoose.Schema({
-    dropdownOptions: {
-      type: [{
-        label: String,
-        value: String,
-      }],
-      required: true,
-      options: [{
-        label: 'Option 1',
-        value: 'option1',
-        
-      }, {
-        label: 'Option 2',
-        value: 'option2',
-      }, {
-        label: 'Option 3',
-        value: 'option3',
-      }],
+    role:{
+        type: String,
+        required : true
     },
-});
-module.exports = mongoose.model("Dropdown", dropdownSchema);
+    popup:{
+        type:String,
+        required:true,
+    },
+    radioButtons:{
+        type:String,
+        require:true
+    }
+})
+//password hashing 
+UserSchema.pre("save", async function(){
+    if(!this.isModified("password")){
+        next();
+    }
+    this.password = await bcrypt.hash(this.password,10);
+})
+
+//JWT token
+UserSchema.methods.getJWTToken = function (){
+    return jwt.sign({id:this.id}, process.env.JWT_SECRET,{
+        expiresIn:process.env.JWT_EXPIRE,
+    });
+};
+
+//compare password
+UserSchema.methods.comparePassword = async function(enteredpassword){
+    return await bcrypt.compare(enteredpassword, this.password);
+}
+
+module.exports = mongoose.model("SignUp", UserSchema);

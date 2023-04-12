@@ -1,7 +1,6 @@
 const app = require("./app");
 const dotenv = require("dotenv")
 const connectDatabase = require("./db/conn")
-
 //handling unquate exeption
 process.on("uncaughtException", (err)=>{
     console.log(`Error: ${err.message}`);
@@ -14,7 +13,6 @@ dotenv.config({path : "./src/config/config.env"});
 
 //connect database
 connectDatabase();
-
 const server = app.listen(process.env.PORT,()=>{
     console.log(`My server is started on http://localhost:${process.env.PORT}`);
 })

@@ -1,6 +1,7 @@
 const express = require ('express');
 const app = express();
 const errorMiddleware = require("./middleware/error")
+const otp = require ("./otp/otp")
 
 app.use(express.json());
 
@@ -11,5 +12,6 @@ app.use("/api/v1", log);
 
 //middleware for error
 app.use(errorMiddleware)
+
 
 module.exports= app;

@@ -1,17 +1,40 @@
-const Login = require('../models/models');
+const User = require('../models/models');
 const ErrorHandler = require('../util/errorhandler');
 const catchAsyncErrors = require("../middleware/catchAsyncError");
+const sendToken = require("../util/JWTToken");
+const comparePassword = require ("../models/models")
 
 
 //create user 
 exports.createSignUp = catchAsyncErrors(async(req,res,next)=>{
     console.log(req.body);
-    const login = await Login.create(req.body);
-    res.status(201).json({
-        sucess:true,
-        login
-    })
+    const login = await User.create(req.body);
+    
+    sendToken( User, 201, res);
 })
+
+//Login User
+exports.loginUser = catchAsyncErrors(async(req,res,next)=>{
+    const {emailaddress,password} = req.body;
+    //checking if user has given password and email 
+    if(!emailaddress || !password){
+        return next(new ErrorHandler("Please enter Email & Password"))
+    }
+    const user = User.findOne({emailaddress}).select("+password");
+
+    if(!user){
+        return next(new ErrorHandler("Invalid User",401));
+    }
+
+    const isPasswordMatched = await User.comparePassword(password);
+    
+    if(!isPasswordMatched){
+        return next(new ErrorHandler("Invalid User",401));
+    }
+    sendToken( User, 200, res);
+
+})
+
 
 //Get All Details
 exports.login = catchAsyncErrors(async(req,res)=>{
