@@ -9,7 +9,10 @@ const comparePassword = require ("../models/models")
 exports.createSignUp = catchAsyncErrors(async(req,res,next)=>{
     console.log(req.body);
     const login = await User.create(req.body);
-    
+    res.status(200).json({
+        sucess:true,
+        login
+    })
     sendToken( User, 201, res);
 })
 

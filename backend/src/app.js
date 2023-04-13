@@ -1,9 +1,19 @@
 const express = require ('express');
 const app = express();
 const errorMiddleware = require("./middleware/error")
-const otp = require ("./otp/otp")
+const { initializingPassport, isAuthenticated } = require("./PassportConfig/passportConfig");
+const passport = require("passport");
+const expressSession = require("express-session");
+
+initializingPassport(passport);
 
 app.use(express.json());
+app.use(express.urlencoded({extended:true}));
+
+app.use(expressSession({secret: "secret", resave: false, saveUninitialized: false}));
+
+app.use(passport.initialize());
+app.use(passport.session());
 
 //Route imports
 const log = require("./routes/routes");
