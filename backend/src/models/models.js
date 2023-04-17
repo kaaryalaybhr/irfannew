@@ -26,7 +26,7 @@ const UserSchema = mongoose.Schema({
         required:true
     },
     role:{
-        type: String,
+        type: String,   
         required : true
     },
     popup:{
@@ -36,26 +36,30 @@ const UserSchema = mongoose.Schema({
     radioButtons:{
         type:String,
         require:true
-    }
+    },
+    // otp:{
+    //     type:Number,
+    //     required:true
+    // }
 })
 //password hashing 
-UserSchema.pre("save", async function(){
+UserSchema.pre("save", async function(next){
     if(!this.isModified("password")){
         next();
     }
     this.password = await bcrypt.hash(this.password,10);
-})
+});
 
 //JWT token
-UserSchema.methods.getJWTToken = function (){
+UserSchema.statics.getJWTToken = function (){
     return jwt.sign({id:this.id}, process.env.JWT_SECRET,{
         expiresIn:process.env.JWT_EXPIRE,
     });
 };
 
-//compare password
-UserSchema.methods.comparePassword = async function(enteredpassword){
+ //compare password
+ UserSchema.statics.comparePassword = async function(enteredpassword){
     return await bcrypt.compare(enteredpassword, this.password);
-}
+ }
 
 module.exports = mongoose.model("SignUp", UserSchema);

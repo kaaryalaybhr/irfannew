@@ -2,17 +2,18 @@ const User = require('../models/models');
 const ErrorHandler = require('../util/errorhandler');
 const catchAsyncErrors = require("../middleware/catchAsyncError");
 const sendToken = require("../util/JWTToken");
-const comparePassword = require ("../models/models")
-
 
 //create user 
 exports.createSignUp = catchAsyncErrors(async(req,res,next)=>{
     console.log(req.body);
     const login = await User.create(req.body);
-    res.status(200).json({
-        sucess:true,
-        login
-    })
+    
+    // const token = User.getJWTToken();
+    
+    // res.status(201).json({
+    //     sucess:true,
+    //     token
+    // })
     sendToken( User, 201, res);
 })
 
@@ -34,10 +35,14 @@ exports.loginUser = catchAsyncErrors(async(req,res,next)=>{
     if(!isPasswordMatched){
         return next(new ErrorHandler("Invalid User",401));
     }
-    sendToken( User, 200, res);
-
+    const token = User.getJWTToken();
+    
+    res.status(200).json({
+        sucess:true,
+        token
+    })
+    // sendToken( User, 200, res);
 })
-
 
 //Get All Details
 exports.login = catchAsyncErrors(async(req,res)=>{
@@ -89,6 +94,6 @@ exports.deleteLogin = catchAsyncErrors(async (req,res,next)=>{
     await details.remove();
     res.status(200).json({
         sucess:true,
-        message : "deatails deleted succesfully"
+        message : "details deleted succesfully"
     })
 })
