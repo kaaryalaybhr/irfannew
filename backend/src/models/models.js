@@ -2,6 +2,10 @@ const mongoose = require('mongoose');
 const bcrypt = require("bcrypt");
 const validator = require("validator");
 const jwt = require ("jsonwebtoken")
+const crypto = require('crypto');
+
+const cypherKey = "mySecretKey";
+
 
 const UserSchema = mongoose.Schema({
     name :{
@@ -37,11 +41,12 @@ const UserSchema = mongoose.Schema({
         type:String,
         require:true
     },
-    // otp:{
-    //     type:Number,
-    //     required:true
-    // }
+    otp:{
+        type:Number,
+        required:true
+    }
 })
+
 //password hashing 
 UserSchema.pre("save", async function(next){
     if(!this.isModified("password")){
@@ -49,6 +54,7 @@ UserSchema.pre("save", async function(next){
     }
     this.password = await bcrypt.hash(this.password,10);
 });
+  
 
 //JWT token
 UserSchema.statics.getJWTToken = function (){
@@ -60,6 +66,6 @@ UserSchema.statics.getJWTToken = function (){
  //compare password
  UserSchema.statics.comparePassword = async function(enteredpassword){
     return await bcrypt.compare(enteredpassword, this.password);
- }
+}
 
 module.exports = mongoose.model("SignUp", UserSchema);
