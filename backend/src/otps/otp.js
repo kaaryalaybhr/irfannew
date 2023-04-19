@@ -1,5 +1,6 @@
 const nodemailer = require("nodemailer");
 const Mailgen = require("mailgen");
+const User = require("../models/models");
 
 const OTP1 = async (req,res)=>{
   const {userEmail}= req.body;
@@ -43,5 +44,12 @@ const OTP1 = async (req,res)=>{
   }).catch(error =>{
     return res.status(500).json({error})
   })
+
+  const user = await User.findOne({ otp: OTP });
+  console.log(user.otp);
+    if(!user){
+  return next(new ErrorHandler("User not found", 404));
 }
-module.exports = OTP1;
+
+}
+module.exports = OTP1; 

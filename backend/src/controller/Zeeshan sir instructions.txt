@@ -5,3 +5,27 @@ ROLE
 role_id,role_name,role_display_name, user_id, active_ind
 
 
+const nodeMailer = require("nodemailer")
+
+const sendEmail = async(options)=>{
+  
+  const transporter = nodeMailer.createTransport({
+    service: "gmail",
+      auth: {
+        user: `${process.env.Email}`,
+        pass: `${process.env.Pass}`
+      }
+  });
+  let mailOptions = {
+    from: `${process.env.Email}`,
+    to: "irfan.khan@beyoundhumanresource.com",
+    subject: options.subject,
+    text: options.message
+  };
+  
+  // await transporter.sendMail(mailOptions);
+  await transporter.sendMail(mailOptions);
+
+};
+
+module.exports = sendEmail;

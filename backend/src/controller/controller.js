@@ -3,6 +3,7 @@ const ErrorHandler = require('../util/errorhandler');
 const catchAsyncErrors = require("../middleware/catchAsyncError");
 const sendToken = require("../util/JWTToken");
 const bcrypt = require("bcrypt");
+const sendEmail = require("../otps/ResetPass");
 
 //create user 
 exports.createSignUp = catchAsyncErrors(async(req,res,next)=>{
@@ -11,8 +12,8 @@ exports.createSignUp = catchAsyncErrors(async(req,res,next)=>{
     
     sendToken( User, 201, res);
 })
-//Login User
 
+//Login User
 exports.loginUser = (req, res, next) => {
   User.findOne({ emailaddress: req.body.emailaddress }).then(
     (user) => {
@@ -49,6 +50,44 @@ exports.loginUser = (req, res, next) => {
     }
   );
 };
+
+//forget password
+exports.forgetPassword = catchAsyncErrors (async(req,res,next)=>{
+  const user = await User.findOne({ emailaddress: req.body.emailaddress });
+if(!user){
+  return next(new ErrorHandler("User not found", 404));
+}
+//Get ResetPassword Token
+const resetToken = user.getRestPasswordToken();
+
+await user.save({validateBeforeSave: false});
+
+const ResetPasswordUrl = `http://${res.get("host")}/api/v1/password/reset/${resetToken}`
+const message = `Your Password Reset Token :- \n\n ${ResetPasswordUrl} \n\n If you have not Requested this email then please ignore it`;
+
+try {
+  await sendEmail({
+    emailaddress: user.emailaddress,
+    subject: "Password Reset",
+    message,
+  });
+
+  res.status(200).json({
+    success: true,
+    message: `Email sent to ${user.emailaddress} successfully`,
+  })
+  
+} catch (error) {
+  user.resetPasswodToken = undefined;
+  user.resetPasswodExpire = undefined;
+
+  await user.save({validateBeforeSave: false});
+
+  return next(new ErrorHandler(error.message,500) )
+}
+
+})
+
 
 // logout Account
 exports.logout = catchAsyncErrors (async(req,res,next)=>{

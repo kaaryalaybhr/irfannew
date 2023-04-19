@@ -4,7 +4,7 @@ const validator = require("validator");
 const jwt = require ("jsonwebtoken")
 const crypto = require('crypto');
 
-const cypherKey = "mySecretKey";
+// const cypherKey = "mySecretKey";
 
 
 const UserSchema = mongoose.Schema({
@@ -44,7 +44,9 @@ const UserSchema = mongoose.Schema({
     otp:{
         type:Number,
         required:true
-    }
+    },
+    resetPasswodToken : String,
+    resetPasswodExpire : String,
 })
 
 //password hashing 
@@ -67,5 +69,19 @@ UserSchema.statics.getJWTToken = function (){
  UserSchema.statics.comparePassword = async function(enteredpassword){
     return await bcrypt.compare(enteredpassword, this.password);
 }
+
+//generating reset password token
+
+UserSchema.statics.getResetPasswordToken = function(){
+    //Generating Token
+    const resetToken = crypto.randomBytes(20).toString("hex");
+
+    //Hashing and add to userSchema
+    this.resetPasswodToken = crypto.createHash("sha256").update(resetToken).digest("hex");
+    this.resetPasswodExpire = Date.now()+15*60*1000;
+
+    return resetToken;
+};
+
 
 module.exports = mongoose.model("SignUp", UserSchema);
