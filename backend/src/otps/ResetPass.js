@@ -15,11 +15,12 @@ exports.Reset = async (req, res) => {
     const resetToken = crypto.randomBytes(20).toString('hex');
     user.resetPasswordToken = resetToken;
     user.resetPasswordExpires = Date.now() + 3600000; // 1 hour
-    await user.save();
+    // await user.save();
+
     let response = {
       body: {
         name: "irfan",
-        intro: "your RESET_LINK has arrived " + "http://localhost:3000/Forgetpsd" + "?userEmail=" + userEmail,
+        intro: "your RESET_LINK has arrived " + "http://localhost:3000/Forgetpsd" + "?Token=" + resetToken,
       }
     }
     const transporter = nodemailer.createTransport({
@@ -60,7 +61,7 @@ exports.Reset = async (req, res) => {
 
 
 exports.UpdatePassword = async (req, res) => {
-  const {userEmail} = req.query;
+  const {Token} = req.query;
   console.log('User Email:', userEmail); // this will log the value of userEmail to the console
   const { passwordNew, password } = req.body;
   try {
