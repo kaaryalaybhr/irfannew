@@ -1,0 +1,232 @@
+.perfom{
+    border-radius: 10px;
+    margin-left: 2rem;
+}
+.perfom2{
+    position: relative;
+    box-sizing: border-box;
+    width: 1250px;
+    margin-left: 1.7rem;
+    height: 121px;
+    margin-top: 3rem;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+}
+.perfom3{
+    position: relative;
+    width: 100%;
+    color: #003666;
+    font-family: gorditas;
+    justify-content: center;
+    text-align: center;
+    padding-top: 1.5rem;
+}
+.perfom4{
+    position: absolute;
+    width: 72.3%;
+    overflow-y: hidden;
+    height: 800px;
+    margin-left: 17rem;
+    margin-top: 12rem;
+    border-radius: 15px;
+    background-color: #FFFFFF;
+}
+.perfom8-10{
+    position: absolute;
+    width: 72.3%;
+    height: max-content;
+    margin-left: 17rem;
+    margin-top: 12rem;
+    border-radius: 15px;
+    padding-bottom: 10%;
+    background-color: #FFFFFF;
+}
+.perfom5{
+    position: relative;
+    width: 80%;
+    overflow-y: hidden;
+    height: 800px;
+    justify-content: center;
+    align-items: center;
+    margin-left: 5rem;
+    margin-top: 1rem;
+    border-radius: 15px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 40px;
+    background-color: #FFFFFF;
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+}
+.perfom6{
+    position: absolute;
+    width: 300px;
+    height: 50px;
+    background: #F8F9FB;
+    border-radius: 15px;
+}
+.perfom7{
+    box-sizing: border-box;
+    position: relative;
+    margin-top: 1rem;
+    width: 580px;
+    height: 280px;
+    margin-left: 0.6rem;
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 40px;
+}
+.perfom8{
+    margin-left: 1.5rem;
+    color: black;
+    font-family: "gorditas";
+    margin-top: 1.5rem;
+    font-size: 12PX;
+}
+.perfom9{
+    box-sizing: border-box;
+    position: relative;
+    margin-top: 1rem;
+    width: 580px;
+    height: 150px;
+    margin-left: 0.6rem;
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 40px;
+}
+.perfom6-1{
+    position: relative;
+    margin-top: -2.5rem;
+    margin-left: 5rem;
+}
+.perfom6-2{
+    position: relative;
+    margin-left: 2rem;
+}
+.perfom7-1{
+    position: relative;
+    width: 450px;
+    height: 220px;
+    margin-left: 2rem;
+    margin-top: 2rem;
+    border-radius: 22px;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+}
+.perfom7-2{
+    position: relative;
+    width: 130px;
+    margin-left: 4rem;
+    height: 40px;
+    margin-top: 1rem;
+    font-family: 'Inter';
+    background: #FAFAFA;
+    border: 1px solid #EEEEEE;
+    border-radius: 10px;
+    justify-content: center;
+    text-align: center;
+}
+.perfom7-3{
+    display: flex;
+    flex-direction: row;
+}
+.perfom8-1{
+    justify-content: center;
+    text-align: center;
+    margin-top: 1rem;
+    color: #e0791b;
+    font-family: gorditas;
+}
+.perfom8-2{
+    position: relative;
+    width: 250px;
+    height: 220px;
+    border-radius: 15px;
+    margin-left: 4rem;
+    margin-top: 1rem;
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 40px;
+}
+.perfom8-3{
+    position: relative;
+    width: 580px;
+    height: 250px;
+    border-radius: 15px;
+    margin-left: 4rem;
+    margin-top: 1rem;
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 40px;
+}
+.perfom8-4{
+    position: relative;
+    width: 580px;
+    height: 150px;
+    border-radius: 15px;
+    margin-left: 4rem;
+    margin-top: 1rem;
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 40px;
+}
+.perfom9-1{
+    background-color: #003666;
+    background: #003666;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 20px;
+    height: 45px;
+    width: 150px;
+}
+.perfom13-1{
+    width: 115px;
+    height: 38px;
+    outline: none;
+    background: transparent;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    /* box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25); */
+    border-radius: 10px;
+    margin-left: -1rem;
+    margin-top: -1.3rem;
+}
+.perfom14-1{
+    position: relative;
+    width: 200px;
+    margin-left: 27rem;
+    height: 40px;
+    margin-top: 3rem;
+    font-family: 'Inter';
+    background: #FAFAFA;
+    border: 1px solid #EEEEEE;
+    border-radius: 10px;
+    justify-content: center;
+    text-align: center;
+}
+.perfom14-2{
+    position: relative;
+    width: 1290px;
+    height: max-content;
+    padding-bottom: 1.5rem;
+    background: #FFFFFF;
+    margin-top: 2rem;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+    margin-bottom: 2rem;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+.perfom14-3{
+    position: relative;
+    width: 1150px;
+    height: 105px;
+    background: #FFFFFF;
+    margin-top: 2rem;
+    margin-left: 4.2rem;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+}

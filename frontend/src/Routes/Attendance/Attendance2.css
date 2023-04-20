@@ -1,0 +1,96 @@
+.Attendance{
+    box-sizing: border-box;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    left: 4%;
+    width: 11%;
+    margin-left: 6.5%;
+    height: 40px;
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 20px;
+}
+.attend{
+    z-index: 1;
+}
+
+.Atten14-1{
+    width: 100%; 
+}
+.Atten17-1{
+    position: relative;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    width: 350px;
+    height: 120px;
+}
+.Atten14-2{
+    overflow-y: scroll;
+    height: 150px;
+}
+
+.Attendance2{
+    margin-top: 4%;
+    width: max-content;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    margin-left: 2.7rem;
+    font-size: 17px;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+    color: #003666; 
+}
+.Attendance3{
+    width: 5rem;
+    margin-top: 2rem;
+    
+}
+.Atten3-1{
+    margin-left: 10%;
+    margin-top: 5%;
+    width: 78%;
+    height: 50rem;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    z-index: -1000;
+}
+
+.Atten3{
+    width: 100%; 
+    height: 20rem;
+    overflow-x: scroll;
+}
+.Atten3_1{
+    font-family: 'Inter';
+    font-style: normal;
+    text-shadow: none !important;
+    font-size: 16px;
+    text-align: center;
+    letter-spacing: 0.2px;
+    color: #003666;
+    box-shadow: none !important;
+    background: #F8f9fb ;
+    border: 1px solid #EEEEEE ;
+    border-radius: 10px;  
+    width: 150px;
+    height: 35px;
+    margin-top: 0.1rem;
+    align-items: center;
+    justify-content: center;
+    margin-left: 1rem;
+}
+.Atten3-2{
+    
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    letter-spacing: 0.2px;
+    text-transform: capitalize;
+    
+    color: #000000;
+    }

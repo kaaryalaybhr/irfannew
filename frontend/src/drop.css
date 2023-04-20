@@ -1,0 +1,82 @@
+.container-drag {
+    text-align: center;
+}
+
+.wip{
+    position: absolute;
+    width: 180px;
+    height: 90vh;
+    left: 10px;
+    margin-top: 1rem;
+    top: 10;
+    border-radius: 13px;
+    background-color: #F8F9FB;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+}
+.header{
+    display: inline-block;
+    margin: 0;
+    padding: 0;
+    background-color: #E0E0E0;
+    width: 100%;
+}
+
+.task-header{
+    display: inline-block;
+    background-color: #F8F9FB;
+    color: #003666;
+    font-family: gorditas;
+    width: 100%;
+    margin-top: 1rem;
+}
+.droppable{
+    position: absolute;
+    width: 180px;
+    height: 90vh;
+    margin-top: 1rem;
+    right: 10px;
+    border-radius: 13px;
+    top: 10;
+    background-color: #F8F9FB;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+.new{
+    position: relative;
+    width: 180px;
+    justify-content: center;
+    text-align: center;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+    margin-left: 15.1%;
+    margin-top: 1rem;
+    border-radius: 13px;
+    background-color: #F8F9FB;
+    height: 90vh;
+}
+.new1{
+    position: relative;
+    width: 180px;
+    margin-top: 1rem;
+    justify-content: center;
+    text-align: center;
+    border-radius: 13px;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+    margin-left: 2.7%;
+    background-color: #F8F9FB;
+    height: 90vh;
+}
+
+.draggable{
+    width: 148px;
+    height: 30px;
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 30px;
+    margin: 10px auto;
+    justify-content: center;
+    text-align: center;
+    padding-top: 0.1rem;
+    color:#E0791B;
+    font-family: inter;
+}

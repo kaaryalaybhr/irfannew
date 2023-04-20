@@ -1,0 +1,311 @@
+.profile{
+    position: relative;
+    height: 88vh;
+    width: 25%;
+    background-color: #F8F9FB;
+}
+.profile2{
+    position: relative;
+    background: #003666;
+    width: 80%;
+    height: 38px;
+    margin-top: 5rem;
+    color: white;
+    font-family: inter;
+    margin-left: 2.5rem;
+    border-radius: 13px;
+    cursor: pointer;
+}
+.profile3{
+    position: relative;
+    background: none;
+    width: 50%;
+    height: 38px;
+    border: none;
+    margin-top: 2rem;
+    color: #003666;
+    font-family: inter;
+    margin-left: 2.5rem;
+    border-radius: 13px;
+    cursor: pointer;
+}
+.profile4{
+    padding-right: 0.5rem;
+    margin-left: -7rem;
+    width: 35px;
+}
+.profile5{
+    position: relative;
+    width: 60rem;
+    margin-top: 1rem;
+    margin-left: 4rem;
+    padding-bottom: 2rem;
+    height: max-content;
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 30px;
+}
+.profile6{
+    position: absolute;
+    /* margin-top: -25% ; */
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    margin-left: -14.3rem;
+    margin-top: 1.9%;
+    /* border: 1px solid black; */
+}
+.profile16{
+    position: absolute;
+    /* margin-top: -25% ; */
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    margin-left: 7%;
+    margin-top: 2%;
+    /* border: 1px solid black; */
+}
+.profile7{
+    position: relative;
+    margin-left: 0rem;
+    width: 100px;
+    height: 30px;
+    background: #003666;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 20px;
+    font-family: inter;
+    padding-top: 0.2rem;
+    padding-left: 1.5rem;
+    cursor: pointer;
+    color: white;
+    margin-top: 3rem;
+}
+/* input{
+    display: none;
+} */
+.profile8{
+    position: fixed;
+    margin-left: -5rem;
+    width: 100px;
+    height: 30px;
+    background: #ffffff;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 20px;
+    font-family: inter;
+    border: none;
+    padding-top: 0.2rem;
+    padding-left: 0.7rem;
+    cursor: pointer;
+    color: #003666;
+    margin-top: 3rem;
+}
+.profile9{
+    position: relative;
+    margin-left: 9.5rem;
+    margin-top: -2rem;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 334.02%;
+    /* identical to box height, or 67px */
+    letter-spacing: -0.02em;
+    color: #003666;
+}
+.profile10{
+    position: relative;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 334.02%;
+    letter-spacing: -0.02em;
+    color: #003666;
+    margin-left: 2rem;
+}
+.profile11{
+    position: relative;
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 7px;
+    width: 25rem;
+    height: 2rem;
+    padding-left: 1rem;
+    margin-left: 2rem;
+}
+.profile11:focus{
+    outline: none;
+}
+.profile12{
+    background: #FFF3E8;
+    width: 53rem;
+    height: 40px;
+    margin-left: 2rem;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 7px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 20px;
+    padding-top: 0.3rem;
+    padding-left: 2rem;
+    color: rgba(255, 162, 72, 0.6);
+}
+.profile13{
+    position: relative;
+    background: #003666;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 20px;
+    color: white;
+    width: 10rem;
+    font-family: inter;
+    height: 2rem;
+}
+.profile14{
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 7px;
+    margin-left: 2rem;
+    width: 20rem;
+    height: 2rem;
+    margin-top: -1rem;
+    padding-left: 1%;
+}
+.profile14{
+    outline: none;
+}
+.profile15{
+    position: relative;
+    font-family: 'Inter';
+    font-style: normal;
+    margin-left: 2rem;
+    font-weight: 400;
+    font-size: 24px;
+    margin-top: 2rem;
+    letter-spacing: -0.02em;
+    color: #003666;
+}
+
+.profile16{
+    position: relative;
+    left: -30px;
+    top: -2px;
+}
+.profile17{
+    position: relative;
+    margin-left: 2rem;
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 7px;
+    margin-top: -1rem;
+}
+.profile17:focus{
+    outline: none;
+}
+
+.rew{
+    position: relative;
+    width: 18rem;
+    height: 88.5vh;
+    background-color: #F5F8FA;
+}
+.rew1{
+    position: relative;
+    font-family: inter;
+    color: #003666;
+    font-weight: 400;
+    margin-left: 2rem;
+    margin-top: 2rem;
+    cursor: pointer;
+}
+.rew1:hover{
+    color: #e0791b;
+}
+.rew2{
+    position: relative;
+    margin-top: 1rem;
+    margin-left: 2.2rem;
+    width: 72.8rem;
+    height: 86.3vh;
+    overflow: scroll;
+    background-color: #F5F8FA;
+    padding-bottom: 1rem;
+}
+.rew2::-webkit-scrollbar {
+    display: none; /* For Chrome, Safari and Opera */
+}
+.rew3{
+    position: relative;
+    margin-top: 1rem;
+    margin-left: 1rem;
+    width: 97%;
+    height: 2.5re;
+    background-color: #003666;
+    font-family: inter;
+    color:white;
+    padding-left: 2%;
+}
+.rew4{
+    position: relative;
+    width: 30rem;
+    height: 40vh;
+    background: #FFFFFF;
+    border: 1.5px solid #EDF1F4;
+    border-radius: 5px;
+    margin-left: 1.8rem;
+}
+.rew5{
+    position: relative;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 29px;
+    letter-spacing: 0.1em;
+    color: #6F6F6F;
+    text-align: center;
+    justify-content: center;
+}
+.rew6{
+    position: relative;
+    width: max-content;
+    font-size: 12.5px;
+    height: 1.5rem;
+    padding-left: 0.3rem;
+    padding-right: 0.3rem;
+    padding-top: 0.1rem;
+    text-align: center;
+    color: #1A3353;
+    font-family: 'Inter';
+    text-align: center;  
+    justify-content: center;
+    background: #FAFAFA;
+    border: 1px solid #EEEEEE;
+    border-radius: 7px;
+    margin-left: 0.5rem;
+}
+.rew7{
+    position: relative;
+    font-size: 8px;
+    padding-left: 0.3rem;
+    padding-right: 0.3rem;
+    font-family: 'Inter';  
+    margin-left: 0.5rem;
+    font-weight: 700;
+}
+.rew8{
+    position: absolute;
+    background: #003666;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 10px;
+    color: white;
+    width: 8rem;
+    margin-left: 27rem;
+    margin-top: -0.1rem;
+}
